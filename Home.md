@@ -26,7 +26,7 @@
 
 | Metric | Status | Details |
 |--------|--------|---------|
-| **Production Deployment** | ✅ Operational | 20 POI locations with weather integration |
+| **Production Deployment** | ✅ Operational | 138 POI locations with weather integration, with upgraded ETL coming soon |
 | **Revenue Infrastructure** | ✅ AdSense Live | $36K annual potential configured |
 | **API Performance** | ✅ Optimized | 638ms average response time |
 | **Caching System** | ✅ Redis Live | 60-100% cost reduction achieved |
