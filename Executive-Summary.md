@@ -50,4 +50,4 @@ With the technical foundation complete and revenue infrastructure operational, t
 
 ---
 
-*See [Architecture Overview](Architecture-Overview) for technical details and [KPI Dashboard](KPI-Dashboard) for current performance metrics.*
+*See [Architecture Overview](Architecture-Overview) for technical details and current performance metrics.*

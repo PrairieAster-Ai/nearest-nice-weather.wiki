@@ -339,4 +339,4 @@ Investor Returns:
 
 ---
 
-**Related Documentation**: [Business Plan](Business-Plan) | [Market Research](Market-Research) | [Executive Summary](Executive-Summary) | [Investment Strategy](Investment-Strategy)
+**Related Documentation**: [Business Plan](Business-Plan) | [Market Research](Market-Research) | [Executive Summary](Executive-Summary) | [Risk Analysis](Risk-Analysis)

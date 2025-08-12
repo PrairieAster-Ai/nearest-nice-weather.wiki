@@ -285,4 +285,4 @@
 
 ---
 
-**Related Documentation**: [Business Plan](Business-Plan) | [Financial Projections](Financial-Projections) | [User Personas](User-Personas) | [Competitive Analysis](Competitive-Analysis)
+**Related Documentation**: [Business Plan](Business-Plan) | [Financial Projections](Financial-Projections) | [User Personas](User-Personas) | [Risk Analysis](Risk-Analysis)

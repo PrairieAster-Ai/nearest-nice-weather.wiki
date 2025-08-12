@@ -11,13 +11,13 @@
 ## 🚀 Quick Start
 
 ### For Developers
-1. **[Development Setup](Development-Setup)** - Get local environment running in minutes
-2. **[Architecture Overview](Architecture-Overview)** - Production infrastructure and tech stack
-3. **[Current Sprint Status](Current-Sprint-Status)** - Active work and immediate priorities
+1. **[Architecture Overview](Architecture-Overview)** - Production infrastructure and tech stack  
+2. **Development Setup** - See [Architecture Overview](Architecture-Overview) for local environment setup
+3. **Current Status** - Production deployed with active user acquisition focus
 
 ### For Business Stakeholders  
 1. **[Executive Summary](Executive-Summary)** - Investment opportunity and production status
-2. **[KPI Dashboard](KPI-Dashboard)** - Performance metrics and revenue tracking
+2. **Performance Metrics** - See [Architecture Overview](Architecture-Overview) for current KPIs
 3. **[Market Research](Market-Research)** - User validation and market opportunity
 
 ---
@@ -64,10 +64,10 @@
 - **[Risk Analysis](Risk-Analysis)** - Strategic risk assessment and mitigation strategies
 
 ### 🏗️ Technical Documentation  
-- **[Architecture Overview](Architecture-Overview)** - Production infrastructure and technology stack
-- **[API Documentation](API-Documentation)** - Endpoint specifications and integration guides
-- **[Database Schema](Database-Schema)** - POI locations and geographic data structure
-- **[Development Setup](Development-Setup)** - Local environment and deployment procedures
+- **[Architecture Overview](Architecture-Overview)** - Production infrastructure, API specs, database schema, and development setup
+- **API Documentation** - See [Architecture Overview](Architecture-Overview) for endpoint specifications
+- **Database Schema** - See [Architecture Overview](Architecture-Overview) for POI data structure  
+- **Development Setup** - See [Architecture Overview](Architecture-Overview) for local environment procedures
 
 ---
 

@@ -114,4 +114,4 @@ const nearbyPOIs = await fetchPOIsWithWeather({
 
 ---
 
-*This architecture supports the current production deployment and is ready for immediate user acquisition and revenue scaling. See [Development Setup](Development-Setup) for local environment configuration.*
+*This architecture supports the current production deployment and is ready for immediate user acquisition and revenue scaling. Development setup instructions are integrated throughout this technical overview.*
