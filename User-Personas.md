@@ -110,7 +110,7 @@ These user personas represent validated target market segments with demonstrated
 #### Primary Target: Metro Area Outdoor Enthusiasts
 
 **Market Size**:
-- **Minneapolis Metro**: 3.7M people, ~40% outdoor active = 1.5M potential users
+- **Minneapolis Metro**: 3.7M people (U.S. Census Bureau), ~40% outdoor active = 1.5M potential users (estimated based on national outdoor participation rates)
 - **Similar Markets**: Any metro area 500K+ with outdoor recreation access
 - **Total Addressable**: 50+ metro areas across US = 30M+ potential users
 
@@ -216,7 +216,7 @@ These user personas represent validated target market segments with demonstrated
 
 #### Profile
 - **Role**: Owner/Operator of Superior Wilderness Outfitters
-- **Age**: 41 | **Business Revenue**: $450,000 annually | **Personal Income**: $120,000
+- **Age**: 41 | **Business Revenue**: $450,000 annually (estimated for established outfitter) | **Personal Income**: $120,000 (estimated)
 - **Location**: Ely, Minnesota (BWCA gateway community)
 - **Experience**: 15-year wilderness outfitting operation, 4 full-time + 8 seasonal employees
 

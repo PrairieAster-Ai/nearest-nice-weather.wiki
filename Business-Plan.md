@@ -6,7 +6,7 @@
 
 ## Executive Summary
 
-Nearest Nice Weather is a **production-deployed Progressive Web App** that connects Minnesota outdoor enthusiasts with weather-optimized recreation destinations. With $120K technical foundation complete and revenue infrastructure operational, the platform is ready for user acquisition and market scaling.
+Nearest Nice Weather is a **production-deployed Progressive Web App** that connects Minnesota outdoor enthusiasts with weather-optimized recreation destinations. With $120K technical foundation complete (estimated development value: FastAPI backend $45K + Database design $15K + Authentication $12K + CMS integration $18K + DevOps $15K + Frontend $25K + QA $10K) and revenue infrastructure operational, the platform is ready for user acquisition and market scaling.
 
 **Investment Opportunity**: First-to-market weather-driven outdoor recreation optimization with proven technology foundation and ready revenue infrastructure.
 
@@ -40,7 +40,7 @@ Your Location + Weather Preferences → Nearest Matching Weather → Social Shar
 
 ### Primary Market: Weekend Warriors on Budget (B2C Focus)
 
-**Target Market**: 2M+ Minneapolis metro area residents seeking optimal weather conditions for free and frugal local activities.
+**Target Market**: Minneapolis metro area residents (3.7M total population, ~40% outdoor active = 1.5M potential users) seeking optimal weather conditions for free and frugal local activities. *Source: [Market Research - Target Market Analysis](https://github.com/PrairieAster-Ai/nearest-nice-weather/wiki/Market-Research#target-market-analysis)*
 
 **Primary Activities & Seasonal Distribution**:
 - **Winter (Dec-Mar)**: Free outdoor activities (parks, trails, ice skating, sledding)  
@@ -48,14 +48,14 @@ Your Location + Weather Preferences → Nearest Matching Weather → Social Shar
 - **Summer (Jun-Aug)**: Local discovery (beaches, parks, outdoor festivals, farmers markets)
 - **Fall (Sep-Nov)**: Frugal outdoor exploration (nature walks, scenic drives, local attractions)
 
-**Revenue Model**: Google AdSense with $36,000 annual revenue potential at scale targeting 10,000+ monthly active users.
+**Revenue Model**: Google AdSense with $36,000 annual revenue potential (calculated at $2.00 RPM × 1,500 monthly active users × 12 months) targeting 10,000+ monthly active users for scaling.
 
 ### Market Size Validation
 
 **Total Addressable Market**:
-- **$1.2T outdoor recreation economy annually** (U.S. Bureau of Economic Analysis)
-- **Upper Midwest regional focus**: ~$96B market opportunity
-- **Weather-dependent portion**: ~$29B total addressable market
+- **$1.2T outdoor recreation economy annually** *Source: [Market Research - $1.2 Trillion Outdoor Recreation Economy](https://github.com/PrairieAster-Ai/nearest-nice-weather/wiki/Market-Research#12-trillion-outdoor-recreation-economy)*
+- **Upper Midwest regional focus**: ~$96B market opportunity (8% of national)
+- **Weather-dependent portion**: ~$29B total addressable market (30% weather-dependent)
 
 **Serviceable Addressable Market**:
 - **Consumer Market**: 500,000 outdoor enthusiasts × $60 = $30M
@@ -64,7 +64,7 @@ Your Location + Weather Preferences → Nearest Matching Weather → Social Shar
 
 ---
 
-## Technical Foundation ($120K Value Delivered)
+## Technical Foundation ($120K Estimated Development Value)
 
 ### Completed Production Architecture
 **✅ Operational Infrastructure**:

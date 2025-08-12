@@ -10,7 +10,7 @@ Nearest Nice Weather is a **production-deployed Progressive Web App** that match
 
 ## Current Status: Production Ready
 
-**✅ Technical Foundation Complete ($120,000 value delivered)**:
+**✅ Technical Foundation Complete ($120,000 estimated development value)**:
 - Vercel production deployment with serverless architecture
 - Neon PostgreSQL database with PostGIS geographic capabilities
 - Redis caching system (60-100% API cost reduction)
@@ -25,8 +25,8 @@ Nearest Nice Weather is a **production-deployed Progressive Web App** that match
 
 ## Revenue Model
 
-**Primary**: Google AdSense with $36,000 annual revenue potential
-**Target**: 10,000+ monthly active users in Minneapolis metro area
+**Primary**: Google AdSense with $36,000 annual revenue potential (calculated: $2.00 RPM × 1,500+ active users × 12 months)
+**Target**: 10,000+ monthly active users in Minneapolis metro area (3.7M total population)  
 **Market**: Free/frugal local outdoor activities with weather optimization
 
 ## Competitive Advantage

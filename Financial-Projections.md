@@ -88,16 +88,16 @@ Conservative CAC Assumption: $25 (includes paid acquisition buffer)
 ### Total Addressable Market (TAM)
 
 **Outdoor Recreation Economy**:
-- **Source**: U.S. Bureau of Economic Analysis, 2025
-- **Verified Figure**: $1.2 trillion gross output
+- **Source**: [Market Research - $1.2 Trillion Outdoor Recreation Economy](https://github.com/PrairieAster-Ai/nearest-nice-weather/wiki/Market-Research#12-trillion-outdoor-recreation-economy)
+- **Verified Figure**: $1.2 trillion gross output (U.S. Bureau of Economic Analysis)
 - **Geographic Focus**: Upper Midwest (Minnesota, Wisconsin, Iowa, Dakotas)  
-- **Regional Percentage**: ~8% of national economy = $96 billion
-- **Weather-Dependent Portion**: ~30% = $29 billion TAM
+- **Regional Percentage**: ~8% of national economy = $96 billion (estimated based on regional population)
+- **Weather-Dependent Portion**: ~30% = $29 billion TAM (estimated for outdoor activities)
 
 ### Serviceable Addressable Market (SAM)
 
-- **B2B Tourism Operators**: 2,000 operators × $4,000 average = $8M
-- **Consumer Market**: 500,000 outdoor enthusiasts × $60 = $30M
+- **B2B Tourism Operators**: 2,000 operators × $4,000 average = $8M (estimated based on regional business directories)
+- **Consumer Market**: 500,000 outdoor enthusiasts × $60 = $30M (estimated: 3.7M metro × 40% outdoor active × 33% target demographic)
 - **Total SAM**: $38 million (0.13% of TAM)
 
 ### Serviceable Obtainable Market (SOM)
