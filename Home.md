@@ -11,9 +11,10 @@
 ## 🚀 Quick Start
 
 ### For Developers
-1. **[Architecture Overview](Architecture-Overview)** - Production infrastructure and tech stack  
-2. **Development Setup** - See [Architecture Overview](Architecture-Overview) for local environment setup
-3. **Current Status** - Production deployed with active user acquisition focus
+1. **[Developer Quick Start](Developer-Quick-Start)** - 5-minute onboarding guide with local setup
+2. **[Architecture Overview](Architecture-Overview)** - Production infrastructure and tech stack  
+3. **[Frontend Architecture](Frontend-Architecture)** - React components, hooks, and development patterns
+4. **Current Status** - Production deployed with active user acquisition focus
 
 ### For Business Stakeholders  
 1. **[Executive Summary](Executive-Summary)** - Investment opportunity and production status
@@ -64,6 +65,8 @@
 - **[Risk Analysis](Risk-Analysis)** - Strategic risk assessment and mitigation strategies
 
 ### 🏗️ Technical Documentation  
+- **[Developer Quick Start](Developer-Quick-Start)** - Complete onboarding guide for new developers
+- **[Frontend Architecture](Frontend-Architecture)** - React components, hooks, and development patterns
 - **[Architecture Overview](Architecture-Overview)** - Production infrastructure and deployment architecture
 - **[API Reference](API-Reference)** - Complete API documentation with examples and performance metrics
 - **[Database Schema](Database-Schema)** - POI data model, queries, and optimization strategies
