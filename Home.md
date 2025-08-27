@@ -11,10 +11,11 @@
 ## 🚀 Quick Start
 
 ### For Developers
-1. **[Developer Quick Start](Developer-Quick-Start)** - 5-minute onboarding guide with local setup
-2. **[Architecture Overview](Architecture-Overview)** - Production infrastructure and tech stack  
-3. **[Frontend Architecture](Frontend-Architecture)** - React components, hooks, and development patterns
-4. **Current Status** - Production deployed with active user acquisition focus
+1. **[Project Management Charter](Project-Management-Charter)** - Team agreement for Scrum Agile methodology
+2. **[Developer Quick Start](Developer-Quick-Start)** - 5-minute onboarding guide with local setup
+3. **[Architecture Overview](Architecture-Overview)** - Production infrastructure and tech stack  
+4. **[Frontend Architecture](Frontend-Architecture)** - React components, hooks, and development patterns
+5. **Current Status** - Production deployed with active user acquisition focus
 
 ### For Business Stakeholders  
 1. **[Executive Summary](Executive-Summary)** - Investment opportunity and production status
