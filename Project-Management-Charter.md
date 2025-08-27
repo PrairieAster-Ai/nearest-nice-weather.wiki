@@ -32,35 +32,35 @@ Capability (Strategic Business Objective)
 
 ### Work Item Definitions
 
-#### **Capability** (`type: capability`)
+#### **Capability** (Work Item Type = Capability)
 - **Definition**: High-level business objective that delivers significant user or business value
 - **Scope**: 3-6 months of work across multiple sprints
 - **Example**: "Expand POI Database via Overpass API" - 7x location coverage expansion
 - **Success Metrics**: Business KPIs, user adoption, revenue impact
 - **Owner**: Product/Business stakeholder
 
-#### **Feature** (`type: feature`)  
+#### **Feature** (Work Item Type = Feature)  
 - **Definition**: Major functional area that realizes part of a capability
 - **Scope**: 1-3 months, typically spans 2-6 sprints
 - **Example**: "Automated POI Data Import Pipeline"
 - **Success Metrics**: Functional completeness, performance targets
 - **Owner**: Technical lead or architect
 
-#### **Epic** (`type: epic`)
+#### **Epic** (Work Item Type = Epic)
 - **Definition**: Large user journey or technical initiative
 - **Scope**: 2-6 sprints (4-12 weeks)
 - **Example**: "Real-time Weather Integration"
 - **Success Metrics**: User story completion, acceptance criteria met
 - **Owner**: Development team lead
 
-#### **Story** (`type: story`)
+#### **Story** (Work Item Type = Story)
 - **Definition**: User-facing deliverable following "As a... I want... So that..." format
 - **Scope**: Completable within single sprint (1-2 weeks)
 - **Example**: "As a user, I want to filter POIs by weather conditions"
 - **Acceptance Criteria**: Specific, testable requirements
 - **Owner**: Individual developer
 
-#### **Task** (`type: task`)
+#### **Task** (Work Item Type = Task)
 - **Definition**: Technical work item to implement part of a story
 - **Scope**: 1-8 hours of focused work
 - **Example**: "Implement duplicate detection algorithm"
@@ -112,23 +112,62 @@ Capability (Strategic Business Objective)
 
 ## 📈 GitHub Project Integration
 
-### Metadata Workaround Strategy
+### Custom Field Configuration
 
-GitHub Projects v2 lacks native work item types, so we use `type:` labels to create proper hierarchy:
+Our GitHub Project uses the **"Work Item Type"** custom field to properly categorize work items in the hierarchy:
 
+#### **Work Item Type** (Custom Field)
 ```yaml
-Labels for Work Item Types:
-- type: capability    # Strategic objectives
-- type: feature      # Major functional areas
-- type: epic         # Large initiatives
-- type: story        # User deliverables  
-- type: task         # Technical work
+Custom Field Values:
+- Capability    # Strategic business objectives (3-6 months)
+- Feature       # Major functional areas (1-3 months)
+- Epic          # Large initiatives (2-6 sprints)
+- Story         # User deliverables (1 sprint)
+- Task          # Technical work items (1-8 hours)
+```
 
-Additional Labels:
-- priority: high/medium/low
-- status: blocked/ready/in-progress
-- sprint: sprint-XX  # Current sprint number
-- size: xs/s/m/l/xl  # T-shirt sizing for effort
+This custom field enables:
+- Proper hierarchical organization in project views
+- Filtering and grouping by work item type
+- Automated workflows based on item type
+- Clear visibility of work breakdown structure
+
+#### **Additional Project Fields**
+```yaml
+Standard Fields:
+- Status        # Backlog/Ready/In Progress/Review/Done
+- Priority      # High/Medium/Low
+- Estimate      # Story points (1,2,3,5,8,13)
+- Sprint        # Current sprint assignment
+- Milestone     # Release target
+
+Custom Fields:
+- Work Item Type    # Capability/Feature/Epic/Story/Task
+- Business Value    # Revenue/Engagement/Technical/Growth
+- Risk Level        # High/Medium/Low
+- Team             # Backend/Frontend/Infrastructure
+```
+
+#### **Label Strategy** (Supporting Metadata)
+While Work Item Type handles categorization, labels provide additional context:
+```yaml
+Component Labels:
+- component: poi-database
+- component: weather-api
+- component: frontend
+- component: infrastructure
+
+State Labels:
+- blocked: <reason>
+- needs-review
+- ready-to-deploy
+
+Size Labels (T-shirt sizing):
+- size: xs  # <2 hours
+- size: s   # 2-4 hours
+- size: m   # 1-2 days
+- size: l   # 3-5 days
+- size: xl  # 1+ week
 ```
 
 ### Project Board Configuration
@@ -142,11 +181,56 @@ Additional Labels:
 6. **✅ Done** - Completed in sprint
 7. **🚀 Deployed** - Released to production
 
+**View Configurations**:
+- **Planning View**: Group by Work Item Type → Sort by Priority
+- **Sprint View**: Filter by Sprint → Group by Status
+- **Capability View**: Filter by Work Item Type = Capability → Show Features/Epics
+- **Team View**: Group by Team → Filter by Sprint
+
 **Automation Rules**:
-- Issues with `sprint: sprint-XX` auto-move to Sprint Active
-- PRs linked to issues auto-move to In Review
-- Merged PRs auto-move issues to Done
-- Deployed tags auto-move to Deployed
+- Work Item Type = Capability → Auto-add to roadmap view
+- Work Item Type = Story + Sprint set → Auto-move to Sprint Active
+- PRs linked to issues → Auto-move to In Review
+- Merged PRs → Auto-move issues to Done
+- Deployed tags → Auto-move to Deployed
+
+### Issue Creation Process
+
+When creating new issues in the GitHub Project:
+
+1. **Select appropriate Work Item Type** in custom field:
+   - Capability: For new strategic objectives
+   - Feature: For major functional areas
+   - Epic: For multi-sprint initiatives
+   - Story: For user-facing deliverables
+   - Task: For technical implementation work
+
+2. **Set required fields**:
+   - Title: Clear, descriptive name
+   - Work Item Type: Select from dropdown
+   - Priority: High/Medium/Low
+   - Estimate: Story points for stories/tasks
+   - Description: Include acceptance criteria
+
+3. **Link relationships**:
+   - Stories link to parent Epic
+   - Epics link to parent Feature
+   - Features link to parent Capability
+   - Tasks link to parent Story
+
+Example issue creation:
+```bash
+gh issue create \
+  --title "As a user, I want to filter POIs by weather" \
+  --body "Acceptance criteria..." \
+  --project "NearestNiceWeather.com App Development" \
+  --label "component: frontend,size: m"
+  
+# Then in GitHub Project UI:
+# - Set Work Item Type = Story
+# - Set Estimate = 5 points
+# - Link to Epic: Weather Filtering
+```
 
 ---
 
