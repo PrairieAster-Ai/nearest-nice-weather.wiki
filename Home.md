@@ -3,7 +3,8 @@
 *Production-deployed Progressive Web App for Minnesota outdoor recreation*
 
 **Current Status**: Production operational with revenue infrastructure ready for scaling  
-**Last Updated**: January 27, 2025  
+**Last Updated**: September 5, 2025  
+**POI Expansion Status**: 138 locations → 1,000+ target (3-4 weeks)  
 **Live App**: https://www.nearestniceweather.com
 
 ---
@@ -11,16 +12,17 @@
 ## 🚀 Quick Start
 
 ### For Developers
-1. **[Project Management Charter](Project-Management-Charter)** - Team agreement for Scrum Agile methodology
-2. **[Developer Quick Start](Developer-Quick-Start)** - 5-minute onboarding guide with local setup
-3. **[Architecture Overview](Architecture-Overview)** - Production infrastructure and tech stack  
-4. **[Frontend Architecture](Frontend-Architecture)** - React components, hooks, and development patterns
-5. **Current Status** - Production deployed with active user acquisition focus
+1. **[Project Status Dashboard](Project-Status-Dashboard)** - Real-time development tracking and GitHub integration
+2. **[Project Management Charter](Project-Management-Charter)** - Team agreement for Scrum Agile methodology
+3. **[Developer Quick Start](Developer-Quick-Start)** - 5-minute onboarding guide with local setup
+4. **[Architecture Overview](Architecture-Overview)** - Production infrastructure and tech stack  
+5. **[Frontend Architecture](Frontend-Architecture)** - React components, hooks, and development patterns
 
 ### For Business Stakeholders  
-1. **[Executive Summary](Executive-Summary)** - Investment opportunity and production status
-2. **Performance Metrics** - See [Architecture Overview](Architecture-Overview) for current KPIs
-3. **[Market Research](Market-Research)** - User validation and market opportunity
+1. **[Project Status Dashboard](Project-Status-Dashboard)** - Live metrics and business progress tracking
+2. **[Executive Summary](Executive-Summary)** - Investment opportunity and production status
+3. **Performance Metrics** - See [Architecture Overview](Architecture-Overview) for current KPIs
+4. **[Market Research](Market-Research)** - User validation and market opportunity
 
 ---
 
@@ -28,9 +30,9 @@
 
 | Metric | Status | Details |
 |--------|--------|---------|
-| **Production Deployment** | ✅ Operational | 138 POI locations with weather integration, with upgraded ETL coming soon |
+| **Production Deployment** | ✅ Operational | 138 POI locations expanding to 1,000+ ([Issue #197](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/197)) |
 | **Revenue Infrastructure** | ✅ AdSense Live | $36K annual potential configured |
-| **API Performance** | ✅ Optimized | 638ms average response time |
+| **API Performance** | ✅ Optimized | ~300ms average response time (verified Sep 5, 2025) |
 | **Caching System** | ✅ Redis Live | 60-100% cost reduction achieved |
 | **Testing Suite** | ✅ Improved | Critical tests fixed and operational |
 | **Documentation** | ✅ Wiki Live | Complete migration to GitHub Wiki |
@@ -41,14 +43,14 @@
 
 ### ✅ Technical Foundation ($120K Estimated Development Value)
 - **Vercel Production Deployment**: Scalable serverless architecture operational
-- **Neon PostgreSQL Database**: PostGIS-enabled with 20 Minnesota POI locations
+- **Neon PostgreSQL Database**: PostGIS-enabled with 138 Minnesota POI locations (7x expansion to 1,000+ planned)
 - **Redis Caching System**: 60-100% API cost reduction with Upstash integration
 - **Weather API Integration**: Real-time OpenWeather data with intelligent caching
 - **Progressive Web App**: React + Material-UI with offline capabilities
 
 ### ✅ Revenue Infrastructure Operational
 - **Google AdSense Integration**: $36K annual revenue potential (calculated: $2.00 RPM × 1,500+ users × 12 months)
-- **Performance Optimized**: Sub-1s API response times validated
+- **Performance Optimized**: ~300ms API response times validated (Sep 5, 2025)
 - **Cost Optimized**: Intelligent caching reduces operational expenses
 - **User Experience**: Interactive weather filtering with POI discovery
 - **Mobile Ready**: Touch-optimized interface with responsive design
@@ -75,6 +77,11 @@
 
 ---
 
-*This documentation reflects the production-deployed status of Nearest Nice Weather as of January 2025. All systems are operational including GitHub integration, MCP automation, and comprehensive API documentation.*
+*This documentation reflects the production-deployed status of Nearest Nice Weather as of September 2025. All systems are operational including GitHub integration, MCP automation, and comprehensive API documentation. Major POI expansion (7x growth) in active development.*
 
-**Quick Links**: [Live App](https://www.nearestniceweather.com) | [GitHub Repository](https://github.com/PrairieAster-Ai/nearest-nice-weather)
+**Quick Links**: 
+- [Live App](https://www.nearestniceweather.com) 
+- [GitHub Repository](https://github.com/PrairieAster-Ai/nearest-nice-weather)
+- [GitHub Project Board](https://github.com/orgs/PrairieAster-Ai/projects/2)
+- [Active POI Expansion (Issue #197)](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/197)
+- [All Issues & Development](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues)

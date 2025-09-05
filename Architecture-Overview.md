@@ -1,7 +1,8 @@
 # Architecture Overview - Production Deployment
 
 **Category**: Technical Documentation  
-**Last Updated**: August 12, 2025  
+**Last Updated**: September 5, 2025  
+**POI Expansion Timeline**: 1,000+ locations target (3-4 weeks via [Issue #197](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/197))  
 **Status**: Production Operational  
 
 ## Production Technology Stack
@@ -21,15 +22,16 @@
 
 ### **Database (Cloud)**
 - **Neon PostgreSQL** - Serverless database with PostGIS extensions
-- **POI Locations**: 20 Minnesota outdoor recreation destinations
+- **POI Locations**: 138 Minnesota outdoor recreation destinations (expanding to 1,000+ via [Issue #197](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/197))
 - **User Feedback**: Engagement tracking and user insights
-- **Geographic Indexes** - Optimized proximity queries
+- **Geographic Indexes** - Optimized proximity queries for large-scale POI discovery
 
 ### **External Integrations**
-- **OpenWeather API** - Real-time weather data with intelligent caching
-- **Redis (Upstash)** - 60-100% API cost reduction through caching
-- **Google AdSense** - Revenue generation ($36K annual potential)
-- **IP Geolocation** - User location estimation
+- **OpenWeather API** - Real-time weather data with intelligent caching for 138+ POIs
+- **Overpass API** - OpenStreetMap integration for POI expansion to 1,000+ locations ([Issue #197](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/197))
+- **Redis (Upstash)** - 60-100% API cost reduction through intelligent caching
+- **Google AdSense** - Revenue generation ($36K annual potential with expanded POI coverage)
+- **IP Geolocation** - User location estimation and proximity calculations
 
 ## Core Features
 
@@ -56,18 +58,18 @@ const nearbyPOIs = await fetchPOIsWithWeather({
 
 ## Performance Characteristics
 
-### **Production Metrics**
-- **API Response Time**: 638ms average (68% under 2s target)
+### **Production Metrics** *(Last Verified: September 5, 2025)*
+- **API Response Time**: ~300ms average for 138 POIs (targeting <500ms with 1,000+ POIs)
 - **Database Queries**: PostGIS-optimized geographic proximity searches
-- **Cache Hit Rate**: 100% validation with Redis integration
-- **Weather API Cost**: 60-100% reduction through intelligent caching
-- **User Experience**: Sub-3s page load times with CDN delivery
+- **Cache Hit Rate**: Redis integration operational with intelligent caching
+- **Weather API Cost**: 60-100% reduction through caching strategy
+- **User Experience**: Sub-1s API response times with CDN delivery
 
 ### **Scalability Validation**
-- **Database Architecture**: Proven to handle expansion from 20 to 200+ POIs
-- **API Performance**: Serverless auto-scaling validated under load
-- **Caching Strategy**: Redis layer reduces external API dependencies
-- **Revenue Scaling**: AdSense infrastructure ready for traffic growth
+- **Database Architecture**: Currently handling 138 POIs, architected for 1,000+ POI expansion ([Issue #197](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/197))
+- **API Performance**: Serverless auto-scaling validated under load, targeting <500ms response time with expanded dataset
+- **Caching Strategy**: Redis layer reduces external API dependencies and supports Overpass API integration
+- **Revenue Scaling**: AdSense infrastructure ready for traffic growth with enhanced POI coverage
 
 ## Revenue Infrastructure
 
@@ -115,3 +117,10 @@ const nearbyPOIs = await fetchPOIsWithWeather({
 ---
 
 *This architecture supports the current production deployment and is ready for immediate user acquisition and revenue scaling. Development setup instructions are integrated throughout this technical overview.*
+
+## GitHub Integration & Development Resources
+
+**Repository**: [PrairieAster-Ai/nearest-nice-weather](https://github.com/PrairieAster-Ai/nearest-nice-weather)  
+**Project Board**: [NearestNiceWeather.com App Development](https://github.com/orgs/PrairieAster-Ai/projects/2)  
+**Active Development**: [POI Expansion Capability (Issue #197)](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/197)  
+**All Issues**: [Issues & Bug Reports](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues)

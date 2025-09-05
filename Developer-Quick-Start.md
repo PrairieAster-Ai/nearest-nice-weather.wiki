@@ -4,17 +4,20 @@
 
 **Project**: Production-deployed B2C outdoor recreation discovery platform  
 **Current Status**: 138 Minnesota POI locations live with weather integration  
-**Last Updated**: January 2025
+**Last Updated**: September 5, 2025  
+**Development Focus**: POI expansion from 138 to 1,000+ locations (Issue #197)
 
 ---
 
 ## 🎯 Welcome to Nearest Nice Weather!
 
+> **GitHub Resources**: [Repository](https://github.com/PrairieAster-Ai/nearest-nice-weather) | [Project Board](https://github.com/orgs/PrairieAster-Ai/projects/2) | [POI Expansion (Issue #197)](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/197)
+
 **What You're Building**: B2C outdoor recreation discovery platform helping Minnesota residents find parks, trails, and nature centers with perfect weather conditions.
 
 **Tech Stack**: React + TypeScript + Material-UI frontend, Node.js/Vercel serverless backend, Neon PostgreSQL database
 
-**Business Context**: 138 Minnesota outdoor POIs, targeting 10,000+ casual outdoor enthusiasts, ad-supported free platform
+**Business Context**: 138 Minnesota outdoor POIs expanding to 1,000+ via Overpass API integration, targeting 10,000+ casual outdoor enthusiasts, ad-supported free platform
 
 ---
 
