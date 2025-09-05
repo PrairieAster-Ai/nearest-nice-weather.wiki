@@ -38,6 +38,8 @@ Capability (Strategic Business Objective)
 - **Example**: "Expand POI Database via Overpass API" - 7x location coverage expansion
 - **Success Metrics**: Business KPIs, user adoption, revenue impact
 - **Owner**: Product/Business stakeholder
+- **GitHub Project**: NearestNiceWeather App Development
+- **Label**: `type: capability`
 
 #### **Feature** (Work Item Type = Feature)  
 - **Definition**: Major functional area that realizes part of a capability
