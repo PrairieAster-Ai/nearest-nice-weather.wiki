@@ -11,7 +11,7 @@
 ## 🚀 Live Dashboard Access
 
 ### **📊 Interactive Performance Dashboard**
-🌐 **[Open Live Dashboard](https://prairieaster-ai.github.io/nearest-nice-weather/performance-dashboard.html)**
+📁 **[Download Latest Dashboard](https://github.com/PrairieAster-Ai/nearest-nice-weather/actions/workflows/performance-dashboard.yml)** (Access artifacts from latest run)
 
 The dashboard provides:
 - **Real-time Performance Metrics**: Average duration, success rate, fastest/slowest runs
@@ -145,7 +145,7 @@ The dashboard updates via three trigger types:
 
 ## 🚀 Quick Links
 
-- **[Live Dashboard](https://prairieaster-ai.github.io/nearest-nice-weather/performance-dashboard.html)** - Interactive performance analytics
+- **[Dashboard Workflows](https://github.com/PrairieAster-Ai/nearest-nice-weather/actions/workflows/performance-dashboard.yml)** - Download latest dashboard from artifacts
 - **[CI/CD Workflow](https://github.com/PrairieAster-Ai/nearest-nice-weather/actions/workflows/ci.yml)** - Source workflow being monitored  
 - **[Performance Monitoring Workflow](https://github.com/PrairieAster-Ai/nearest-nice-weather/actions/workflows/performance-monitoring.yml)** - Alert system configuration
 - **[Dashboard Generation Workflow](https://github.com/PrairieAster-Ai/nearest-nice-weather/actions/workflows/performance-dashboard.yml)** - Dashboard build process
