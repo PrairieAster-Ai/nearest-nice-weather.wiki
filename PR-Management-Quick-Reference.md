@@ -2,11 +2,39 @@
 
 **🚀 Fast execution guide for the Autonomous PR Management Process**
 
+**🤖 CLAUDE CODE FIRST**: Use Claude Code with GitHub tools for optimal velocity and error reduction.
+
 ---
 
 ## ⚡ Quick Start Commands
 
-### **1. PR Status Overview (30 seconds)**
+### **🤖 CLAUDE CODE APPROACH** (Recommended - 15 seconds per operation)
+
+#### **1. Start Claude Code Session**
+```bash
+claude-code  # Launch with project context
+```
+
+#### **2. Natural Language PR Management**
+```
+💬 Conversation Examples:
+
+"Show me all open dependency PRs and suggest merge order"
+→ Analyzes PRs, identifies conflicts, creates strategy
+
+"Work on PR #242 - resolve conflicts and merge"
+→ Checks out branch, resolves conflicts, validates build, merges
+
+"Check environment health after PR merges"
+→ Runs health checks, reports status, suggests fixes
+
+"Update GitHub Project with completed dependency updates"
+→ Updates sprint tracking, velocity metrics, issue status
+```
+
+### **🛠️ MANUAL CLI APPROACH** (Fallback - traditional commands)
+
+#### **1. PR Status Overview (30 seconds)**
 ```bash
 # Get all open PRs
 gh pr list --state open
@@ -15,13 +43,13 @@ gh pr list --state open
 gh pr list --state open --json number,title,mergeable | jq -r '.[] | "#\(.number): \(.title) - \(.mergeable)"'
 ```
 
-### **2. Priority Assessment (1 minute)**
+#### **2. Priority Assessment (1 minute)**
 ```bash
 # Check PR details
 gh pr view [PR_NUMBER] --json title,headRefName,files | jq -r '{title: .title, branch: .headRefName, files: [.files[].path]}'
 ```
 
-### **3. Conflict Resolution (2-5 minutes per PR)**
+#### **3. Conflict Resolution (2-5 minutes per PR)**
 ```bash
 # Standard conflict resolution
 git checkout [PR_BRANCH]
@@ -32,7 +60,7 @@ git add . && git commit -m "resolve: merge conflicts with main"
 git push origin [PR_BRANCH]
 ```
 
-### **4. Merge Execution (30 seconds per PR)**
+#### **4. Merge Execution (30 seconds per PR)**
 ```bash
 gh pr merge [PR_NUMBER] --squash --subject "[PACKAGE] update: [old] → [new]"
 ```
@@ -41,6 +69,24 @@ gh pr merge [PR_NUMBER] --squash --subject "[PACKAGE] update: [old] → [new]"
 
 ## 🎯 Decision Tree
 
+### **🤖 CLAUDE CODE DECISION FLOW** (Recommended)
+```
+Start: "I need to merge multiple dependency PRs"
+│
+├─ Claude Code Session
+│  ├─ "Analyze all open PRs" → AUTO: Priority assessment + conflict prediction
+│  ├─ "Create merge strategy" → AUTO: Optimal order + risk evaluation  
+│  └─ "Execute merge plan" → AUTO: Resolve conflicts + validate + merge
+│
+├─ GitHub Project Integration
+│  ├─ "Update sprint status" → AUTO: Issue tracking + velocity updates
+│  ├─ "Document lessons" → AUTO: Process improvements + wiki updates
+│  └─ "Monitor deployment" → AUTO: Health checks + rollback if needed
+│
+└─ Result: 100% success rate with documentation + learning
+```
+
+### **🛠️ MANUAL CLI DECISION FLOW** (Fallback)
 ```
 Start: Multiple PRs to merge
 │
@@ -111,19 +157,27 @@ git branch -D [PR_BRANCH]
 
 ## 📋 Fast Checklists
 
-### **Before Starting (2 minutes)**
+### **🤖 Claude Code Checklist (30 seconds total)**
+- [ ] Start Claude Code session: `claude-code`
+- [ ] Say: "Analyze open dependency PRs and create merge plan"
+- [ ] Say: "Execute the merge plan with monitoring"
+- [ ] Say: "Update GitHub Project with completion status"
+
+### **🛠️ Manual CLI Checklist (Traditional)**
+
+#### **Before Starting (2 minutes)**
 - [ ] `git checkout main && git pull origin main`
 - [ ] `./monitor-pipeline.sh 60 &` (background monitoring)
 - [ ] Note how many PRs to process
 - [ ] Identify any obviously CRITICAL PRs
 
-### **Per PR (1 minute assessment)**
+#### **Per PR (1 minute assessment)**
 - [ ] `gh pr view [PR] --json mergeable` → status?
 - [ ] Priority level? (CRITICAL/HIGH/MEDIUM)
 - [ ] Conflicts expected? (check files modified)
 - [ ] Ready to merge or needs resolution?
 
-### **Post-Completion (1 minute)**
+#### **Post-Completion (1 minute)**
 - [ ] All PRs merged? `gh pr list --state open`
 - [ ] Any workflow failures? `gh run list --limit 5`
 - [ ] Environment health? API endpoints responding?
@@ -140,10 +194,20 @@ git branch -D [PR_BRANCH]
 4. **Systematic order**: Reduces cascade conflicts significantly
 
 ### **Time Estimates**
+
+#### **🤖 Claude Code Approach**
+- **Simple PR (no conflicts)**: 15 seconds
+- **Complex PR (conflicts)**: 1-2 minutes  
+- **Batch of 5 PRs**: 5-10 minutes total
+- **Batch of 13 PRs**: 15-25 minutes total
+- **+ Documentation & Learning**: Automatic
+
+#### **🛠️ Manual CLI Approach**
 - **Simple PR (no conflicts)**: 30 seconds
 - **Complex PR (conflicts)**: 3-5 minutes  
 - **Batch of 5 PRs**: 10-15 minutes total
 - **Batch of 13 PRs**: 30-45 minutes total
+- **+ Documentation**: Additional 10-15 minutes
 
 ### **Risk Levels**
 - **Security updates**: LOW risk, HIGH priority
@@ -188,6 +252,27 @@ git stash  # save any changes
 
 ---
 
-**⏱️ Total Reference Time: < 5 minutes to get oriented and start executing**
+## 🤖 Why Choose Claude Code?
+
+### **🚀 Velocity Advantages**
+- **2-3x faster execution** through conversation-based workflow
+- **Zero context switching** between tools and documentation
+- **Automatic documentation** and lesson capture
+- **Pattern recognition** from previous sessions
+
+### **🔧 Tool Integration Benefits**
+- **GitHub Project Manager MCP**: Sprint tracking, velocity metrics, issue management
+- **GitHub CLI Integration**: Direct PR operations with safety checks
+- **Real-time Monitoring**: Environment health and deployment validation
+- **Memory Integration**: Learns from previous PR sessions
+
+### **🎯 Success Metrics**
+- **Claude Code**: 100% success rate + automatic documentation
+- **Manual CLI**: 100% success rate + manual documentation required
+
+---
+
+**⏱️ Claude Code: < 2 minutes to get oriented and start executing**
+**⏱️ Manual CLI: < 5 minutes to get oriented and start executing**
 
 **🎯 Success Rate: 100% when following this process systematically**

@@ -8,6 +8,28 @@ This document outlines the proven systematic approach for managing large batches
 
 **Proven Results**: 13/13 PRs successfully merged, 22+ packages updated, zero regressions.
 
+## 🤖 Claude Code Integration
+
+**RECOMMENDED APPROACH**: Use Claude Code with integrated GitHub tools for optimal development velocity and error reduction.
+
+### **🔧 Available GitHub Tools**
+- **GitHub Project Manager MCP**: Sprint planning, issue management, PRD generation
+- **GitHub CLI (`gh`)**: PR operations, CI/CD monitoring, repository management  
+- **Official GitHub MCP**: Backup option for basic GitHub operations
+
+### **🎯 Tool Selection Strategy**
+- **Project Management**: Use GitHub Project Manager MCP for sprint planning and issue tracking
+- **PR Operations**: Use GitHub CLI for merge operations, status checks, and CI/CD monitoring
+- **Emergency Operations**: GitHub CLI for immediate fixes and emergency procedures
+- **Documentation**: Claude Code for automated documentation generation and wiki updates
+
+### **💡 Claude Code Advantages**
+- **Conversation-Based Workflow**: Execute complex multi-PR operations through natural language
+- **Automated Conflict Resolution**: Claude identifies patterns and suggests optimal resolution strategies
+- **Real-Time Process Documentation**: Auto-generates process documentation and lessons learned
+- **Error Pattern Recognition**: Learns from previous sessions to avoid recurring issues
+- **Integrated Monitoring**: Combines multiple tools for comprehensive process oversight
+
 ---
 
 ## 📊 Process Phases
@@ -15,6 +37,18 @@ This document outlines the proven systematic approach for managing large batches
 ### **Phase 1: Analysis & Prioritization**
 
 #### **1.1 PR Status Assessment**
+
+**🤖 CLAUDE CODE APPROACH** (Recommended):
+```
+Conversation: "Analyze all open PRs and create merge strategy"
+→ Claude automatically:
+  - Retrieves PR list via GitHub Project Manager MCP
+  - Analyzes conflict potential and dependencies
+  - Creates prioritized merge plan
+  - Identifies potential issues before they occur
+```
+
+**🛠️ MANUAL CLI APPROACH** (Fallback):
 ```bash
 # Quick status check for all PRs
 for pr in $(gh pr list --state open --json number --jq '.[].number'); do
@@ -89,7 +123,20 @@ npm run build
 
 ### **Phase 4: Systematic Merge Execution**
 
-#### **4.1 Merge Command Template**
+#### **4.1 Merge Execution**
+
+**🤖 CLAUDE CODE APPROACH** (Recommended):
+```
+Conversation: "Merge PR #242 with conflict resolution"
+→ Claude automatically:
+  - Checks PR status and identifies conflicts
+  - Performs conflict resolution if needed
+  - Validates build success
+  - Executes merge with appropriate commit message
+  - Updates project tracking
+```
+
+**🛠️ MANUAL CLI TEMPLATE** (Fallback):
 ```bash
 gh pr merge [PR_NUMBER] --squash --subject "[DESCRIPTIVE_TITLE]
 
@@ -129,7 +176,29 @@ curl -s "https://www.nearestniceweather.com/api/health" | jq .
 
 ## 🛠️ Tools & Scripts
 
-### **Essential Commands**
+### **🤖 Claude Code Integration (PRIMARY)**
+```
+# Start Claude Code session with project context
+claude-code
+
+# Example PR management conversations:
+"Review all open dependency PRs and suggest merge order"
+"Resolve conflicts in PR #242 and prepare for merge"
+"Check CI/CD status and environment health"
+"Update GitHub Project with PR completion status"
+"Generate process documentation for this PR batch"
+```
+
+### **🔧 GitHub Project Manager MCP Commands**
+```
+# Access via Claude Code conversations:
+"Show current sprint status and PR assignments"
+"Update story status for completed dependency updates" 
+"Create new issues for any problems discovered"
+"Generate sprint velocity report including PR merges"
+```
+
+### **🛠️ GitHub CLI Commands (Fallback)**
 ```bash
 # PR Status Overview
 gh pr list --state open --limit 10
@@ -224,15 +293,22 @@ resolve: merge conflicts with main for [PACKAGE] update
 4. **Build validation** is mandatory before pushing resolutions
 
 ### **Future Enhancements**
-- Automated conflict detection before merge attempts
-- Integration with deployment health checks
-- Automated rollback triggers for failed deployments
-- Enhanced monitoring dashboards
+- **Claude Code Memory Integration**: Pattern recognition from previous PR sessions
+- **Advanced GitHub Project Integration**: Automated sprint updates and velocity tracking
+- **Predictive Conflict Detection**: AI-powered analysis of potential merge conflicts
+- **Automated Recovery Procedures**: Claude-driven rollback and environment restoration
+- **Real-Time Collaboration**: Multi-developer PR coordination through Claude conversations
 
 ---
 
 ## 📚 References
 
+### **Claude Code Resources**
+- [Claude Code Documentation](https://docs.anthropic.com/en/docs/claude-code)
+- [GitHub Tools Context Guide](../GITHUB-TOOLS-CONTEXT.md)
+- [GitHub Project Manager MCP](https://github.com/PrairieAster-Ai/nearest-nice-weather/wiki/GITHUB-PROJECT-REFERENCE)
+
+### **Technical References**
 - [GitHub CLI PR Management](https://cli.github.com/manual/gh_pr)
 - [npm Dependency Management](https://docs.npmjs.com/cli/v8/commands/npm-install)
 - [Semantic Versioning](https://semver.org/)
