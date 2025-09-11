@@ -13,10 +13,11 @@
 
 ### For Developers
 1. **[Project Status Dashboard](Project-Status-Dashboard)** - Real-time development tracking and GitHub integration
-2. **[Project Management Charter](Project-Management-Charter)** - Team agreement for Scrum Agile methodology
-3. **[Developer Quick Start](Developer-Quick-Start)** - 5-minute onboarding guide with local setup
-4. **[Architecture Overview](Architecture-Overview)** - Production infrastructure and tech stack  
-5. **[Frontend Architecture](Frontend-Architecture)** - React components, hooks, and development patterns
+2. **[CI/CD Performance Dashboard](CI-CD-Performance-Dashboard)** - Live workflow monitoring and performance analytics
+3. **[Project Management Charter](Project-Management-Charter)** - Team agreement for Scrum Agile methodology
+4. **[Developer Quick Start](Developer-Quick-Start)** - 5-minute onboarding guide with local setup
+5. **[Architecture Overview](Architecture-Overview)** - Production infrastructure and tech stack  
+6. **[Frontend Architecture](Frontend-Architecture)** - React components, hooks, and development patterns
 
 ### For Business Stakeholders  
 1. **[Project Status Dashboard](Project-Status-Dashboard)** - Live metrics and business progress tracking
@@ -69,6 +70,7 @@
 
 ### 🏗️ Technical Documentation  
 - **[Developer Quick Start](Developer-Quick-Start)** - Complete onboarding guide for new developers
+- **[CI/CD Performance Dashboard](CI-CD-Performance-Dashboard)** - Live workflow monitoring and performance analytics
 - **[Frontend Architecture](Frontend-Architecture)** - React components, hooks, and development patterns
 - **[Architecture Overview](Architecture-Overview)** - Production infrastructure and deployment architecture
 - **[API Reference](API-Reference)** - Complete API documentation with examples and performance metrics
