@@ -22,8 +22,8 @@ claude-code  # Launch with project context
 "Show me all open dependency PRs and suggest merge order"
 → Analyzes PRs, identifies conflicts, creates strategy
 
-"Work on PR #242 - resolve conflicts and merge"
-→ Checks out branch, resolves conflicts, validates build, merges
+"Analyze PR #242 and prepare for GitHub UI merge"
+→ Validates build, generates commit message, provides GitHub link
 
 "Check environment health after PR merges"
 → Runs health checks, reports status, suggests fixes
@@ -69,21 +69,26 @@ gh pr merge [PR_NUMBER] --squash --subject "[PACKAGE] update: [old] → [new]"
 
 ## 🎯 Decision Tree
 
-### **🤖 CLAUDE CODE DECISION FLOW** (Recommended)
+### **🤖 CLAUDE CODE + GITHUB UI FLOW** (Recommended)
 ```
 Start: "I need to merge multiple dependency PRs"
 │
 ├─ Claude Code Session
 │  ├─ "Analyze all open PRs" → AUTO: Priority assessment + conflict prediction
 │  ├─ "Create merge strategy" → AUTO: Optimal order + risk evaluation  
-│  └─ "Execute merge plan" → AUTO: Resolve conflicts + validate + merge
+│  └─ "Prepare GitHub UI merge" → AUTO: Generate commit msg + provide GitHub links
 │
-├─ GitHub Project Integration
+├─ GitHub UI Execution (Human)
+│  ├─ "Navigate to GitHub PR" → MANUAL: Click Claude's provided link
+│  ├─ "Review & Squash Merge" → MANUAL: Use GitHub's merge button
+│  └─ "Paste commit message" → MANUAL: Use Claude's generated message
+│
+├─ Post-Merge Automation
 │  ├─ "Update sprint status" → AUTO: Issue tracking + velocity updates
 │  ├─ "Document lessons" → AUTO: Process improvements + wiki updates
 │  └─ "Monitor deployment" → AUTO: Health checks + rollback if needed
 │
-└─ Result: 100% success rate with documentation + learning
+└─ Result: 100% success rate + better UX + no CLI token issues
 ```
 
 ### **🛠️ MANUAL CLI DECISION FLOW** (Fallback)
@@ -157,10 +162,12 @@ git branch -D [PR_BRANCH]
 
 ## 📋 Fast Checklists
 
-### **🤖 Claude Code Checklist (30 seconds total)**
+### **🤖 Claude Code + GitHub UI Checklist (45 seconds total)**
 - [ ] Start Claude Code session: `claude-code`
-- [ ] Say: "Analyze open dependency PRs and create merge plan"
-- [ ] Say: "Execute the merge plan with monitoring"
+- [ ] Say: "Analyze open dependency PRs and prepare GitHub UI merge"
+- [ ] **Navigate to GitHub.com** using Claude's provided PR links
+- [ ] **Click "Squash and merge"** in GitHub UI (most reliable method)
+- [ ] **Paste Claude's commit message** and confirm merge
 - [ ] Say: "Update GitHub Project with completion status"
 
 ### **🛠️ Manual CLI Checklist (Traditional)**
@@ -195,12 +202,13 @@ git branch -D [PR_BRANCH]
 
 ### **Time Estimates**
 
-#### **🤖 Claude Code Approach**
-- **Simple PR (no conflicts)**: 15 seconds
-- **Complex PR (conflicts)**: 1-2 minutes  
-- **Batch of 5 PRs**: 5-10 minutes total
-- **Batch of 13 PRs**: 15-25 minutes total
+#### **🤖 Claude Code + GitHub UI Approach**
+- **Simple PR (no conflicts)**: 30 seconds (15s analysis + 15s UI merge)
+- **Complex PR (conflicts)**: 2-3 minutes (1-2min analysis + 1min UI merge)  
+- **Batch of 5 PRs**: 8-15 minutes total
+- **Batch of 13 PRs**: 20-35 minutes total
 - **+ Documentation & Learning**: Automatic
+- **+ Better UX**: Visual validation, no token issues
 
 #### **🛠️ Manual CLI Approach**
 - **Simple PR (no conflicts)**: 30 seconds
@@ -254,11 +262,13 @@ git stash  # save any changes
 
 ## 🤖 Why Choose Claude Code?
 
-### **🚀 Velocity Advantages**
-- **2-3x faster execution** through conversation-based workflow
-- **Zero context switching** between tools and documentation
+### **🚀 Velocity + Reliability Advantages**
+- **More reliable merges** through GitHub UI (no CLI token issues)
+- **Better user experience** with visual PR review and confirmation
+- **Zero context switching** between tools and documentation  
 - **Automatic documentation** and lesson capture
 - **Pattern recognition** from previous sessions
+- **Visual validation** of changes before merge
 
 ### **🔧 Tool Integration Benefits**
 - **GitHub Project Manager MCP**: Sprint tracking, velocity metrics, issue management

@@ -127,23 +127,34 @@ npm run build
 
 **🤖 CLAUDE CODE APPROACH** (Recommended):
 ```
-Conversation: "Merge PR #242 with conflict resolution"
+Conversation: "Analyze PR #242 and prepare for GitHub UI merge"
 → Claude automatically:
   - Checks PR status and identifies conflicts
   - Performs conflict resolution if needed
   - Validates build success
-  - Executes merge with appropriate commit message
-  - Updates project tracking
+  - Provides direct GitHub.com URL for PR
+  - Generates optimized commit message for copy/paste
+  - Guides through GitHub UI merge process
 ```
 
-**🛠️ MANUAL CLI TEMPLATE** (Fallback):
+**🌐 GITHUB UI MERGE** (Primary Method - Most Reliable):
+1. **Navigate to PR**: https://github.com/PrairieAster-Ai/nearest-nice-weather/pull/[PR_NUMBER]
+2. **Review Claude's analysis** and validation results
+3. **Click "Squash and merge"** button in GitHub UI
+4. **Paste Claude's pre-generated commit message**
+5. **Confirm merge** - no token issues, visual confirmation
+
+**🛠️ CLI EMERGENCY FALLBACK** (Only when GitHub UI unavailable):
 ```bash
-gh pr merge [PR_NUMBER] --squash --subject "[DESCRIPTIVE_TITLE]
-
-- Brief description of update (package: old_version → new_version)
-- Any conflict resolution notes
-- Impact summary (security/build/testing/development)"
+# Use only in emergencies when GitHub.com is inaccessible
+gh pr merge [PR_NUMBER] --squash --subject "[DESCRIPTIVE_TITLE]"
 ```
+
+**✅ Why GitHub UI is Superior:**
+- **More Reliable**: No CLI token permission issues
+- **User Friendly**: Visual file diff review and CI status
+- **Safer**: Built-in confirmation prevents accidental merges
+- **Better UX**: See all context (files, conflicts, checks) in one view
 
 #### **4.2 Merge Order Strategy**
 1. **Critical PRs first** (security, runtime dependencies)
@@ -183,10 +194,22 @@ claude-code
 
 # Example PR management conversations:
 "Review all open dependency PRs and suggest merge order"
-"Resolve conflicts in PR #242 and prepare for merge"
-"Check CI/CD status and environment health"
+"Analyze PR #242 and prepare GitHub UI merge"
+"Generate commit message and provide GitHub PR link"
+"Check CI/CD status and guide through GitHub UI merge"
 "Update GitHub Project with PR completion status"
-"Generate process documentation for this PR batch"
+```
+
+### **🌐 GitHub Web UI (PREFERRED EXECUTION)**
+```
+# Primary workflow - always start here:
+1. Claude provides direct links: https://github.com/PrairieAster-Ai/nearest-nice-weather/pulls
+2. Review PR in GitHub UI with Claude's analysis
+3. Use GitHub's "Squash and merge" button
+4. Paste Claude's optimized commit message
+5. Confirm merge with visual validation
+
+# Benefits: More reliable, user-friendly, no token issues
 ```
 
 ### **🔧 GitHub Project Manager MCP Commands**
@@ -198,19 +221,13 @@ claude-code
 "Generate sprint velocity report including PR merges"
 ```
 
-### **🛠️ GitHub CLI Commands (Fallback)**
+### **🛠️ CLI Commands (Emergency Backup Only)**
 ```bash
-# PR Status Overview
-gh pr list --state open --limit 10
-
-# Detailed PR Analysis  
-gh pr view [PR_NUMBER] --json mergeable,statusCheckRollup
-
-# Workflow Health Check
-gh run list --limit 5
-
-# Environment Validation
-./scripts/environment-validation.sh preview
+# Use ONLY when GitHub web UI is unavailable
+gh pr list --state open --limit 10          # When GitHub.com is down
+gh pr view [PR_NUMBER] --json mergeable     # Offline PR analysis
+gh run list --limit 5                       # CI status without web UI
+./scripts/environment-validation.sh preview # Local environment check
 ```
 
 ### **Monitoring Scripts**
