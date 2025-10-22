@@ -19,11 +19,11 @@
 5. **[Architecture Overview](Architecture-Overview)** - Production infrastructure and tech stack  
 6. **[Frontend Architecture](Frontend-Architecture)** - React components, hooks, and development patterns
 
-### For Business Stakeholders  
+### For Business Stakeholders
 1. **[Project Status Dashboard](Project-Status-Dashboard)** - Live metrics and business progress tracking
-2. **[Executive Summary](Executive-Summary)** - Investment opportunity and production status
-3. **Performance Metrics** - See [Architecture Overview](Architecture-Overview) for current KPIs
-4. **[Market Research](Market-Research)** - User validation and market opportunity
+2. **[Executive Summary (Quick - 5 min)](Executive-Summary-Quick)** - Investment opportunity and production status
+3. **[Complete Master Plan (45 min)](Docs/business-plan/master-plan)** - Comprehensive business strategy
+4. **Performance Metrics** - See [Architecture Overview](Architecture-Overview) for current KPIs
 
 ---
 
@@ -61,12 +61,13 @@
 ## 📋 Documentation Categories
 
 ### 📊 Business Documentation
-- **[Executive Summary](Executive-Summary)** - Investment opportunity and current production status
-- **[Business Plan](Business-Plan)** - Complete strategy and market analysis  
-- **[Market Research](Market-Research)** - Primary data validation and source verification
+- **[Executive Summary (Quick - 5 min)](Executive-Summary-Quick)** - Investment opportunity and current production status
+- **[Complete Master Plan (45 min)](Docs/business-plan/master-plan)** - Comprehensive business strategy and market analysis
 - **[Financial Projections](Financial-Projections)** - Revenue model and conservative projections
-- **[User Personas](User-Personas)** - Target market analysis and customer profiles
 - **[Risk Analysis](Risk-Analysis)** - Strategic risk assessment and mitigation strategies
+- **[Market Research (Detailed)](Docs/appendices/market-research)** - Primary data validation and source verification
+- **[User Personas (Detailed)](Docs/appendices/user-personas)** - Target market analysis and customer profiles
+- **[Implementation Roadmap](Docs/business-plan/implementation-roadmap)** - Sprint-level execution plan
 
 ### 🏗️ Technical Documentation
 - **[Developer Quick Start](Developer-Quick-Start)** - Complete onboarding guide for new developers
