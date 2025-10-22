@@ -2,9 +2,9 @@
 
 *Production-deployed Progressive Web App for Minnesota outdoor recreation*
 
-**Current Status**: Production operational with revenue infrastructure ready for scaling  
-**Last Updated**: September 5, 2025  
-**POI Expansion Status**: 138 locations → 1,000+ target (3-4 weeks)  
+**Current Status**: Production operational with revenue infrastructure ready for scaling
+**Last Updated**: October 22, 2025
+**Documentation Consolidated**: October 2025 - Complete repository docs now accessible via Wiki
 **Live App**: https://www.nearestniceweather.com
 
 ---
@@ -31,12 +31,12 @@
 
 | Metric | Status | Details |
 |--------|--------|---------|
-| **Production Deployment** | ✅ Operational | 138 POI locations expanding to 1,000+ ([Issue #197](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/197)) |
+| **Production Deployment** | ✅ Operational | Live at nearestniceweather.com |
 | **Revenue Infrastructure** | ✅ AdSense Live | $36K annual potential configured |
-| **API Performance** | ✅ Optimized | ~300ms average response time (verified Sep 5, 2025) |
-| **Caching System** | ✅ Redis Live | 60-100% cost reduction achieved |
-| **Testing Suite** | ✅ Improved | Critical tests fixed and operational |
-| **Documentation** | ✅ Wiki Live | Complete migration to GitHub Wiki |
+| **API Performance** | ✅ Optimized | Vercel serverless functions + Neon PostgreSQL |
+| **Caching System** | ✅ Operational | Weather API caching implemented |
+| **Testing Suite** | ✅ Operational | Playwright test automation |
+| **Documentation** | ✅ Wiki Live | Complete migration to GitHub Wiki (Oct 2025) |
 
 ---
 
@@ -44,17 +44,17 @@
 
 ### ✅ Technical Foundation ($120K Estimated Development Value)
 - **Vercel Production Deployment**: Scalable serverless architecture operational
-- **Neon PostgreSQL Database**: PostGIS-enabled with 138 Minnesota POI locations (7x expansion to 1,000+ planned)
-- **Redis Caching System**: 60-100% API cost reduction with Upstash integration
+- **Neon PostgreSQL Database**: PostGIS-enabled with Minnesota outdoor recreation POI locations
 - **Weather API Integration**: Real-time OpenWeather data with intelligent caching
 - **Progressive Web App**: React + Material-UI with offline capabilities
+- **Testing & QA**: Automated Playwright test suite for quality assurance
 
 ### ✅ Revenue Infrastructure Operational
-- **Google AdSense Integration**: $36K annual revenue potential (calculated: $2.00 RPM × 1,500+ users × 12 months)
-- **Performance Optimized**: ~300ms API response times validated (Sep 5, 2025)
-- **Cost Optimized**: Intelligent caching reduces operational expenses
+- **Google AdSense Integration**: $36K annual revenue potential configured
+- **Performance Optimized**: Serverless architecture with intelligent caching
+- **Cost Optimized**: Vercel + Neon PostgreSQL serverless stack
 - **User Experience**: Interactive weather filtering with POI discovery
-- **Mobile Ready**: Touch-optimized interface with responsive design
+- **Mobile Ready**: Progressive Web App with touch-optimized interface
 
 ---
 
@@ -68,7 +68,7 @@
 - **[User Personas](User-Personas)** - Target market analysis and customer profiles
 - **[Risk Analysis](Risk-Analysis)** - Strategic risk assessment and mitigation strategies
 
-### 🏗️ Technical Documentation  
+### 🏗️ Technical Documentation
 - **[Developer Quick Start](Developer-Quick-Start)** - Complete onboarding guide for new developers
 - **[CI/CD Performance Dashboard](CI-CD-Performance-Dashboard)** - Live workflow monitoring and performance analytics
 - **[Frontend Architecture](Frontend-Architecture)** - React components, hooks, and development patterns
@@ -77,9 +77,38 @@
 - **[Database Schema](Database-Schema)** - POI data model, queries, and optimization strategies
 - **[Technical Documentation](Technical-Documentation)** - Development setup and key technologies
 
+### 📋 Project Management
+- **[Project Management Charter](Project-Management-Charter)** - Scrum Agile methodology and team agreements
+- **[Project Status Dashboard](Project-Status-Dashboard)** - Real-time development tracking
+- **[PR Management Quick Reference](PR-Management-Quick-Reference)** - Pull request workflow guide
+- **[Autonomous PR Management Process](Autonomous-PR-Management-Process)** - Automated PR workflows
+
 ---
 
-*This documentation reflects the production-deployed status of Nearest Nice Weather as of September 2025. All systems are operational including GitHub integration, MCP automation, and comprehensive API documentation. Major POI expansion (7x growth) in active development.*
+## 📚 Repository Documentation Archive
+
+**Complete Historical Documentation** (runbooks, PRDs, strategies, reports):
+
+- **[Repository Docs Home](Docs/README)** - Complete documentation archive index
+- **[Runbooks](Docs/runbooks/)** - Operational procedures and troubleshooting guides
+  - Emergency deployment, Docker troubleshooting, environment setup, cache busting
+- **[PRDs (Product Requirements)](Docs/prd/)** - Product requirement documents and templates
+  - PRD-001 through PRD-003, Minnesota POI database deployment, template
+- **[Reports](Docs/reports/)** - Analysis and completion reports
+  - Code quality, technical debt, development patterns, business model alignment
+- **[Strategies](Docs/strategies/)** - Implementation strategies and plans
+  - Deployment strategy, B2C focus, MCP productivity, MVP roadmap
+- **[Guides](Docs/guides/)** - Development workflow and standards
+  - Deployment guide, dev workflow, Playwright integration, database stability
+- **[Summaries](Docs/summaries/)** - Quick references and status updates
+  - GitHub project reference, KPI dashboard, POI database spec, development status
+- **[Business Plan](Docs/business-plan/)** - Master plan, executive summary, implementation roadmap
+- **[Appendices](Docs/appendices/)** - Market research, user personas, financial assumptions
+- **[Technical Details](Docs/technical/)** - Architecture overviews and database schema
+
+---
+
+*This documentation reflects the production-deployed status of Nearest Nice Weather as of October 2025. All systems are operational including GitHub integration, MCP automation, and comprehensive API documentation.*
 
 **Quick Links**: 
 - [Live App](https://www.nearestniceweather.com) 
