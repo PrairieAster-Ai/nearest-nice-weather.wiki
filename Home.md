@@ -88,13 +88,11 @@
 
 ## 📚 Repository Documentation Archive
 
-**Complete Historical Documentation** (runbooks, PRDs, strategies, reports):
+**Complete Historical Documentation** (runbooks, strategies, reports):
 
 - **[Repository Docs Home](Docs/README)** - Complete documentation archive index
 - **[Runbooks](Docs/runbooks/)** - Operational procedures and troubleshooting guides
   - Emergency deployment, Docker troubleshooting, environment setup, cache busting
-- **[PRDs (Product Requirements)](Docs/prd/)** - Product requirement documents and templates
-  - PRD-001 through PRD-003, Minnesota POI database deployment, template
 - **[Reports](Docs/reports/)** - Analysis and completion reports
   - Code quality, technical debt, development patterns, business model alignment
 - **[Strategies](Docs/strategies/)** - Implementation strategies and plans
