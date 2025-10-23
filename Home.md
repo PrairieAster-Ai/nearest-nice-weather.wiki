@@ -22,12 +22,12 @@
 ## 🚀 Quick Start
 
 ### For Developers
-1. **[Project Status Dashboard](Project-Status-Dashboard)** - Real-time development tracking and GitHub integration
-2. **[CI/CD Performance Dashboard](CI-CD-Performance-Dashboard)** - Live workflow monitoring and performance analytics
-3. **[Project Management Charter](Project-Management-Charter)** - Team agreement for Scrum Agile methodology
-4. **[Developer Quick Start](Developer-Quick-Start)** - 5-minute onboarding guide with local setup
-5. **[Architecture Overview](Architecture-Overview)** - Production infrastructure and tech stack  
-6. **[Frontend Architecture](Frontend-Architecture)** - React components, hooks, and development patterns
+1. **[Developer Quick Start](Developer-Quick-Start)** - 15-minute onboarding guide with local setup ⭐ Start Here
+2. **[Architecture Overview](Architecture-Overview)** - Production infrastructure and tech stack
+3. **[Troubleshooting FAQ](Troubleshooting-FAQ)** - Quick solutions to common issues
+4. **[Code Style Guide](Code-Style-Guide)** - Coding standards and best practices
+5. **[Project Status Dashboard](Project-Status-Dashboard)** - Real-time development tracking
+6. **[CI/CD Performance Dashboard](CI-CD-Performance-Dashboard)** - Live workflow monitoring
 
 ### For Business Stakeholders
 1. **[Project Status Dashboard](Project-Status-Dashboard)** - Live metrics and business progress tracking

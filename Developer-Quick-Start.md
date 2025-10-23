@@ -77,6 +77,44 @@ open http://localhost:3001
 
 ---
 
+## 🎯 Day 1 Checklist
+
+Complete these tasks on your first day to get fully onboarded:
+
+### Environment Setup
+- [ ] Clone repository and run `npm install`
+- [ ] Configure `.env` file with database credentials
+- [ ] Start development environment with `npm start`
+- [ ] Verify app loads at `http://localhost:3001`
+- [ ] Confirm API responds at `http://localhost:4000/api/health`
+
+### Understanding the Project
+- [ ] Read [Architecture Overview](Architecture-Overview) (10 minutes)
+- [ ] Review [Database Schema](Database-Schema) to understand POI data model
+- [ ] Browse [API Reference](API-Reference) for endpoint documentation
+- [ ] Check [Project Status Dashboard](Project-Status-Dashboard) for current priorities
+
+### Team Integration
+- [ ] Review current [GitHub Issues](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues)
+- [ ] Look at [GitHub Project Board](https://github.com/orgs/PrairieAster-Ai/projects/2) for sprint work
+- [ ] Read [Project Management Charter](Project-Management-Charter) for team processes
+- [ ] Familiarize yourself with [PR Management workflow](PR-Management-Quick-Reference)
+
+### First Code Interaction
+- [ ] Run the test suite: `npm run test`
+- [ ] Make a small test change (add a console.log somewhere)
+- [ ] Verify your change appears in the running app
+- [ ] Revert your test change
+
+### Optional (If Time Permits)
+- [ ] Read [Pure B2C Strategy](Docs/strategies/PURE-B2C-STRATEGY-2025) for product context
+- [ ] Review [Rapid Development Workflow](Docs/runbooks/RAPID-DEVELOPMENT) for velocity practices
+- [ ] Browse [Code Style Guide](Code-Style-Guide) for coding standards
+
+**Estimated Time**: 2-3 hours for complete Day 1 onboarding
+
+---
+
 ## 🗺️ Codebase Navigation
 
 ### Key Files for New Developers

@@ -23,6 +23,8 @@
 
 ### **System Architecture Diagram**
 
+#### High-Level Architecture
+
 ```
 ┌─────────────────────────────────────────────────────────┐
 │                   Frontend (PWA)                         │
@@ -62,6 +64,77 @@
 │     • Redis/Upstash (caching)                            │
 │     • Google AdSense (revenue)                           │
 └─────────────────────────────────────────────────────────┘
+```
+
+#### User Journey - POI Discovery Flow
+
+```
+1. USER OPENS APP
+   │
+   ├──> Browser loads React PWA from Vercel CDN
+   │    └──> Service Worker caches static assets
+   │
+2. USER LOCATION DETECTION
+   │
+   ├──> Browser Geolocation API requests permission
+   │    └──> EnhancedLocationManager component
+   │         ├──> If allowed: Use GPS coordinates
+   │         └──> If denied: Use IP geolocation fallback
+   │
+3. INITIAL POI LOAD
+   │
+   ├──> Frontend calls: GET /api/poi-locations-with-weather
+   │    ├──> Parameters: userLat, userLng, radius=50km (initial)
+   │    │
+   │    ├──> API queries Neon PostgreSQL:
+   │    │    SELECT * FROM poi_locations
+   │    │    WHERE ST_DWithin(coordinates, userLocation, 50km)
+   │    │    ORDER BY distance ASC
+   │    │    LIMIT 100
+   │    │
+   │    ├──> For each POI: Fetch weather from OpenWeather API
+   │    │    └──> Redis cache: 5-minute TTL (cost optimization)
+   │    │
+   │    └──> Return: [{ poi_data, weather_data, distance }]
+   │
+4. MAP RENDERING
+   │
+   ├──> Leaflet map displays POI markers
+   │    ├──> Marker color based on weather conditions
+   │    ├──> Marker size based on place_rank importance
+   │    └──> Automatic map center/zoom to show all results
+   │
+5. USER INTERACTION - WEATHER FILTERING (Optional)
+   │
+   ├──> User adjusts weather sliders (temp, wind, precip)
+   │    └──> Frontend filters POIs client-side
+   │         ├──> Hide markers that don't match criteria
+   │         └──> Update visible count badge
+   │
+6. USER CLICKS POI MARKER → Opens popup with details
+   │
+7. BACKGROUND OPERATIONS
+   │
+   ├──> Weather data refreshes every 5 minutes
+   ├──> Service Worker caches API responses
+   └──> Google AdSense displays contextual ads
+```
+
+#### Development vs Production Flow
+
+```
+LOCALHOST:
+User → localhost:3001 (Vite dev)
+     → localhost:4000 (Express API)
+     → Neon Dev Branch
+     → OpenWeather API
+
+PRODUCTION:
+User → nearestniceweather.com (Vercel CDN)
+     → /api/* (Vercel Edge Functions)
+     → Neon Production Branch
+     → OpenWeather + Redis cache
+     → Google AdSense
 ```
 
 ### **Frontend (PWA)**
