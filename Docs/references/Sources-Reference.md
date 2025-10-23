@@ -48,7 +48,7 @@
 
 ## 🗺️ POI Database Claims
 
-### **Claim**: 138 Minnesota outdoor recreation destinations
+### **Claim**: Minnesota outdoor recreation destinations
 **Validation Sources**:
 1. **Production Database Count**: Live query of poi_locations table
    - **Source**: Direct database query via production API

@@ -2,14 +2,14 @@
 
 **Date**: 2025-01-27
 **Purpose**: Evaluate Overpass API as data source for expanding Minnesota outdoor recreation POI database
-**Current State**: 138 manually curated POI locations
+**Current State**: manually curated POI database
 **Target**: Comprehensive Minnesota outdoor recreation coverage
 
 ---
 
 ## 🎯 Executive Summary
 
-The Overpass API represents a **high-potential data source** for significantly expanding our POI database with minimal implementation complexity. OpenStreetMap's community-driven data could increase our coverage from 138 to potentially **1,000+ Minnesota outdoor recreation locations** while maintaining data quality and freshness.
+The Overpass API represents a **high-potential data source** for significantly expanding our POI database with minimal implementation complexity. OpenStreetMap's community-driven data could increase our coverage to potentially **1,000+ Minnesota outdoor recreation locations** while maintaining data quality and freshness.
 
 **Recommendation**: **PROCEED** with Overpass API integration as primary POI expansion strategy.
 
@@ -20,7 +20,7 @@ The Overpass API represents a **high-potential data source** for significantly e
 ### Current POI Database (Manual Curation)
 ```sql
 -- Current schema: poi_locations table
-138 locations manually researched and verified
+locations manually researched and verified
 Coverage: Major state parks, popular trails, well-known recreation areas
 Data Quality: 100% verified, comprehensive metadata
 Maintenance: Manual updates, limited scalability
@@ -198,7 +198,7 @@ function classifyParkType(tags) {
 - [ ] Build basic Overpass API client
 - [ ] Test queries against Minnesota bounding box
 - [ ] Validate data quality for 50 sample locations
-- [ ] Compare against existing 138 POI database for overlap detection
+- [ ] Compare against existing production POI database for overlap detection
 - [ ] Establish data normalization pipeline
 
 ### Phase 2: Core Integration (Week 2-3)
@@ -232,7 +232,7 @@ function classifyParkType(tags) {
 - **Risk Mitigation**: Backup data sources ($50/month optional)
 
 ### Business Value
-- **POI Coverage**: 138 → 1,000+ locations (7x expansion)
+- **POI Coverage**: current → 1,000+ locations (7x expansion)
 - **User Engagement**: More comprehensive location discovery
 - **Market Coverage**: Complete Minnesota outdoor recreation mapping
 - **Competitive Advantage**: Most comprehensive outdoor POI database in region
@@ -240,7 +240,7 @@ function classifyParkType(tags) {
 
 ### ROI Calculation
 ```
-Current State: 138 POI locations
+Current State: Production POI database
 Expansion Potential: 1,000+ locations (7x increase)
 Development Cost: 160 hours @ $150/hour = $24,000
 Potential Revenue Increase: 7x locations = 7x user engagement = ~$252,000 annual impact
@@ -267,7 +267,7 @@ ROI: 1,050% within 12 months
 ### Business Risks
 1. **User Experience**: Poor quality POI data affects user satisfaction
    - **Mitigation**: Progressive rollout with quality monitoring
-   - **Rollback**: Maintain current 138 verified locations as baseline
+   - **Rollback**: Maintain current verified production locations as baseline
 
 2. **Development Complexity**: Overpass QL learning curve
    - **Mitigation**: Start with simple queries, use Overpass Turbo for prototyping

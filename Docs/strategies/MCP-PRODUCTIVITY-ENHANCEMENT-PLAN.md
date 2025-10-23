@@ -175,7 +175,7 @@ Business-Aligned Testing:
   business_model_validation:
     - No B2B features accidentally added ✅
     - Cities never shown instead of parks ✅
-    - 138 Minnesota POIs accessible ✅
+    - Minnesota production POIs accessible ✅
     - Ad-space preserves UX ✅
 ```
 

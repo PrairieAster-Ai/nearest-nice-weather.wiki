@@ -1,6 +1,27 @@
 # Investment Strategy - Nearest Nice Weather
 
-## Executive Summary
+---
+
+## ⚠️ **DEPRECATED DOCUMENT - DO NOT USE FOR CURRENT INVESTMENT DECISIONS**
+
+**Status**: This document contains outdated information from Q3 2025 and should NOT be used for investment decisions.
+
+**Current Investment Information**: See **[Investment-One-Pager](../../Investment-One-Pager)** for up-to-date funding details.
+
+### **Outdated Information in This Document**:
+- ❌ **Technology Stack**: References FastAPI (current: Vercel serverless functions)
+- ❌ **Technical Value**: Shows $140K (current: $120K estimated development value)
+- ❌ **Business Model**: Includes B2B tourism operator assumptions (current: 100% B2C ad-supported)
+- ❌ **Funding Amount**: Shows $25K Phase 1 funding (current: $150K seed funding)
+- ❌ **Architecture**: References architecture files that no longer exist
+
+**Last Updated**: August 2025 (Pre-B2C Pivot)
+**Deprecation Date**: October 23, 2025
+**Replacement Document**: [Investment-One-Pager](../../Investment-One-Pager) (October 2025)
+
+---
+
+## Executive Summary (DEPRECATED CONTENT BELOW)
 
 This investment strategy outlines the funding approach for Nearest Nice Weather's path to profitability and scale. Based on conservative projections from [Financial Assumptions](financial-assumptions.md) and technical foundation analysis from [Architecture Overview](../technical/architecture-overview.md).
 

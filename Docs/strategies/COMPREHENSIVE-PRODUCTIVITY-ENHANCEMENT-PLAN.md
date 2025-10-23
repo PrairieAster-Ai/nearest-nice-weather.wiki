@@ -151,7 +151,7 @@ Automated QA Gates:
     - Ensure parks/trails shown (NOT cities)
     - Validate poi_locations queries (NOT legacy locations)
     - Confirm B2C focus (NO B2B features)
-    - Check 138 Minnesota POIs accessible
+    - Check Minnesota production POIs accessible
 
   performance_validation:
     - Core Web Vitals monitoring

@@ -113,7 +113,7 @@ See the main Wiki for current technical documentation:
 
 ### **Current Production Status**
 - **Live Application**: https://www.nearestniceweather.com
-- **POI Database**: 138 Minnesota parks, trails, and outdoor destinations
+- **POI Database**: Minnesota parks, trails, and outdoor destinations
 - **Revenue Infrastructure**: Google AdSense operational ($36K annual potential)
 - **Technical Documentation**: Complete architecture and API reference
 - **Development Tools**: Unified development environment with health monitoring

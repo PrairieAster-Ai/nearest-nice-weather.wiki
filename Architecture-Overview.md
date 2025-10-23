@@ -15,7 +15,8 @@
 - **Users**: Casual outdoor enthusiasts seeking parks/trails with nice weather
 - **Scale**: Minnesota outdoor recreation POI database with expansion capability via Overpass API
 - **Revenue**: Ad-supported free platform (Google AdSense operational)
-- **Target**: 10,000+ monthly active users, $36K annual revenue potential
+- **Target**: 10,000+ monthly active users, $240K+ annual revenue potential
+- **Year 1 Milestone**: 5,000 users, $126K annual revenue (Month 12 target)
 
 ---
 
@@ -379,7 +380,7 @@ const nearbyPOIs = await fetchPOIsWithWeather({
 
 **Repository**: [PrairieAster-Ai/nearest-nice-weather](https://github.com/PrairieAster-Ai/nearest-nice-weather)
 **Project Board**: [NearestNiceWeather.com App Development](https://github.com/orgs/PrairieAster-Ai/projects/2)
-**Active Development**: [POI Expansion Capability (Issue #197)](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/197)
+**Expansion Capability**: POI database expansion via Overpass API integration (deployment: post-market validation)
 **All Issues**: [Issues & Bug Reports](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues)
 
 ---

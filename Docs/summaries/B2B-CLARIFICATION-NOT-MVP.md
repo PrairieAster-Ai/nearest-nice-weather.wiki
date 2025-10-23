@@ -33,7 +33,7 @@
 ## ✅ What IS Actually Implemented
 
 ### **Pure B2C Features**
-1. **POI Discovery**: 138 Minnesota outdoor recreation destinations
+1. **POI Discovery**: Minnesota outdoor recreation destinations
 2. **Weather Integration**: Real-time weather for activity planning
 3. **Distance Navigation**: Find nearest parks with nice weather
 4. **User Feedback**: Simple feedback collection system
