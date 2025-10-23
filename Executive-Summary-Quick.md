@@ -7,7 +7,7 @@
 
 ## Investment Opportunity
 
-Nearest Nice Weather is a **production-deployed Progressive Web App** that matches Minnesota outdoor enthusiasts with optimal weather conditions at 138+ outdoor recreation locations. The platform is operational with revenue infrastructure ready for user acquisition and scaling.
+Nearest Nice Weather is a **production-deployed Progressive Web App** that matches Minnesota outdoor enthusiasts with optimal weather conditions at comprehensive outdoor recreation locations. The platform is operational with revenue infrastructure ready for user acquisition and scaling.
 
 **Seeking**: $150,000 seed funding for user acquisition and market validation
 **Timeline**: 12 months to 5,000+ monthly active users
@@ -18,14 +18,14 @@ Nearest Nice Weather is a **production-deployed Progressive Web App** that match
 
 ### Technical Foundation ($120,000 Development Value)
 - ✅ **Production deployed**: Vercel serverless architecture operational
-- ✅ **138 POI locations**: Real Minnesota parks, trails, forests, nature centers
+- ✅ **Minnesota POI database**: Real Minnesota parks, trails, forests, nature centers
 - ✅ **Weather integration**: Real-time OpenWeather API with 60-100% cost reduction
 - ✅ **Revenue ready**: Google AdSense configured and operational
 - ✅ **Performance validated**: ~300ms API response, <1s page loads
 
 ### Early-Stage Metrics
 - **Current Users**: Pre-marketing launch (early adopter phase)
-- **POI Database**: 138 verified locations (expanding to 1,000+ via Issue #197)
+- **POI Database**: verified production POI database (expanding to 1,000+ via Issue #197)
 - **API Performance**: Production-tested and optimized
 - **Current Revenue**: $0 (AdSense configured, awaiting user scale)
 - **Geography**: Minnesota-focused with expansion-ready architecture

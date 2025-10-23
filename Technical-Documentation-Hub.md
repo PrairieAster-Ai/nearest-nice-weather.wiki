@@ -47,7 +47,7 @@ Deep technical understanding:
 
 ### **Database Design**
 - **[Database Schema](Database-Schema)** - POI data model
-  - `poi_locations` table (138 Minnesota outdoor POIs)
+  - `poi_locations` table (comprehensive Minnesota outdoor POIs)
   - `user_feedback` table
   - Geographic queries and optimization
   - Data seeding and migration procedures
@@ -144,7 +144,7 @@ Deep technical understanding:
 - **Deployment**: Vercel platform
 
 ### **Performance Metrics**
-- **API Response**: ~300ms average (138 POIs)
+- **API Response**: ~300ms average (comprehensive POIs)
 - **Page Load**: Sub-1s with CDN delivery
 - **Cache Hit Rate**: Redis operational
 - **Database**: PostGIS-optimized geographic queries
@@ -174,4 +174,4 @@ Deep technical understanding:
 
 ---
 
-*Last updated October 2025. Technical documentation reflects production-deployed architecture with 138 POI locations operational.*
+*Last updated October 2025. Technical documentation reflects production-deployed architecture with comprehensive POI locations operational.*

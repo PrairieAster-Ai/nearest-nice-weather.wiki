@@ -75,7 +75,7 @@ Comprehensive business analysis:
 
 **Revenue Model**: Ad-supported free platform (Google AdSense operational)
 
-**Current Status**: Production deployed with 138 POI locations, ready for user acquisition
+**Current Status**: Production deployed with production POI locations, ready for user acquisition
 
 **Unique Value**: Weather-enhanced POI discovery - "Find the nearest parks with nice weather"
 
@@ -85,7 +85,7 @@ Comprehensive business analysis:
 
 | Metric | Current Status | Target |
 |--------|---------------|--------|
-| **POI Locations** | 138 Minnesota outdoor destinations | 1,000+ ([Issue #197](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/197)) |
+| **POI Locations** | Minnesota outdoor destinations | 1,000+ ([Issue #197](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/197)) |
 | **Technical Value** | $120,000 foundation complete | Operational |
 | **Revenue Infrastructure** | Google AdSense live | $36K annual potential |
 | **User Target** | Production ready | 10,000+ monthly active users |
@@ -98,7 +98,7 @@ Comprehensive business analysis:
 ### **Technical Context**
 - **[Architecture Overview](Architecture-Overview)** - Technical foundation supporting business model
 - **[API Reference](API-Reference)** - POI discovery and weather integration endpoints
-- **[Database Schema](Database-Schema)** - POI data model (138 outdoor recreation destinations)
+- **[Database Schema](Database-Schema)** - POI data model (outdoor recreation destinations)
 
 ### **Project Management**
 - **[Project Status Dashboard](Project-Status-Dashboard)** - Real-time business progress tracking

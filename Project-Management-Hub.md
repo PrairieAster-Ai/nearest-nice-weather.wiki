@@ -128,7 +128,7 @@ Learn project governance:
 - **Technical Debt**: Tracked issues and remediation progress
 
 ### **Business Metrics** (tracked in Project Status Dashboard)
-- **POI Locations**: 138 → 1,000+ ([Issue #197](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/197))
+- **POI Locations**: comprehensive → 1,000+ ([Issue #197](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/197))
 - **API Performance**: ~300ms average response time
 - **User Engagement**: Feedback submissions and ratings
 - **Revenue Infrastructure**: AdSense operational

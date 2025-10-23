@@ -22,7 +22,7 @@
 
 **The Problem**: People waste time checking weather for multiple locations manually, or worse, drive to outdoor destinations only to find bad weather conditions.
 
-**Our Solution**: Interactive map showing 138+ outdoor recreation locations with real-time weather data and intelligent filtering. Find the nearest place with nice weather in under 30 seconds.
+**Our Solution**: Interactive map showing comprehensive outdoor recreation locations with real-time weather data and intelligent filtering. Find the nearest place with nice weather in under 30 seconds.
 
 **Live App**: [www.nearestniceweather.com](https://www.nearestniceweather.com) (deployed and operational)
 
@@ -32,14 +32,14 @@
 
 ### Technical Foundation
 - ✅ **Production deployed**: Vercel serverless architecture operational
-- ✅ **138 POI locations**: Real Minnesota parks, trails, forests, nature centers
+- ✅ **Minnesota POI database**: Real Minnesota parks, trails, forests, nature centers
 - ✅ **Weather integration**: Real-time OpenWeather API with intelligent caching
 - ✅ **Revenue ready**: Google AdSense configured and operational
 - ✅ **Development value**: $120,000 estimated technical foundation
 
 ### Early-Stage Metrics
 - **Current Users**: Early adopter phase (pre-marketing launch)
-- **POI Database**: 138 locations (expanding to 1,000+ via Issue #197)
+- **POI Database**: production POI database (expanding to 1,000+ via Issue #197)
 - **API Performance**: ~300ms average response time (target <500ms)
 - **Revenue**: $0 (AdSense configured, awaiting user scale)
 - **Geography**: Minnesota focus with expansion-ready architecture
@@ -144,7 +144,7 @@ LTV/CAC Ratio:          3.8:1 (target >3:1 for consumer apps)
    - No app store fees (Progressive Web App)
 
 4. **Geographic Moat** (Minnesota-Specific POI Data)
-   - 138+ verified outdoor locations (expanding to 1,000+)
+   - comprehensive verified outdoor locations (expanding to 1,000+)
    - Local partnerships and community connections
    - Regional SEO and content authority
 

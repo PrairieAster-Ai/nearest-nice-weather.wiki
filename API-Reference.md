@@ -2,7 +2,7 @@
 
 *Complete API documentation for the production-deployed weather intelligence platform*
 
-**Current Status**: Production operational with 138 Minnesota outdoor recreation POI locations  
+**Current Status**: Production operational with Minnesota outdoor recreation POI locations  
 **Live API**: https://www.nearestniceweather.com/api/  
 **Last Updated**: January 2025
 
@@ -62,7 +62,7 @@
     }
   ],
   "metadata": {
-    "total_found": 138,
+    "total_found": 200,
     "filtered_count": 25,
     "user_location": [44.9537, -93.0900],
     "filter_stats": {
@@ -128,7 +128,7 @@
 ### Real Weather Service (Production)
 - **Provider**: OpenWeather API
 - **Update Frequency**: Every 5 minutes (cached)
-- **Coverage**: All 138 POI locations
+- **Coverage**: All production POI locations
 - **Fallback**: Intelligent degradation if API unavailable
 
 ### Caching Strategy
@@ -162,7 +162,7 @@ CREATE INDEX idx_poi_locations_coords ON poi_locations USING GIST (
 ```
 
 ### Current Data
-- **138 Minnesota Locations**: State parks, trails, recreation areas
+- **Minnesota POI Database**: State parks, trails, recreation areas, nature centers
 - **Geographic Coverage**: Statewide Minnesota outdoor destinations
 - **Data Quality**: Verified coordinates and descriptions
 
@@ -293,6 +293,6 @@ const weatherData = await getWeatherWithFallback(poi);
 
 ---
 
-*This API documentation reflects the current production deployment of Nearest Nice Weather with real weather integration and 138 Minnesota outdoor recreation destinations.*
+*This API documentation reflects the current production deployment of Nearest Nice Weather with real weather integration and comprehensive Minnesota outdoor recreation destinations.*
 
 **Quick Links**: [Live App](https://www.nearestniceweather.com) | [GitHub Repository](https://github.com/PrairieAster-Ai/nearest-nice-weather) | [Architecture Overview](Architecture-Overview)

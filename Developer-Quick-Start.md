@@ -3,9 +3,9 @@
 *Complete onboarding guide for new developers joining the outdoor recreation platform*
 
 **Project**: Production-deployed B2C outdoor recreation discovery platform  
-**Current Status**: 138 Minnesota POI locations live with weather integration  
+**Current Status**: Minnesota POI locations live with weather integration  
 **Last Updated**: September 5, 2025  
-**Development Focus**: POI expansion from 138 to 1,000+ locations (Issue #197)
+**Development Focus**: POI expansion via Overpass API integration locations (Issue #197)
 
 ---
 
@@ -17,7 +17,7 @@
 
 **Tech Stack**: React + TypeScript + Material-UI frontend, Node.js/Vercel serverless backend, Neon PostgreSQL database
 
-**Business Context**: 138 Minnesota outdoor POIs expanding to 1,000+ via Overpass API integration, targeting 10,000+ casual outdoor enthusiasts, ad-supported free platform
+**Business Context**: Minnesota outdoor POIs expanding to 1,000+ via Overpass API integration, targeting 10,000+ casual outdoor enthusiasts, ad-supported free platform
 
 ---
 
@@ -73,7 +73,7 @@ curl "http://localhost:4000/api/poi-locations-with-weather?limit=5"
 open http://localhost:3001
 ```
 
-**Expected Result**: Interactive map showing 138+ Minnesota outdoor recreation locations with real-time weather data.
+**Expected Result**: Interactive map showing comprehensive Minnesota outdoor recreation locations with real-time weather data.
 
 ---
 
@@ -414,12 +414,12 @@ NODE_ENV=development DEBUG=api:* node dev-api-server.js
 ### Business Model Understanding
 - **Target Users**: Casual outdoor enthusiasts in Minnesota
 - **Primary Use Case**: "Find parks with nice weather for weekend activities"
-- **Data Model**: 138 outdoor recreation POIs (NOT cities or weather stations)
+- **Data Model**: outdoor recreation POIs (NOT cities or weather stations)
 - **Revenue**: Ad-supported free platform with Google AdSense integration
 
 ### Technical Architecture
 - **Dual API**: Express.js (development) + Vercel Functions (production)
-- **Database**: Neon PostgreSQL with poi_locations table (138 verified locations)
+- **Database**: Neon PostgreSQL with poi_locations table (verified locations)
 - **Frontend**: React SPA with Material-UI and Leaflet maps
 - **State Management**: React Query + localStorage for persistence
 - **Caching**: Redis for weather data (60-100% cost reduction)

@@ -57,7 +57,7 @@
 - Not focused on outdoor activities
 
 **Why We're Different**:
-- ✅ Outdoor recreation POI database (138+ locations)
+- ✅ Outdoor recreation POI database (comprehensive Minnesota coverage)
 - ✅ Instant comparison across multiple outdoor locations
 - ✅ Weather filtering for activity preferences
 - ✅ Minnesota-specific outdoor expertise
@@ -204,7 +204,7 @@
 | Feature | Nearest Nice Weather | Weather.com | AllTrails | OnX | Google Maps |
 |---------|---------------------|-------------|-----------|-----|-------------|
 | **Real-time Weather** | ✅ POI-specific | ✅ City-level | ⚠️ Basic | ⚠️ Basic | ❌ None |
-| **Outdoor POI Database** | ✅ 138+ (→1,000+) | ❌ None | ✅ 500K trails | ⚠️ Limited | ⚠️ Generic |
+| **Outdoor POI Database** | ✅ comprehensive database with expansion capability | ❌ None | ✅ 500K trails | ⚠️ Limited | ⚠️ Generic |
 | **Weather Filtering** | ✅ Yes | ❌ No | ❌ No | ❌ No | ❌ No |
 | **Activity Focus** | ✅ Outdoor Rec | ❌ General | ✅ Hiking | ⚠️ Backcountry | ❌ General |
 | **Price** | Free | Free | $36/year | $30-100/year | Free |
@@ -222,7 +222,7 @@
 **Advantage**: National competitors can't match local expertise and curated locations
 **Timeline**: 12-18 months to establish market authority
 **Execution**:
-- 1,000+ Minnesota POI database (vs. 138 current)
+- 1,000+ Minnesota POI database (with expansion capability)
 - Local outdoor influencer partnerships
 - Minnesota DNR and outdoor retailer relationships
 - Regional SEO and content authority
@@ -362,7 +362,7 @@
 **Target**: Casual outdoor enthusiasts (not hardcore backcountry)
 **Need**: Weather-optimized local activity planning (not multi-day expedition planning)
 **Current Solutions**: Manual checking of weather for multiple locations (time-consuming)
-**Our Advantage**: Automated weather comparison across 138+ (→1,000+) outdoor locations
+**Our Advantage**: Automated weather comparison across comprehensive database with expansion capability outdoor locations
 
 ### **Market Size**
 - **Minneapolis Metro**: 3.7M population

@@ -13,7 +13,7 @@
 
 - **Purpose**: B2C outdoor recreation discovery platform for Minnesota
 - **Users**: Casual outdoor enthusiasts seeking parks/trails with nice weather
-- **Scale**: 138 POI locations (expanding to 1,000+ via [Issue #197](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/197))
+- **Scale**: Minnesota outdoor recreation POI database with expansion capability via Overpass API
 - **Revenue**: Ad-supported free platform (Google AdSense operational)
 - **Target**: 10,000+ monthly active users, $36K annual revenue potential
 
@@ -49,7 +49,7 @@
 ┌─────────────────────────────────────────────────────────┐
 │              Database (Cloud)                            │
 │           Neon PostgreSQL (Serverless)                   │
-│     • poi_locations table (138 outdoor POIs)            │
+│     • poi_locations table (MN outdoor POIs)             │
 │     • user_feedback table                                │
 │     • Deprecated: locations, weather_conditions          │
 └─────────────────────────────────────────────────────────┘
@@ -152,7 +152,7 @@ User → nearestniceweather.com (Vercel CDN)
 
 ### **Database (Cloud)**
 - **Neon PostgreSQL** - Serverless database with PostGIS extensions
-- **POI Locations**: 138 Minnesota outdoor recreation destinations
+- **POI Locations**: Minnesota outdoor recreation destinations (parks, trails, nature centers)
 - **User Feedback**: Engagement tracking and user insights
 - **Geographic Indexes** - Optimized proximity queries
 
@@ -191,7 +191,7 @@ CREATE TABLE poi_locations (
     )
 );
 
--- Current data: 138 Minnesota outdoor recreation destinations
+-- Current data: Minnesota outdoor recreation destinations
 ```
 
 ### **Secondary Table: `user_feedback`**
@@ -292,15 +292,15 @@ const nearbyPOIs = await fetchPOIsWithWeather({
 ## 📊 Performance Characteristics
 
 ### **Production Metrics** *(Last Verified: October 22, 2025)*
-- **API Response Time**: ~300ms average for 138 POIs (targeting <500ms with 1,000+ POIs)
+- **API Response Time**: ~300ms average (targeting <500ms with database expansion)
 - **Database Queries**: PostGIS-optimized geographic proximity searches
 - **Cache Hit Rate**: Redis integration operational with intelligent caching
 - **Weather API Cost**: 60-100% reduction through caching strategy
 - **User Experience**: Sub-1s page load times with CDN delivery
 
 ### **Scalability Validation**
-- **Current Load**: 138 POIs, production-tested
-- **Target Capacity**: Architected for 1,000+ POI expansion ([Issue #197](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/197))
+- **Current Load**: Production-tested with Minnesota POI database
+- **Target Capacity**: Architected for significant expansion via Overpass API integration
 - **API Performance**: Serverless auto-scaling validated under load
 - **Caching Strategy**: Redis layer reduces external API dependencies
 - **Revenue Scaling**: AdSense infrastructure ready for traffic growth
