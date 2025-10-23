@@ -98,23 +98,11 @@
 
 ## 📚 Repository Documentation Archive
 
-**Complete Historical Documentation** (runbooks, strategies, reports):
+**Complete Historical Documentation** - Runbooks, strategies, reports, and detailed analysis documents:
 
-- **[Repository Docs Home](Docs/README)** - Complete documentation archive index
-- **[Runbooks](Docs/runbooks/)** - Operational procedures and troubleshooting guides
-  - Emergency deployment, Docker troubleshooting, environment setup, cache busting
-- **[Reports](Docs/reports/)** - Analysis and completion reports
-  - Code quality, technical debt, development patterns
-- **[Strategies](Docs/strategies/)** - Implementation strategies and plans
-  - Deployment strategy, B2C focus, MCP productivity, MVP roadmap
-- **[Guides](Docs/guides/)** - Development workflow and standards
-  - Deployment guide, dev workflow, Playwright integration, database stability
-- **[Summaries](Docs/summaries/)** - Quick references and status updates
-  - GitHub project reference, KPI dashboard, POI database spec, development status
-- **[Business Plan](Docs/business-plan/)** - Master plan, executive summary, implementation roadmap
-- **[Appendices](Docs/appendices/)** - Market research, user personas, financial assumptions
-- **[Architecture Analysis](Docs/architecture/)** - Dual API mitigation strategies
-- **[Capabilities Assessment](Docs/capabilities/)** - Technical capability evaluations
+- **[Repository Docs Home](Docs/README)** - Complete documentation archive index with navigation to all subdirectories
+
+**Note**: The Docs/ folder contains 74+ additional documentation files organized in subdirectories. Access the [Repository Docs Home](Docs/README) for the complete index and navigation.
 
 ---
 
