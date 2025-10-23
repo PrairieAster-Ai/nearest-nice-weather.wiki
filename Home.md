@@ -29,11 +29,13 @@
 5. **[Project Status Dashboard](Project-Status-Dashboard)** - Real-time development tracking
 6. **[CI/CD Performance Dashboard](CI-CD-Performance-Dashboard)** - Live workflow monitoring
 
-### For Business Stakeholders
-1. **[Project Status Dashboard](Project-Status-Dashboard)** - Live metrics and business progress tracking
-2. **[Executive Summary (Quick - 5 min)](Executive-Summary-Quick)** - Investment opportunity and production status
-3. **[Complete Master Plan (45 min)](Docs/business-plan/master-plan)** - Comprehensive business strategy
-4. **Performance Metrics** - See [Architecture Overview](Architecture-Overview) for current KPIs
+### For Investors & Business Stakeholders
+1. **[Investment One-Pager](Investment-One-Pager)** - **START HERE** - 2-page investment opportunity (5 min) ⭐
+2. **[Executive Summary](Executive-Summary-Quick)** - B2C business model and traction (5 min)
+3. **[Competitive Positioning](Competitive-Positioning)** - Market analysis and defensibility (15 min)
+4. **[Financial Projections](Financial-Projections)** - B2C-only revenue model and unit economics (20 min)
+5. **[Risk Analysis](Risk-Analysis)** - Comprehensive risk assessment and mitigation (15 min)
+6. **[Project Status Dashboard](Project-Status-Dashboard)** - Live technical metrics and development tracking
 
 ---
 
