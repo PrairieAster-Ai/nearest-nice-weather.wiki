@@ -96,13 +96,32 @@
 
 ---
 
-## 📚 Repository Documentation Archive
+## 📚 Additional Documentation
 
-**Complete Historical Documentation** - Runbooks, strategies, reports, and detailed analysis documents:
+### 🔧 Operational Runbooks
+- **[Emergency Deployment Procedures](Docs/runbooks/emergency-deployment-procedures)** - Incident response and hotfix protocols
+- **[Rapid Development Workflow](Docs/runbooks/RAPID-DEVELOPMENT)** - High-speed experimentation (2-5 minute cycles)
+- **[Environment Setup Automation](Docs/runbooks/environment-setup-automation)** - Team onboarding procedures
+- **[Database Environment Management](Docs/runbooks/database-environment-management)** - Neon branching strategy
+- **[Blank Screen Troubleshooting](Docs/runbooks/blank-screen-troubleshooting)** - Common production issue resolution
 
-- **[Repository Docs Home](Docs/README)** - Complete documentation archive index with navigation to all subdirectories
+### 🎯 Strategic Planning
+- **[Pure B2C Strategy 2025](Docs/strategies/PURE-B2C-STRATEGY-2025)** - Product focus and market positioning
+- **[MVP to Post-MVP Roadmap](Docs/strategies/MVP-TO-POST-MVP-AGILE-ROADMAP)** - Feature planning timeline
+- **[Deployment Strategy](Docs/strategies/DEPLOYMENT-STRATEGY)** - Release management approach
+- **[Ad Integration Strategy](Docs/strategies/AD-INTEGRATION-STRATEGY-2025)** - Revenue implementation
 
-**Note**: The Docs/ folder contains 74+ additional documentation files organized in subdirectories. Access the [Repository Docs Home](Docs/README) for the complete index and navigation.
+### 📋 Quick References
+- **[GitHub Project Reference](Docs/summaries/GITHUB-PROJECT-REFERENCE)** - Project board structure and workflows
+- **[KPI Dashboard](Docs/summaries/KPI-DASHBOARD)** - Key performance indicators
+- **[Development Status](Docs/summaries/DEVELOPMENT-STATUS)** - Current implementation state
+- **[Composite Persona 2025](Docs/summaries/COMPOSITE-PERSONA-2025)** - Target user profiles
+
+### 📊 Business Documentation
+- **[Complete Master Plan](Docs/business-plan/master-plan)** - Comprehensive business strategy
+- **[Implementation Roadmap](Docs/business-plan/implementation-roadmap)** - Sprint-level execution plan
+- **[Market Research](Docs/appendices/market-research)** - Validated market data
+- **[User Personas](Docs/appendices/user-personas)** - Target market analysis
 
 ---
 
