@@ -322,14 +322,13 @@ resolve: merge conflicts with main for [PACKAGE] update
 
 ### **Claude Code Resources**
 - [Claude Code Documentation](https://docs.anthropic.com/en/docs/claude-code)
-- [GitHub Tools Context Guide](../GITHUB-TOOLS-CONTEXT.md)
-- [GitHub Project Manager MCP](https://github.com/PrairieAster-Ai/nearest-nice-weather/wiki/GITHUB-PROJECT-REFERENCE)
+- [GitHub Project Reference](Docs/summaries/GITHUB-PROJECT-REFERENCE)
 
 ### **Technical References**
 - [GitHub CLI PR Management](https://cli.github.com/manual/gh_pr)
 - [npm Dependency Management](https://docs.npmjs.com/cli/v8/commands/npm-install)
 - [Semantic Versioning](https://semver.org/)
-- [Repository Workflow Documentation](./CI-CD-Pipeline-Guide.md)
+- [CI/CD Performance Dashboard](CI-CD-Performance-Dashboard)
 
 ---
 

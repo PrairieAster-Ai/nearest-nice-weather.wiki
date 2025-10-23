@@ -308,4 +308,4 @@ Risk analysis demonstrates manageable exposure with strong foundational mitigati
 
 ---
 
-**Related Documentation**: [Business Plan](Business-Plan) | [Financial Projections](Financial-Projections) | [Market Research](Market-Research)
+**Related Documentation**: [Business Plan](Docs/business-plan/master-plan) | [Financial Projections](Financial-Projections) | [Market Research](Docs/appendices/market-research)
