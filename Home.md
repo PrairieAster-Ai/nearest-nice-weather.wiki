@@ -9,6 +9,16 @@
 
 ---
 
+## 🏢 Documentation Hubs
+
+**Quick access to organized documentation by category:**
+
+- **[🏢 Business Documentation Hub](Business-Documentation-Hub)** - Strategy, market research, financial projections
+- **[💻 Technical Documentation Hub](Technical-Documentation-Hub)** - Architecture, API reference, development guides
+- **[📊 Project Management Hub](Project-Management-Hub)** - Status dashboards, governance, processes
+
+---
+
 ## 🚀 Quick Start
 
 ### For Developers
