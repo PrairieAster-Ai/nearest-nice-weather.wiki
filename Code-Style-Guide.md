@@ -5,6 +5,46 @@
 
 ---
 
+## 🤖 Accelerate Code Quality with Claude AI
+
+Claude Code can help you write clean, consistent code that passes all quality checks:
+
+### Code Review & Style Compliance
+```
+💬 "Review my code changes for style guide compliance"
+💬 "Help me fix these ESLint errors: [paste errors]"
+💬 "Make sure my TypeScript types are correct"
+💬 "Check if my code follows the project's naming conventions"
+```
+
+### Writing Quality Code
+```
+💬 "Write a new React component that follows our style guide"
+💬 "Add TypeScript types to this existing code"
+💬 "Refactor this code to follow best practices"
+💬 "Help me organize these imports according to the style guide"
+```
+
+### Testing & Quality Gates
+```
+💬 "Write tests for this component following our patterns"
+💬 "Fix TypeScript compilation errors"
+💬 "Why is ESLint complaining about this code?"
+💬 "Run the quality checks and fix any issues"
+```
+
+### Learning & Understanding
+```
+💬 "Explain why this ESLint rule exists"
+💬 "Show me examples of good vs bad code for [pattern]"
+💬 "What's the correct way to handle unused parameters?"
+💬 "Walk me through the commit message format"
+```
+
+**Pro Tip**: Claude Code understands the entire codebase and can show you existing examples of correct patterns. Ask for examples from the codebase before writing new code.
+
+---
+
 ## 🎯 Overview
 
 This project uses automated tools to enforce code quality:

@@ -77,6 +77,26 @@ open http://localhost:3001
 
 ---
 
+## 🤖 Accelerate with Claude AI
+
+**New to the project?** Use Claude Code to speed up common tasks:
+
+```
+💬 "Help me set up my development environment for the Nearest Nice Weather project"
+💬 "Explain the architecture of this codebase"
+💬 "Walk me through making my first contribution"
+💬 "What should I work on as a new developer?"
+💬 "Debug why my local environment isn't starting"
+```
+
+**Pro Tips**:
+- Claude Code has access to the entire codebase and documentation
+- Ask for explanations of any code you don't understand
+- Request help debugging errors with full error messages
+- Get code review feedback before submitting PRs
+
+---
+
 ## 🎯 Day 1 Checklist
 
 Complete these tasks on your first day to get fully onboarded:

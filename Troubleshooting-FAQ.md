@@ -5,6 +5,39 @@
 
 ---
 
+## 🤖 Get Instant Help with Claude AI
+
+Before diving into manual troubleshooting, try asking Claude Code:
+
+```
+💬 "My npm install is failing with permission errors, how do I fix it?"
+💬 "Port 3001 is already in use, help me resolve this"
+💬 "I'm getting database connection errors, diagnose the issue"
+💬 "The tests are failing, help me understand why"
+💬 "My build is failing with TypeScript errors, fix them"
+```
+
+**How to Get Better Help from Claude**:
+1. **Include the full error message** - Copy/paste the entire error output
+2. **Share what you've tried** - "I already tried X and Y"
+3. **Provide context** - "This happened after I did X"
+4. **Ask for explanation** - "Why did this error occur?"
+
+**Example Effective Prompt**:
+```
+💬 "I'm getting this error when running npm start:
+[paste full error]
+
+I've already tried:
+- Running npm install
+- Checking my Node version (it's 20.18.0)
+- Restarting my computer
+
+What should I try next?"
+```
+
+---
+
 ## 🚨 Quick Diagnostic Checklist
 
 Before diving into specific issues, run through this checklist:

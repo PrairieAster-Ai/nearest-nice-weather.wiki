@@ -5,11 +5,55 @@
 
 ---
 
+## 🤖 Accelerate Your First Contribution with Claude AI
+
+Claude Code can help you through every step of your first contribution:
+
+### Finding Work
+```
+💬 "What are some good first issues I could work on?"
+💬 "Find issues labeled 'good-first-issue' that match my skills"
+💬 "I'm comfortable with React/TypeScript, what should I work on?"
+```
+
+### Understanding the Issue
+```
+💬 "Explain issue #123 and what needs to be done"
+💬 "Show me the code related to this issue"
+💬 "What files do I need to modify to fix this?"
+```
+
+### Making Changes
+```
+💬 "Help me implement the solution for issue #123"
+💬 "Review my changes before I commit"
+💬 "Make sure my code follows the style guide"
+💬 "Write tests for the changes I just made"
+```
+
+### Preparing Your PR
+```
+💬 "Generate a PR description for my changes"
+💬 "Create a commit message following our conventions"
+💬 "Check if I've covered all the PR checklist items"
+```
+
+### Addressing Feedback
+```
+💬 "The reviewer asked me to [feedback]. How should I address this?"
+💬 "Help me understand this code review comment"
+💬 "Update my code based on this review feedback: [paste comment]"
+```
+
+**Pro Tip**: Claude Code can see your entire repository context, so it understands what you're working on and can give specific, actionable advice.
+
+---
+
 ## 🎯 Overview
 
 This guide walks you through making your first contribution to Nearest Nice Weather, from finding an issue to getting your PR merged.
 
-**Estimated Time**: 1-2 hours for your first contribution
+**Estimated Time**: 1-2 hours for your first contribution (or 30 minutes with Claude AI assistance!)
 
 ---
 
