@@ -104,7 +104,7 @@
 - **[Runbooks](Docs/runbooks/)** - Operational procedures and troubleshooting guides
   - Emergency deployment, Docker troubleshooting, environment setup, cache busting
 - **[Reports](Docs/reports/)** - Analysis and completion reports
-  - Code quality, technical debt, development patterns, business model alignment
+  - Code quality, technical debt, development patterns
 - **[Strategies](Docs/strategies/)** - Implementation strategies and plans
   - Deployment strategy, B2C focus, MCP productivity, MVP roadmap
 - **[Guides](Docs/guides/)** - Development workflow and standards
@@ -113,7 +113,8 @@
   - GitHub project reference, KPI dashboard, POI database spec, development status
 - **[Business Plan](Docs/business-plan/)** - Master plan, executive summary, implementation roadmap
 - **[Appendices](Docs/appendices/)** - Market research, user personas, financial assumptions
-- **[Technical Details](Docs/technical/)** - Architecture overviews and database schema
+- **[Architecture Analysis](Docs/architecture/)** - Dual API mitigation strategies
+- **[Capabilities Assessment](Docs/capabilities/)** - Technical capability evaluations
 
 ---
 
