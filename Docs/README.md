@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Business Plan](https://img.shields.io/badge/Status-In%20Development-orange)](./business-plan/master-plan.md)
-[![Technical Foundation](https://img.shields.io/badge/Technical-Ready-green)](./technical/)
+[![Technical Foundation](https://img.shields.io/badge/Technical-Ready-green)](../Architecture-Overview)
 
 ---
 
@@ -36,13 +36,18 @@ Ultra-simple Progressive Web App solving a daily problem: "Where is the nearest 
 - **[💰 Financial Assumptions](./appendices/financial-assumptions.md)** - Conservative projection methodology
 
 ### **Technical Foundation**
-- **[🏗️ Technical Architecture](./technical/architecture-overview.md)** - System design and implementation
-- **[🐳 Development Environment](./technical/docker-compose.yml)** - Complete development setup
-- **[🗄️ Database Schema](./technical/database-schema.sql)** - PostgreSQL + PostGIS implementation
+See the main Wiki for current technical documentation:
+- **[🏗️ Architecture Overview](../Architecture-Overview)** - Current production architecture (Vercel + React + Neon PostgreSQL)
+- **[🗄️ Database Schema](../Database-Schema)** - POI data model and queries
+- **[📚 API Reference](../API-Reference)** - Complete API documentation
+- **[⚙️ Developer Quick Start](../Developer-Quick-Start)** - Development environment setup
 
-### **Session Work**
-- **[📝 Session Notes](./sessions/)** - Focused work from each collaboration session
-- **[✅ Action Items](./sessions/action-items.md)** - Current priorities and next steps
+### **Operational Documentation**
+- **[📝 Runbooks](./runbooks/)** - Operational procedures and troubleshooting
+- **[📊 Reports](./reports/)** - Analysis and completion reports
+- **[🎯 Strategies](./strategies/)** - Implementation strategies and plans
+- **[📋 Summaries](./summaries/)** - Quick references and status updates
+- **[🔧 Guides](./guides/)** - Development workflow and standards
 
 ---
 
@@ -55,9 +60,9 @@ Ultra-simple Progressive Web App solving a daily problem: "Where is the nearest 
 4. **Risk Assessment**: [Comprehensive Risk Analysis](./appendices/risk-analysis.md) with mitigation strategies
 
 ### **For Technical Review**
-1. **Technical Validation**: [Architecture Implementation Status](./technical/architecture-overview.md#implementation-status-update)
-2. **Database Design**: [Complete Schema Documentation](./technical/database-schema.sql) with PostGIS implementation
-3. **Development Environment**: [Docker Deployment Setup](./technical/docker-compose.yml) for hands-on evaluation
+1. **Technical Validation**: [Architecture Overview](../Architecture-Overview) - Current production implementation
+2. **Database Design**: [Database Schema](../Database-Schema) - POI data model with PostGIS
+3. **API Documentation**: [API Reference](../API-Reference) - Complete endpoint documentation
 4. **Implementation Plan**: [Sprint-Level Execution](./business-plan/implementation-roadmap.md#detailed-sprint-planning-26-week-mvp-development)
 
 ### **For Partners**
@@ -99,18 +104,19 @@ Ultra-simple Progressive Web App solving a daily problem: "Where is the nearest 
 
 ## ⚙️ Technical Advantages
 
-### **Existing Foundation ($140K Value)**
-- ✅ **FastAPI + PostgreSQL/PostGIS** backend ready for deployment
-- ✅ **Directus CMS** for content management and user administration
-- ✅ **Docker deployment** with complete development environment
-- ✅ **Authentication system** with JWT and user management
-- ✅ **Weather API integrations** designed and documented
+### **Existing Foundation ($120K Estimated Development Value)**
+- ✅ **Vercel Production Deployment**: Scalable serverless architecture operational
+- ✅ **Neon PostgreSQL Database**: PostGIS-enabled with Minnesota outdoor recreation POI locations
+- ✅ **Weather API Integration**: Real-time OpenWeather data with intelligent caching
+- ✅ **Progressive Web App**: React + Material-UI with offline capabilities
+- ✅ **Testing & QA**: Automated Playwright test suite for quality assurance
 
-### **Development Timeline Advantage**
-- **Traditional Development**: 6 months + $140K
-- **Our Approach**: 6 weeks implementation + customer validation
-- **Time to Market**: 2-3 months faster than competitors
-- **Risk Mitigation**: Technical feasibility proven
+### **Current Production Status**
+- **Live Application**: https://www.nearestniceweather.com
+- **POI Database**: 138 Minnesota parks, trails, and outdoor destinations
+- **Revenue Infrastructure**: Google AdSense operational ($36K annual potential)
+- **Technical Documentation**: Complete architecture and API reference
+- **Development Tools**: Unified development environment with health monitoring
 
 ---
 
