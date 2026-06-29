@@ -1,10 +1,12 @@
 # CI/CD Performance Dashboard
 
-*Real-time GitHub Actions workflow monitoring and performance analytics*
+*GitHub Actions workflow monitoring and performance analytics*
 
-**Dashboard URL**: https://prairieaster-ai.github.io/nearest-nice-weather/performance-dashboard.html  
-**Last Updated**: Auto-generated daily at 10 AM UTC  
-**Data Source**: Last 50 workflow runs from Comprehensive CI/CD pipeline
+**Dashboard URL**: https://prairieaster-ai.github.io/nearest-nice-weather/performance-dashboard.html
+**Page Last Reviewed**: June 29, 2026
+**Data Source**: Last 50 workflow runs from the CI/CD pipeline (auto-generated daily at 10 AM UTC)
+
+> 🟡 **Project paused.** Nearest Nice Weather is currently paused and maintained as an engineering work sample (see [Project Status Dashboard](Project-Status-Dashboard)). CI/CD still runs on every change, but workflow volume is low while no active development is underway, so the metrics below reflect occasional rather than continuous runs. The monitoring infrastructure described on this page remains in place and functional.
 
 ---
 

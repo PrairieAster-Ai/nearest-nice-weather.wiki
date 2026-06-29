@@ -1,139 +1,103 @@
-# Project Status Dashboard - Real-Time Development Tracking
+# Project Status Dashboard
 
-**Category**: Development Status & Integration  
-**Last Updated**: October 23, 2025  
-**Auto-Update**: Live integration with GitHub Project Board
-
----
-
-## 🚀 Current Development Focus
-
-### **POI Expansion Capability**
-**Objective**: Overpass API integration for Minnesota outdoor recreation database expansion
-**Implementation**: Post-market validation (user traction milestone)
-**Method**: Overpass API integration with OpenStreetMap data
-**Status**: 📋 **Ready for Deployment** (awaiting strategic timing)
-
-**Capability Details**:
-- **Research**: Complete (see Overpass API Assessment)
-- **Target Scale**: 1,000+ locations via OpenStreetMap
-- **Implementation Time**: 2-3 days when deployed
-- **Strategic Timing**: Post-user validation (prove demand, then scale)
+**Category**: Development Status & Engineering Health
+**Last Updated**: June 29, 2026
+**Status Source**: Manually verified against live production + the source-of-truth database
 
 ---
 
-## 📊 Live System Metrics *(Verified September 5, 2025)*
+## 🟡 Project Status: Paused (Engineering Work Sample)
 
-### **Production Performance**
-| Metric | Current Value | Target (1,000+ POIs) | Status |
-|--------|---------------|----------------------|--------|
-| **API Response Time** | ~300ms | <500ms | ✅ **Excellent** |
-| **Database POI Count** | comprehensive locations | 1,000+ locations | 🔄 **Expanding** |
-| **Cache Performance** | 60-100% cost reduction | Maintained | ✅ **Operational** |
-| **User Experience** | <1s page load | <1s maintained | ✅ **Optimized** |
+**Nearest Nice Weather is currently paused** as an active product effort. It is maintained as an **engineering work sample / portfolio piece** — a fully operational, production-deployed B2C platform that demonstrates full-stack architecture, data engineering, testing discipline, and documentation quality.
 
-### **Technical Infrastructure**
+The platform remains **live and healthy** (see metrics below); there is no active sprint or roadmap execution at this time. The future-capability notes in this page describe *documented* plans, not in-progress work.
+
+---
+
+## 📊 Live System Metrics *(verified June 29, 2026)*
+
+### Production Health
+| Metric | Current Value | Status |
+|--------|---------------|--------|
+| **Production API** | `/api/health` 200 OK, region `iad1`, DB connected | ✅ **Operational** |
+| **API Response Time** | ~220 ms (health endpoint) | ✅ **Fast** |
+| **POI Database** | **2,664** Minnesota outdoor recreation locations | ✅ **Loaded** |
+| **User Experience** | <1 s page load | ✅ **Optimized** |
+
+### POI Data Composition *(source-of-truth database)*
+| Park Type | Count |
+|-----------|------:|
+| Nature Reserve | 2,424 |
+| County Park | 168 |
+| Wildlife Area | 30 |
+| Recreation Area | 21 |
+| State Park | 16 |
+| Regional Park / Park | 5 |
+| **Total** | **2,664** |
+
+### Technical Infrastructure
 - **Production URL**: [www.nearestniceweather.com](https://www.nearestniceweather.com) ✅ **Operational**
-- **Preview Environment**: [p.nearestniceweather.com](https://p.nearestniceweather.com) ✅ **Active**
+- **Preview Environment**: [p.nearestniceweather.com](https://p.nearestniceweather.com)
 - **Database**: Neon PostgreSQL with PostGIS ✅ **Healthy**
 - **Caching**: Redis (Upstash) ✅ **Active**
-- **Revenue**: Google AdSense ✅ **Configured**
+- **Revenue (AdSense)**: 🔜 **Planned — not yet live**
 
 ---
 
-## 🎯 GitHub Integration & Project Management
+## 🧪 Engineering Health *(verified June 29, 2026)*
 
-### **Repository Resources**
+The quality bar maintained on this codebase — useful context when reviewing it as a work sample:
+
+| Dimension | Value |
+|-----------|-------|
+| **Test coverage** | **82.6%** statements (915 unit tests, Vitest + Testing Library) |
+| **Security** | **0** `npm audit` vulnerabilities |
+| **Documentation** | ~100% TSDoc on the exported surface; auto-generated API reference published to this wiki |
+| **CI/CD** | GitHub Actions gates: lint, type-check, unit tests, CodeQL, security analysis, Vercel preview |
+
+**Verified tech stack**: React 18.3 · Material-UI 9 · TypeScript 6 · Vite 6 · TanStack Query 5.101 · Neon PostgreSQL · Vercel serverless functions.
+
+**API reference** (generated from source TSDoc): [Reference-Components](Reference-Components) · [Reference-Hooks](Reference-Hooks) · [Reference-Lib](Reference-Lib) · [Reference-Types](Reference-Types)
+
+---
+
+## 🎯 GitHub & Repository
+
 - **Main Repository**: [PrairieAster-Ai/nearest-nice-weather](https://github.com/PrairieAster-Ai/nearest-nice-weather)
 - **Project Board**: [NearestNiceWeather.com App Development](https://github.com/orgs/PrairieAster-Ai/projects/2)
-- **Active Issues**: [Current Development Items](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues)
 - **Releases**: [Version History & Deployments](https://github.com/PrairieAster-Ai/nearest-nice-weather/releases)
 
-### **Development Workflow**
-- **Issue Tracking**: GitHub Issues with automated project board updates
-- **Sprint Planning**: GitHub Project with custom fields (Sprint, Story Points, Status)
-- **Code Review**: Pull request workflow with automated testing
-- **Deployment**: Vercel integration with preview environments
-
-### **Current Sprint Focus**
-1. **POI Expansion** ([Issue #197](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/197)): 7x database growth via Overpass API
-2. **Performance Optimization**: Maintain <500ms response times with expanded dataset
-3. **Data Quality**: 4.0/5.0 average POI data quality score implementation
-4. **Automated Updates**: Weekly POI refresh and validation system
+**Active sprint**: none — the project is paused. The repository remains the single source of truth for code, and CI/CD continues to run on every change.
 
 ---
 
-## 📈 Business Metrics & Growth Tracking
+## 📈 Business Context *(documented targets — business plan, not current actuals)*
 
-### **Current Business Status**
-- **POI Coverage**: comprehensive Minnesota outdoor recreation destinations
-- **Geographic Focus**: Minneapolis-St. Paul metro area + statewide coverage
-- **User Target**: 10,000+ outdoor enthusiasts (B2C focus)
-- **Revenue Model**: Ad-supported free platform ($36K annual potential)
+The product was built against this B2C thesis (retained for reference; not actively pursued while paused):
 
-### **POI Expansion Business Impact**
-- **Market Coverage**: 7x expansion of discoverable outdoor locations
-- **Competitive Advantage**: Comprehensive Minnesota outdoor recreation database
-- **User Experience**: Enhanced location discovery and weather matching
-- **Revenue Potential**: Increased user engagement with expanded content
+- **Target market**: casual mass-market outdoor enthusiasts, Minneapolis-St. Paul metro + statewide Minnesota
+- **User goal**: 10,000+ active users (B2C)
+- **Revenue model**: ad-supported free platform (~$36K annual potential via AdSense)
+- **Core value**: constraint-based weather optimization for free/frugal local outdoor activities
 
 ---
 
-## 🔧 Developer Resources & Contributing
+## 🗺️ Documented Future Capability (not active)
 
-### **Getting Started**
-- **Quick Start Guide**: [Developer Quick Start](Developer-Quick-Start)
-- **Architecture Overview**: [Technical Architecture](Architecture-Overview)
-- **API Documentation**: [API Reference](API-Reference)
+Recorded for completeness; **not in progress** while the project is paused:
+
+- **POI expansion via Overpass API / OpenStreetMap** — the source-of-truth database already holds 2,664 locations (predominantly nature reserves imported from OSM). Further expansion and automated refresh were scoped but are not scheduled.
+
+---
+
+## 🔧 Developer Resources
+
+- **Quick Start**: [Developer Quick Start](Developer-Quick-Start)
+- **Architecture**: [Architecture Overview](Architecture-Overview)
+- **API Reference**: [Reference-Lib](Reference-Lib) · [Reference-Components](Reference-Components) · [Reference-Hooks](Reference-Hooks)
 - **Database Schema**: [POI Data Model](Database-Schema)
 
-### **Contributing to POI Expansion**
-- **Issue Templates**: [Bug Reports & Feature Requests](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/new)
-- **Development Process**: Follow GitHub Project workflow
-- **Code Standards**: TypeScript, React best practices, API documentation
-- **Testing Requirements**: Unit tests for POI data validation and API endpoints
-
-### **Community Engagement**
-- **Discussions**: [GitHub Discussions](https://github.com/PrairieAster-Ai/nearest-nice-weather/discussions) *(when enabled)*
-- **Issue Reporting**: [Bug Reports](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/new)
-- **Feature Requests**: [Enhancement Proposals](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/new)
-
 ---
 
-## 🚨 Known Issues & Resolution Status
-
-### **Documentation Accuracy** *(Resolved September 5, 2025)*
-- ✅ **Fixed**: POI count discrepancies (20 vs comprehensive locations)
-- ✅ **Fixed**: API response time claims updated with verified metrics
-- ✅ **Fixed**: Date inconsistencies and future timestamps
-- ✅ **Added**: GitHub integration and cross-references
-
-### **Active Monitoring**
-- **API Performance**: Automated monitoring for response time degradation
-- **POI Data Quality**: Validation scoring for new POI additions
-- **Cache Performance**: Redis hit rate and cost optimization tracking
-- **User Experience**: Page load time and interface responsiveness
-
----
-
-## 🔄 Automated Updates & Verification
-
-This dashboard integrates with live systems for real-time accuracy:
-
-### **Live Data Sources**
-- **POI Count**: Direct API query to production database
-- **API Performance**: Automated response time testing
-- **System Health**: Production endpoint monitoring
-- **GitHub Status**: Project board and issue tracking integration
-
-### **Update Schedule**
-- **Technical Metrics**: Real-time verification on page load
-- **Business Metrics**: Weekly automated updates
-- **GitHub Integration**: Live project board status
-- **POI Expansion Progress**: Daily tracking during Issue #197 development
-
----
-
-**Last Verified**: September 5, 2025 via automated testing  
-**Next Verification**: Continuous monitoring with automated updates  
-**Accuracy Commitment**: All claims verified against live systems or marked with verification dates
+**Last Verified**: June 29, 2026 — production health, response time, and POI count checked against live systems; engineering metrics measured on `main`.
+**Status**: Paused; maintained as an engineering work sample. Figures above reflect verified live/database values, not projections.
