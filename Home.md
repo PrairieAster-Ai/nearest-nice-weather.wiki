@@ -2,10 +2,11 @@
 
 *Production-deployed Progressive Web App for Minnesota outdoor recreation*
 
-**Current Status**: Production operational with revenue infrastructure ready for scaling
-**Last Updated**: October 22, 2025
-**Documentation Consolidated**: October 2025 - Complete repository docs now accessible via Wiki
+**Current Status**: 🟡 **Paused** — maintained as an engineering work sample (live & operational)
+**Last Updated**: June 29, 2026
 **Live App**: https://www.nearestniceweather.com
+
+> 🟡 **Project paused.** This is a fully built, production-deployed B2C platform currently maintained as an **engineering work sample / portfolio piece** rather than an actively developed product. The app is live and healthy; there is no active sprint. See the [Project Status Dashboard](Project-Status-Dashboard) for verified live metrics and engineering health. Business/investment material below reflects the original business plan, retained for reference.
 
 ---
 
@@ -26,8 +27,11 @@
 2. **[Architecture Overview](Architecture-Overview)** - Production infrastructure and tech stack
 3. **[Troubleshooting FAQ](Troubleshooting-FAQ)** - Quick solutions to common issues
 4. **[Code Style Guide](Code-Style-Guide)** - Coding standards and best practices
-5. **[Project Status Dashboard](Project-Status-Dashboard)** - Real-time development tracking
-6. **[CI/CD Performance Dashboard](CI-CD-Performance-Dashboard)** - Live workflow monitoring
+5. **[Project Status Dashboard](Project-Status-Dashboard)** - Verified live metrics & engineering health
+6. **[CI/CD Performance Dashboard](CI-CD-Performance-Dashboard)** - Workflow monitoring
+
+### 📖 API Reference *(auto-generated from source TSDoc)*
+- **[Reference-Components](Reference-Components)** · **[Reference-Hooks](Reference-Hooks)** · **[Reference-Lib](Reference-Lib)** · **[Reference-Types](Reference-Types)**
 
 ### For Investors & Business Stakeholders
 1. **[Investment One-Pager](Investment-One-Pager)** - **START HERE** - 2-page investment opportunity (5 min) ⭐
@@ -35,20 +39,22 @@
 3. **[Competitive Positioning](Competitive-Positioning)** - Market analysis and defensibility (15 min)
 4. **[Financial Projections](Financial-Projections)** - B2C-only revenue model and unit economics (20 min)
 5. **[Risk Analysis](Risk-Analysis)** - Comprehensive risk assessment and mitigation (15 min)
-6. **[Project Status Dashboard](Project-Status-Dashboard)** - Live technical metrics and development tracking
+6. **[Project Status Dashboard](Project-Status-Dashboard)** - Verified live metrics and engineering health
 
 ---
 
-## 📊 Project Status Summary
+## 📊 Project Status Summary *(verified June 29, 2026)*
 
 | Metric | Status | Details |
 |--------|--------|---------|
-| **Production Deployment** | ✅ Operational | Live at nearestniceweather.com |
-| **Revenue Infrastructure** | ✅ AdSense Live | $36K annual potential configured |
+| **Production Deployment** | ✅ Operational | Live at nearestniceweather.com (~220ms, region iad1) |
+| **POI Database** | ✅ Loaded | 2,664 Minnesota outdoor recreation locations |
 | **API Performance** | ✅ Optimized | Vercel serverless functions + Neon PostgreSQL |
-| **Caching System** | ✅ Operational | Weather API caching implemented |
-| **Testing Suite** | ✅ Operational | Playwright test automation |
-| **Documentation** | ✅ Wiki Live | Complete migration to GitHub Wiki (Oct 2025) |
+| **Caching System** | ✅ Operational | Redis (Upstash) + weather API caching |
+| **Test Coverage** | ✅ Strong | 82.6% statements, 915 unit tests (Vitest) + Playwright E2E |
+| **Security** | ✅ Clean | 0 `npm audit` vulnerabilities |
+| **Documentation** | ✅ Wiki Live | ~100% TSDoc + auto-generated API reference |
+| **Revenue (AdSense)** | 🔜 Planned | Not yet live |
 
 ---
 
@@ -61,8 +67,8 @@
 - **Progressive Web App**: React + Material-UI with offline capabilities
 - **Testing & QA**: Automated Playwright test suite for quality assurance
 
-### ✅ Revenue Infrastructure Operational
-- **Google AdSense Integration**: $36K annual revenue potential configured
+### ✅ Revenue Infrastructure (Built — AdSense not yet live)
+- **Google AdSense Integration**: ad components built for a $36K annual revenue model; **not yet activated**
 - **Performance Optimized**: Serverless architecture with intelligent caching
 - **Cost Optimized**: Vercel + Neon PostgreSQL serverless stack
 - **User Experience**: Interactive weather filtering with POI discovery
@@ -92,7 +98,7 @@
 
 ### 📋 Project Management
 - **[Project Management Charter](Project-Management-Charter)** - Scrum Agile methodology and team agreements
-- **[Project Status Dashboard](Project-Status-Dashboard)** - Real-time development tracking
+- **[Project Status Dashboard](Project-Status-Dashboard)** - Verified live metrics and engineering health
 - **[PR Management Quick Reference](PR-Management-Quick-Reference)** - Pull request workflow guide
 - **[Autonomous PR Management Process](Autonomous-PR-Management-Process)** - Automated PR workflows
 
@@ -127,11 +133,11 @@
 
 ---
 
-*This documentation reflects the production-deployed status of Nearest Nice Weather as of October 2025. All systems are operational including GitHub integration, MCP automation, and comprehensive API documentation.*
+*This documentation reflects the verified status of Nearest Nice Weather as of June 29, 2026. The project is paused and maintained as an engineering work sample; the app remains production-deployed and operational.*
 
-**Quick Links**: 
-- [Live App](https://www.nearestniceweather.com) 
+**Quick Links**:
+- [Live App](https://www.nearestniceweather.com)
 - [GitHub Repository](https://github.com/PrairieAster-Ai/nearest-nice-weather)
 - [GitHub Project Board](https://github.com/orgs/PrairieAster-Ai/projects/2)
-- [Active POI Expansion (Issue #197)](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/197)
+- [API Reference (generated)](Reference-Lib)
 - [All Issues & Development](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues)
