@@ -5,33 +5,35 @@ How easy this codebase is to **read, understand, and modify** — for humans and
 
 > **Now fully instrumented.** Every number is computed by the `code-health` skill's scripts (Maintainability Index, cyclomatic complexity, churn×complexity hotspots, coupling/instability, change-coupling, duplication, circular imports) and stamped into this page from `code-health/codehealth-stamp.json`. Run `npm run codehealth:report` to refresh. The `<!--ch:*-->` markers below are filled by `stamp-codehealth.mjs`, so the prose can't drift from the numbers.
 
-## 🩺 CodeHealth — <!--ch:badge-->B · 89.8 / 100<!--/ch:badge-->
+## 🩺 CodeHealth — <!--ch:badge-->A · 92.7 / 100<!--/ch:badge-->
 
 A weighted roll-up over six dimensions, each normalized 0–100 against documented anchors ([method](#codehealth-score)).
 
 <!--ch:chart-->
 ```text
                             weight  score (0–100)
-Documentation         20%   ███████████████████░    93
-Maintainability       25%   ███████████████████░  94.4   57🟢 / 2🟡
+Documentation         20%   ███████████████████░  93.2
+Maintainability       25%   ███████████████████░  97.4   63🟢 / 1🟡
 Structure             20%   ████████████████████   100
-Resilience (worst)    10%   ████████████░░░░░░░░  58.5   worst file MI 16.7
-Type & size           15%   ████████████████░░░░  78.2
+Resilience (worst)    10%   █████████████░░░░░░░    67   worst file MI 18.4
+Type & size           15%   █████████████████░░░  86.7
 Security (deps)       10%   ████████████████████   100   no advisories
                             ────────────────────
-CodeHealth                  ██████████████████░░  89.8   grade B
+CodeHealth                  ███████████████████░  92.7   grade A
 ```
 <!--/ch:chart-->
 
 *Plus three pass/fail CI **gates** that never regress: lint · type-check · tests. Grade bands: **A** ≥ 90 · **B** 80–89 · **C** 70–79 · **D** 60–69 · **F** < 60.*
 
-**Improve & ROI** — the dimensions below 90, ranked by leverage:
+**Grade A.** Both worst files were refactored this cycle: `weatherFilteringUtils.ts` split into types + geo + filtering (MI 20.8), and `MapContainer.tsx`'s Leaflet effects lifted into four hooks (`useLeafletMap` / `usePoiMarkers` / `useUserLocationMarker` / `useMapPopupNavigation`) — both now green, and **0 files over 500 LOC**.
 
-1. **Resilience (58.5)** → `weatherFilteringUtils.ts` was split into types + geo + filtering and is now **green (MI 20.8)**. The sole remaining yellow file is [`components/MapContainer.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/components/MapContainer.tsx) (MI 16.7, cc 74) — its complexity lives in the Leaflet effects (`showEndOfResultsNotification` was already extracted). Greening it means lifting those effects into hooks (`useMapMarkers` / `useMapNavigation`), a **visually-validated** UI refactor. *ROI: medium* — it's the only thing standing between B and A.
-2. **Type & size (78)** → <!--ch:fn_over15-->4<!--/ch:fn_over15--> functions over cyclomatic 15, **1** file > 500 LOC, 8 `any` — all in MapContainer. *ROI: medium* (same target as above).
+**Improve & ROI** — the dimensions still below 100:
+
+1. **Resilience (67)** → the lone remaining yellow file is [`utils/poiNavigationUtils.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/poiNavigationUtils.ts) (MI 18.4, cc 30) — a smaller, lower-risk split when it's next open for work. *ROI: low* — already grade A; this is polish.
+2. **Type & size (86.7)** → <!--ch:fn_over15-->4<!--/ch:fn_over15--> functions over cyclomatic 15, 0 files > 500 LOC, 8 `any`. *ROI: low.*
 3. **Documentation (93)** → a few exported symbols still lack adjacent TSDoc (96.5%). *ROI: low* — CI-gate it (`check-doc-coverage --gate`) so it can't slip.
 
-Structure (100) and Security (100) are maxed; Maintainability (94.4) is healthy.
+Structure (100) and Security (100) are maxed; Maintainability (97.4) is excellent.
 
 ---
 
@@ -49,15 +51,15 @@ What the `/quality-steward` + sibling skills changed in the June 2026 cycle:
 | **Dead code** | 3 unused modules | **removed** | −≈750 LOC + an unused dep tree |
 | **Dependency currency** | TS 5 · MUI 7 · jsdom 26 | **TS 6 · MUI 9 · jsdom 29** | majors migrated |
 | **Instrumentation** | none | **MI · complexity · hotspots · coupling · roll-up** | this dashboard |
-| **Worst-file refactor** | `weatherFilteringUtils` MI 14.9 (yellow) | **MI 20.8 (green)** | CodeHealth 86.6 → **89.8** |
+| **Worst-file refactors** | `weatherFilteringUtils` 14.9 · `MapContainer` 16.7 (yellow) | both **green** (split + effects→hooks) | CodeHealth 86.6 → 89.8 → **92.7 (B→A)** |
 
-This dashboard is itself the latest steward output: the `code-health` skill that produces it was built this cycle, then immediately used to find and fix the worst file.
+This dashboard is itself the latest steward output: the `code-health` skill that produces it was built this cycle, then immediately used to find and fix the two worst files — taking the codebase from B to A.
 
 ---
 
 ## At a glance — metrics by business outcome
 
-✅ good · ⚠️ watch · ❌ act. Readings cover `apps/web/src` (<!--ch:files-->59<!--/ch:files--> source files · <!--ch:loc-->10.2k<!--/ch:loc--> LOC · 43 test files).
+✅ good · ⚠️ watch · ❌ act. Readings cover `apps/web/src` (<!--ch:files-->64<!--/ch:files--> source files · <!--ch:loc-->10.4k<!--/ch:loc--> LOC · 43 test files).
 
 ### 🛡️ Lower risk from change
 *Regressions caught before production; a clean dependency graph keeps each change local — small blast radius, fewer incidents.*
@@ -69,19 +71,19 @@ This dashboard is itself the latest steward output: the `code-health` skill that
 | Circular imports | **0** (`madge`) | 0 | ✅ |
 | Dependency vulns (SCA) | **0** all severities | 0 high | ✅ |
 | Functions over cyclomatic 15 | <!--ch:fn_over15-->4<!--/ch:fn_over15--> / <!--ch:fn_count-->200<!--/ch:fn_count--> | 0 | ⚠️ |
-| Hotspots (churn × complexity) | <!--ch:hotspots-->14<!--/ch:hotspots--> · worst `<!--ch:top_hotspot-->MapContainer.tsx<!--/ch:top_hotspot-->` | shrink | ⚠️ |
+| Hotspots (churn × complexity) | <!--ch:hotspots-->13<!--/ch:hotspots--> · worst `<!--ch:top_hotspot-->App.tsx<!--/ch:top_hotspot-->` | shrink | ⚠️ |
 
 ### 🚀 Higher throughput
 *Less time understanding before changing, less rework — features ship faster.*
 
 | Metric | Reading | Target | |
 |---|---|---|:--:|
-| Maintainability Index | mean <!--ch:mi_mean-->38<!--/ch:mi_mean--> · **<!--ch:green-->57<!--/ch:green-->🟢 / <!--ch:yellow-->2<!--/ch:yellow-->🟡 / <!--ch:red-->0<!--/ch:red-->🔴** | ≥ 20 green | ✅ |
+| Maintainability Index | mean <!--ch:mi_mean-->38<!--/ch:mi_mean--> · **<!--ch:green-->63<!--/ch:green-->🟢 / <!--ch:yellow-->1<!--/ch:yellow-->🟡 / <!--ch:red-->0<!--/ch:red-->🔴** | ≥ 20 green | ✅ |
 | Cyclomatic complexity — mean / max | <!--ch:cc_mean-->4.4<!--/ch:cc_mean--> / <!--ch:cc_max-->18<!--/ch:cc_max--> | mean < 5 · max < 15 | ⚠️ |
 | Code duplication | <!--ch:dup-->1.16<!--/ch:dup-->% | < 2% | ✅ |
 | Coupling — max fan-out | <!--ch:fanout-->13<!--/ch:fanout--> (`App.tsx`, the composition root) | well-layered | ✅ |
 | Change coupling | <!--ch:pairs-->14<!--/ch:pairs--> pairs · <!--ch:cross_layer-->0<!--/ch:cross_layer--> cross-layer | low cross-layer | ✅ |
-| Files > 500 LOC | **2 / 56** | 0 | ⚠️ |
+| Files > 500 LOC | **0 / 64** | 0 | ✅ |
 | `any` types | **8** | < 20 | ✅ |
 
 ### 🧑‍💻 Lower onboarding & key-person risk
@@ -102,20 +104,19 @@ This dashboard is itself the latest steward output: the `code-health` skill that
 <!--ch:pie-->
 ```mermaid
 %%{init: {"theme": "base", "themeVariables": {"pie1": "#2e7d32", "pie2": "#f9a825", "pie3": "#c62828"}}}%%
-pie showData title Maintainability Index bands (59 files)
-  "Green (>=20)" : 57
-  "Yellow (10-19)" : 2
+pie showData title Maintainability Index bands (64 files)
+  "Green (>=20)" : 63
+  "Yellow (10-19)" : 1
 ```
 <!--/ch:pie-->
 
-**57 of 59 files are MI-green** (≥ 20). The two remaining yellow files:
+**63 of 64 files are MI-green** (≥ 20). One yellow file remains:
 
 | MI | File | note |
 |--:|---|---|
-| 16.7 | [`components/MapContainer.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/components/MapContainer.tsx) | cc 74 — Leaflet effects; the sole yellow component & top hotspot |
-| 18.4 | [`utils/poiNavigationUtils.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/poiNavigationUtils.ts) | cc 30 |
+| 18.4 | [`utils/poiNavigationUtils.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/poiNavigationUtils.ts) | cc 30 — a low-risk split when next open for work |
 
-*`weatherFilteringUtils.ts` was MI 14.9 last cycle; splitting it into [`weatherFilteringTypes`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/weatherFilteringTypes.ts) + [`geoUtils`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/geoUtils.ts) + the filter logic took it to MI 20.8 (green).*
+*Both prior yellow files were greened this cycle: `weatherFilteringUtils.ts` (14.9 → 20.8) split into [`weatherFilteringTypes`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/weatherFilteringTypes.ts) + [`geoUtils`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/geoUtils.ts), and `MapContainer.tsx` (16.7 → green) by lifting its Leaflet effects into [`useLeafletMap`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/hooks/useLeafletMap.ts) / [`usePoiMarkers`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/hooks/usePoiMarkers.ts) / [`useUserLocationMarker`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/hooks/useUserLocationMarker.ts) / [`useMapPopupNavigation`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/hooks/useMapPopupNavigation.ts).*
 
 ### Hotspots — churn × complexity
 
@@ -124,11 +125,11 @@ Files **both** frequently changed and complex — most likely to harbor bugs, mo
 <!--ch:hotspot_table-->
 | Score | Revisions | Cyclomatic | File |
 |--:|--:|--:|---|
-| 962 | 13 | 74 | [`apps/web/src/components/MapContainer.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/components/MapContainer.tsx) |
 | 840 | 60 | 14 | [`apps/web/src/App.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/App.tsx) |
 | 300 | 12 | 25 | [`apps/web/src/hooks/usePOINavigation.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/hooks/usePOINavigation.ts) |
 | 272 | 8 | 34 | [`apps/web/src/components/ads/AdManager.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/components/ads/AdManager.tsx) |
 | 210 | 5 | 42 | [`apps/web/src/services/UserLocationEstimator.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/services/UserLocationEstimator.ts) |
+| 200 | 4 | 50 | [`apps/web/src/utils/locationEstimationUtils.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/locationEstimationUtils.ts) |
 <!--/ch:hotspot_table-->
 
 ### Coupling & change coupling
