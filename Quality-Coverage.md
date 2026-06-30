@@ -3,7 +3,7 @@
 
 What automated-quality capability the [quality-steward](Code-Health-Dashboard) and its skills *offer*, and whether each is actually **turned on in this repo**. The point is to stop audits from forgetting things — a capability that exists but was never enabled is a silent gap. Auto-detected by probing CI workflows, the ESLint config, `package.json`, pre-commit, the code-health history, installed skills, and the published wiki.
 
-> **Status:** <!--ql:summary-->**23 / 27** auto-detected capabilities enabled · **4 gaps** · 0 need a manual/wiki check<!--/ql:summary--> · last checked <!--ql:date-->2026-06-30<!--/ql:date-->
+> **Status:** <!--ql:summary-->**27 / 27** auto-detected capabilities enabled · **0 gaps** · 0 need a manual/wiki check<!--/ql:summary--> · last checked <!--ql:date-->2026-06-30<!--/ql:date-->
 
 Legend: ✅ enabled · ⚠️ partial · ❌ available but not enabled (a gap) · ➖ not applicable · 🔍 needs a manual check
 
@@ -32,10 +32,10 @@ Legend: ✅ enabled · ⚠️ partial · ❌ available but not enabled (a gap) �
 | Duplication | ✅ |  |
 | CodeHealth roll-up + dashboard | ✅ |  |
 | **⛓️ Enforcement gates (measured → enforced)** | | |
-| Circular-imports gate | ❌ | madge — measured by code-health; not yet a CI gate |
-| Cognitive-complexity gate | ❌ | sonarjs/cognitive-complexity ≤ 15 |
-| Cyclomatic-complexity rule | ❌ | eslint `complexity` rule |
-| Doc-coverage gate | ❌ | `check-doc-coverage --gate` in CI |
+| Circular-imports gate | ✅ | madge `--circular` as a CI gate |
+| Cognitive-complexity gate | ✅ | eslint-plugin-sonarjs `cognitive-complexity` (ratchet) |
+| Cyclomatic-complexity rule | ✅ | eslint `complexity` rule (ratchet) |
+| Doc-coverage gate | ✅ | `check-doc-coverage --gate` in CI |
 | **📚 Documentation** | | |
 | TSDoc coverage measured | ✅ | /code-readability |
 | API reference published | ✅ | Reference-Home/Components/Hooks/Lib/Types |
@@ -48,20 +48,20 @@ Legend: ✅ enabled · ⚠️ partial · ❌ available but not enabled (a gap) �
 | Shared wiki-publish substrate | ✅ | stamp + push |
 <!--/ql:matrix-->
 
-## Open gaps — and how to close them
+## Open gaps
 
-Currently open: <!--ql:gaps-->`Circular-imports gate` · `Cognitive-complexity gate` · `Cyclomatic-complexity rule` · `Doc-coverage gate`<!--/ql:gaps-->
+Currently open: <!--ql:gaps-->none<!--/ql:gaps--> — **all four gaps the first audit missed are now closed.**
 
-These are all the same shape: a signal the steward already **measures** but does not yet **enforce** as a merge-blocking gate. Closing each turns a trend into a guardrail.
+The pattern was always the same: a signal the steward already **measured** but did not yet **enforce** as a merge-blocking gate. Each was closed as a **ratchet** — set at the current level so nothing broke, with new code above the line failing CI from now on:
 
-| Gap | Why it's worth closing | How |
-|---|---|---|
-| **Circular-imports gate** | A new cycle is cheap to introduce and expensive to untangle; `madge` already finds them. | Add `npx madge --circular apps/web/src` as a CI step (fails on any cycle). |
-| **Cognitive-complexity gate** | Catches hard-to-read functions before they land, not after. | Add `eslint-plugin-sonarjs` with `sonarjs/cognitive-complexity: [error, 15]`. |
-| **Cyclomatic-complexity rule** | The MI trend flags complexity after the fact; an ESLint rule blocks it at the PR. | Enable ESLint `complexity: [error, <n>]`. Set `<n>` at the current max (a **ratchet**) so nothing breaks today, then tighten. |
-| **Doc-coverage gate** | Doc coverage (96.5%) can silently regress without a gate. | Add `check-doc-coverage --gate` to CI at the current % as the floor. |
+| Gap (closed) | How it's now enforced |
+|---|---|
+| **Circular-imports gate** | `npm run lint:circular` (madge) in CI — fails on any new cycle (0 today). |
+| **Cognitive-complexity gate** | `eslint-plugin-sonarjs` `cognitive-complexity` ratcheted at the current max (30). |
+| **Cyclomatic-complexity rule** | ESLint `complexity` ratcheted at the current max (18). |
+| **Doc-coverage gate** | Reached **100%** TSDoc on exported declarations, then gated with `docs:gate` in CI. |
 
-> ⚠️ **Ratchet, don't break.** NNW has functions at cyclomatic 18 and 4 over 15 today, so these gates must be introduced at *current* levels (or with a short allowlist) and tightened over time — turning them on at an aspirational threshold would fail CI on existing code.
+> ⬇️ **Tighten over time.** The complexity ratchets sit at today's outliers (`useMapPopupNavigation` drives both the cyclomatic-18 and cognitive-30 ceilings). As those functions are refactored, lower the thresholds — the ratchet only ever moves down.
 
 ## How this stays current
 

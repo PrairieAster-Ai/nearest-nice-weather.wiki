@@ -55,9 +55,9 @@ The engineering here is held to an **automated, self-auditing** bar, the kind I'
 
 - **Every PR is gated in CI** — lint, type-check, 900+ tests, build, secret scanning, dependency audit, and CodeQL — so quality isn't a hope, it's a merge condition.
 - A **[Code Health Dashboard](Code-Health-Dashboard)** rolls maintainability, complexity, coupling, and duplication into one grade — currently **A (92.7 / 100)** — and a weekly **quality-steward** agent re-measures it, auto-fixes the safe mechanical things via PR, and surfaces the rest.
-- A **[Quality-Coverage checklist](Quality-Coverage)** tracks *which* quality capabilities are actually switched on — and **publicly lists the few that aren't yet** (some complexity and doc-coverage CI gates).
+- A **[Quality-Coverage checklist](Quality-Coverage)** tracks *which* quality capabilities are actually switched on (27/27). It exists because an earlier audit **missed four** — metrics that were measured but never made merge-blocking gates; the checklist surfaced them and they were closed as ratchets.
 
-That last point is the tell. A credible quality bar measures itself *and names what's still open* instead of claiming "done" — the same intellectual honesty I apply to the product claims on this page. For a PM, the signal isn't that I can write the code; it's that I know what "good" looks like, automate it, and stay honest about the gaps.
+That last point is the tell. A credible quality bar **audits itself, names what it missed, and fixes it** — the same intellectual honesty I apply to the product claims on this page. For a PM, the signal isn't that I can write the code; it's that I know what "good" looks like, build the system that checks it, and close the loop honestly.
 
 ---
 
