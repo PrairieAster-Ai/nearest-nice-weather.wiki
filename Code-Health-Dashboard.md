@@ -31,9 +31,8 @@ CodeHealth                  █████████████████�
 
 1. **Resilience (67)** → the lone remaining yellow file is [`utils/poiNavigationUtils.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/poiNavigationUtils.ts) (MI 18.4, cc 30) — a smaller, lower-risk split when it's next open for work. *ROI: low* — already grade A; this is polish.
 2. **Type & size (86.7)** → <!--ch:fn_over15-->3<!--/ch:fn_over15--> functions over cyclomatic 15, 0 files > 500 LOC, 8 `any`. *ROI: low.*
-3. **Documentation (93)** → a few exported symbols still lack adjacent TSDoc (96.5%). *ROI: low* — CI-gate it (`check-doc-coverage --gate`) so it can't slip.
 
-Structure (100) and Security (100) are maxed; Maintainability (97.4) is excellent.
+Documentation, Structure, and Security are all **100** (Documentation reached 100% TSDoc on exported declarations and is now CI-gated via `docs:gate`, so it can't slip); Maintainability (97.4) is excellent.
 
 ---
 
@@ -46,7 +45,7 @@ What the `/quality-steward` + sibling skills changed in the June 2026 cycle:
 | **Test coverage** (statements) | 36.4% | **82.6%** | **+46.2 pts** |
 | **Unit tests** | 731 | **915** | +184 |
 | **Dependency vulnerabilities** | 3 npm advisories (17 Dependabot alerts) | **0** | cleared |
-| **Doc coverage** (exported surface) | components 32% · services 40% | **96.5%** | + published [API Reference](Reference-Lib) |
+| **Doc coverage** (exported surface) | components 32% · services 40% | **100%** (CI-gated) | + published [API Reference](Reference-Lib) |
 | **Duplication** | 2.95% | **<!--ch:dup-->1.14<!--/ch:dup-->%** | −1.8 pts |
 | **Dead code** | 3 unused modules | **removed** | −≈750 LOC + an unused dep tree |
 | **Dependency currency** | TS 5 · MUI 7 · jsdom 26 | **TS 6 · MUI 9 · jsdom 29** | majors migrated |
@@ -91,7 +90,7 @@ This dashboard is itself the latest steward output: the `code-health` skill that
 
 | Metric | Reading | Target | |
 |---|---|---|:--:|
-| Doc coverage (exported decls) | **96.5%** | 100% | ⚠️ |
+| Doc coverage (exported decls) | **100%** (gated) | 100% | ✅ |
 | Published API reference | [Components](Reference-Components) · [Hooks](Reference-Hooks) · [Lib](Reference-Lib) · [Types](Reference-Types) | present | ✅ |
 | Local setup | `npm start` (one command) | < 5 | ✅ |
 
