@@ -47,7 +47,7 @@ What the `/quality-steward` + sibling skills changed in the June 2026 cycle:
 | **Unit tests** | 731 | **915** | +184 |
 | **Dependency vulnerabilities** | 3 npm advisories (17 Dependabot alerts) | **0** | cleared |
 | **Doc coverage** (exported surface) | components 32% · services 40% | **96.5%** | + published [API Reference](Reference-Lib) |
-| **Duplication** | 2.95% | **<!--ch:dup-->1.16<!--/ch:dup-->%** | −1.8 pts |
+| **Duplication** | 2.95% | **<!--ch:dup-->1.14<!--/ch:dup-->%** | −1.8 pts |
 | **Dead code** | 3 unused modules | **removed** | −≈750 LOC + an unused dep tree |
 | **Dependency currency** | TS 5 · MUI 7 · jsdom 26 | **TS 6 · MUI 9 · jsdom 29** | majors migrated |
 | **Instrumentation** | none | **MI · complexity · hotspots · coupling · roll-up** | this dashboard |
@@ -80,7 +80,7 @@ This dashboard is itself the latest steward output: the `code-health` skill that
 |---|---|---|:--:|
 | Maintainability Index | mean <!--ch:mi_mean-->38<!--/ch:mi_mean--> · **<!--ch:green-->63<!--/ch:green-->🟢 / <!--ch:yellow-->1<!--/ch:yellow-->🟡 / <!--ch:red-->0<!--/ch:red-->🔴** | ≥ 20 green | ✅ |
 | Cyclomatic complexity — mean / max | <!--ch:cc_mean-->4.4<!--/ch:cc_mean--> / <!--ch:cc_max-->18<!--/ch:cc_max--> | mean < 5 · max < 15 | ⚠️ |
-| Code duplication | <!--ch:dup-->1.16<!--/ch:dup-->% | < 2% | ✅ |
+| Code duplication | <!--ch:dup-->1.14<!--/ch:dup-->% | < 2% | ✅ |
 | Coupling — max fan-out | <!--ch:fanout-->13<!--/ch:fanout--> (`App.tsx`, the composition root) | well-layered | ✅ |
 | Change coupling | <!--ch:pairs-->14<!--/ch:pairs--> pairs · <!--ch:cross_layer-->0<!--/ch:cross_layer--> cross-layer | low cross-layer | ✅ |
 | Files > 500 LOC | **0 / 64** | 0 | ✅ |
