@@ -57,11 +57,11 @@ The pattern was always the same: a signal the steward already **measured** but d
 | Gap (closed) | How it's now enforced |
 |---|---|
 | **Circular-imports gate** | `npm run lint:circular` (madge) in CI — fails on any new cycle (0 today). |
-| **Cognitive-complexity gate** | `eslint-plugin-sonarjs` `cognitive-complexity` ratcheted at the current max (30). |
-| **Cyclomatic-complexity rule** | ESLint `complexity` ratcheted at the current max (18). |
+| **Cognitive-complexity gate** | `eslint-plugin-sonarjs` `cognitive-complexity` ratcheted at the current max (22). |
+| **Cyclomatic-complexity rule** | ESLint `complexity` ratcheted at the current max (17). |
 | **Doc-coverage gate** | Reached **100%** TSDoc on exported declarations, then gated with `docs:gate` in CI. |
 
-> ⬇️ **Tighten over time.** The complexity ratchets sit at today's outliers (`useMapPopupNavigation` drives both the cyclomatic-18 and cognitive-30 ceilings). As those functions are refactored, lower the thresholds — the ratchet only ever moves down.
+> ⬇️ **Tighten over time.** `useMapPopupNavigation` (the original cyclomatic-18 / cognitive-30 outlier) has been refactored, so the ratchets were lowered to the new ceilings — cyclomatic **17** (`usePOILocations`), cognitive **22** (`mapPopup`). The ratchet only ever moves down; refactor the next outlier to tighten again.
 
 ## How this stays current
 
