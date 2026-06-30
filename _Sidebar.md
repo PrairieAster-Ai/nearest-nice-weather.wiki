@@ -13,6 +13,7 @@
 - [[Sample-PRD]]
 
 **API Reference** _(generated)_
+- [[Reference-Home]] — index
 - [[Reference-Components]]
 - [[Reference-Hooks]]
 - [[Reference-Lib]]
@@ -20,10 +21,15 @@
 
 **Architecture & Tech**
 - [[Architecture-Overview]]
+- [[Page-Anatomy]] — how the map screen works
 - [[Frontend-Architecture]]
 - [[Database-Schema]]
 - [[API-Reference]]
 - [[Technical-Documentation-Hub]]
+
+**Team & Onboarding**
+- [[Getting-Started]]
+- [[Skill-Inventory]]
 
 **Getting Started**
 - [[Developer-Quick-Start]]
