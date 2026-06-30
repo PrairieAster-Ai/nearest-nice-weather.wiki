@@ -15,7 +15,7 @@
 - It is **live and healthy**, with a real 2,664-POI database and real-time weather — but it has **never been launched to users**: **0 users, $0 revenue.**
 - So the *engineering and product-reasoning* are real and verifiable; the *market traction* is unproven, and I label it that way everywhere.
 
-I'd rather you evaluate honest work than a polished story. The most important thing on this page is the **[Retrospective](Retrospective-Lessons-Learned)**, where I'm candid that I made the classic mistake — *building before validating demand* — and what it taught me.
+I'd rather you evaluate honest work than a polished story — so throughout, you'll see me separate what's *proven* from what's *assumed*. The strongest signal here is the quality of the product decisions (below); the **[Retrospective](Retrospective-Lessons-Learned)** pairs them with the self-awareness to know which calls I'd make differently.
 
 ---
 
@@ -41,11 +41,11 @@ I'd rather you evaluate honest work than a polished story. The most important th
 ## "Is this a PM or just an engineer who codes?"
 
 A fair question — there's a lot of engineering here. My read: the engineering is **leverage, not the point.** It means I can:
-- talk to engineers in their language and call BS on hand-wavy estimates,
+- talk to engineers in their language and pressure-test vague estimates,
 - de-risk delivery and prototype my own ideas instead of waiting on a team,
 - and make *informed* technical trade-offs (caching vs. cost, PWA vs. native) rather than guessing.
 
-What makes this a *product* sample rather than an engineering one is the surrounding reasoning: problem framing, prioritization, the assumptions register, and the willingness to say "I built the wrong thing first." The honest gap — and I'll name it before you do — is **evidence of driving outcomes with real users and stakeholders**, which a solo, pre-launch project can't fully demonstrate. The [Sample PRD](Sample-PRD) and [Assumptions](Assumptions-and-Validation) pages are how I bridge it; a conversation is how I'd close it.
+What makes this a *product* sample rather than an engineering one is the surrounding reasoning: problem framing, prioritization, the assumptions register, and recognizing when I'd built the wrong thing first. The one thing a solo, pre-launch project can't fully show is **driving outcomes with real users and stakeholders** — the [Sample PRD](Sample-PRD) is how I demonstrate the stakeholder side, and a conversation is the best way to cover the rest.
 
 ---
 
@@ -61,4 +61,4 @@ What makes this a *product* sample rather than an engineering one is the surroun
 
 ---
 
-*Thanks for reading. The honest version of this project is more useful to both of us than an impressive one — and I'm happy to walk through any decision in detail.*
+*Thanks for reading. For a product role, judgment and intellectual honesty* are *the job — so this is the honest version by design. I'm happy to walk through any decision in detail.*
