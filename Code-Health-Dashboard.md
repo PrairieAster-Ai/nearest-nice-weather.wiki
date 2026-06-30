@@ -1,201 +1,186 @@
-<!-- curated by the quality-steward · readings as of 2026-06-29 (one-time, measured on main) · definitions in the Glossary at the bottom -->
+<!-- curated by the code-health skill · stamped from code-health/codehealth-stamp.json · definitions in the Glossary -->
 # Code Health Dashboard
 
 How easy this codebase is to **read, understand, and modify** — for humans and AI. Highest-level score first, then metrics grouped by the **business outcome** they drive, then detailed views. Every view ends with **what to improve and the ROI**. Definitions live in the [Glossary](#glossary--methodology).
 
-> **Honest scope note.** This is a **one-time reading** taken on 2026-06-29, not yet a weekly automated trend. Every number below is measured from the current `main` with the commands in [Reproduce](#reproduce-these-readings). Where this repo isn't instrumented as deeply as a fully-tooled project (per-file Maintainability Index, cognitive-complexity gates, automated hotspot/coupling reports), it's marked **not yet instrumented** rather than estimated. Standing those up is the steward's top roadmap item ([below](#improve--roi-the-instrumentation-gap)).
+> **Now fully instrumented.** Every number is computed by the `code-health` skill's scripts (Maintainability Index, cyclomatic complexity, churn×complexity hotspots, coupling/instability, change-coupling, duplication, circular imports) and stamped into this page from `code-health/codehealth-stamp.json`. Run `npm run codehealth:report` to refresh. The `<!--ch:*-->` markers below are filled by `stamp-codehealth.mjs`, so the prose can't drift from the numbers.
 
-## 🩺 CodeHealth — <!--ch:badge-->A · 96 / 100<!--/ch:badge-->
+## 🩺 CodeHealth — <!--ch:badge-->B · 86.6 / 100<!--/ch:badge-->
 
-A roll-up over the dimensions this repo currently measures. Each is normalized 0–100 against documented anchors, then weighted ([method](#codehealth-score)).
+A weighted roll-up over six dimensions, each normalized 0–100 against documented anchors ([method](#codehealth-score)).
 
 <!--ch:chart-->
 ```text
-                        weight  score (0–100)
-Documentation      20%   ████████████████████  100   ~100% of exported symbols
-Test safety        25%   ███████████████████░   95   82.6% coverage, 915 tests
-Security (deps)    15%   ████████████████████  100   0 advisories
-Structure          15%   ████████████████████  100   0 circular imports
-Type & size        15%   █████████████████░░░   84   21 `any` · 2 files >500 LOC
-Duplication        10%   ████████████████████  100   1.15%
-                        ────────────────────
-CodeHealth              ███████████████████░   96   grade A
+                            weight  score (0–100)
+Documentation         20%   ███████████████████░    93
+Maintainability       25%   ██████████████████░░  91.1   53🟢 / 3🟡
+Structure             20%   ████████████████████   100
+Resilience (worst)    10%   ██████████░░░░░░░░░░  49.5   worst file MI 14.9
+Type & size           15%   ██████████████░░░░░░  68.8
+Security (deps)       10%   ████████████████████   100   no advisories
+                            ────────────────────
+CodeHealth                  █████████████████░░░  86.6   grade B
 ```
 <!--/ch:chart-->
 
 *Plus three pass/fail CI **gates** that never regress: lint · type-check · tests. Grade bands: **A** ≥ 90 · **B** 80–89 · **C** 70–79 · **D** 60–69 · **F** < 60.*
 
-**Improve & ROI** — the two dimensions below 100:
+**Improve & ROI** — the three dimensions below 90, ranked by leverage:
 
-1. **Type & size (84)** → trim the 2 files over 500 LOC and the 21 `any` annotations (details [below](#-higher-throughput)). *ROI: low–medium* — both are healthy-but-watch, not problems.
-2. **Test safety (95)** → coverage is strong; the remaining gap is `App.tsx` and a few side-effect modules better suited to E2E. *ROI: low* — diminishing returns past 82.6%.
+1. **Resilience (49.5)** → the worst file drags this dimension. Split [`utils/weatherFilteringUtils.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/weatherFilteringUtils.ts) (MI 14.9, cc 43) and [`components/MapContainer.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/components/MapContainer.tsx) (MI 15.1, cc 76). *ROI: high* — these two yellow files are also the top hotspot and the biggest files; splitting them lifts Resilience, Maintainability, and Type & size at once.
+2. **Type & size (68.8)** → <!--ch:fn_over15-->4<!--/ch:fn_over15--> functions over cyclomatic 15, 2 files > 500 LOC, 8 `any`. Mostly the same two files. *ROI: medium.*
+3. **Documentation (93)** → a few exported symbols still lack adjacent TSDoc (96.5%). *ROI: low* — CI-gate it (`check-doc-coverage --gate`) so it can't slip.
 
-The other four dimensions are at 100.
+Structure (100) and Security (100) are maxed; Maintainability (91.1) is healthy.
 
 ---
 
 ## ⭐ Quality-Steward impact (this cycle)
 
-What the `/quality-steward` + sibling skills (`/code-quality`, `/code-readability`, `/security-audit`) changed in the June 2026 cycle — the before/after this dashboard exists to make visible:
+What the `/quality-steward` + sibling skills changed in the June 2026 cycle:
 
 | Dimension | Before | After | Δ |
 |---|---|---|---|
 | **Test coverage** (statements) | 36.4% | **82.6%** | **+46.2 pts** |
 | **Unit tests** | 731 | **915** | +184 |
 | **Dependency vulnerabilities** | 3 npm advisories (17 Dependabot alerts) | **0** | cleared |
-| **Doc coverage** (exported surface) | components 32% · services 40% | **~100%** | + published [API Reference](Reference-Lib) |
-| **Duplication** | 2.95% | **1.15%** | −1.8 pts |
+| **Doc coverage** (exported surface) | components 32% · services 40% | **96.5%** | + published [API Reference](Reference-Lib) |
+| **Duplication** | 2.95% | **<!--ch:dup-->1.15<!--/ch:dup-->%** | −1.8 pts |
 | **Dead code** | 3 unused modules | **removed** | −≈750 LOC + an unused dep tree |
 | **Dependency currency** | TS 5 · MUI 7 · jsdom 26 | **TS 6 · MUI 9 · jsdom 29** | majors migrated |
+| **Instrumentation** | none | **MI · complexity · hotspots · coupling · roll-up** | this dashboard |
 
-**How**: differential security triage (17 Dependabot alerts → 0), two test-coverage passes, a documentation pass to ~100% TSDoc + wiki-published API reference, dead-code removal (`EnhancedLocationManager`, the unused `vite-plugin-vercel-api` dep, the unwired `contextualWeatherIntelligence` engine), and major-version dependency migrations — each shipped as a reviewed PR with green CI. The honest caveat: **ESLint was deliberately held at v9** (no `eslint-plugin-react` release supports v10 yet) and **vite 8 was deferred** (needs a Node upgrade + Rolldown migration).
+This very dashboard is the latest steward output: the `code-health` skill that produces it was built this cycle.
 
 ---
 
 ## At a glance — metrics by business outcome
 
-Each metric sits under the outcome it drives. ✅ good · ⚠️ watch · ❌ act. Readings cover `apps/web/src` (<!--ch:files-->56<!--/ch:files--> source files · <!--ch:loc-->10.1k<!--/ch:loc--> LOC · 43 test files).
+✅ good · ⚠️ watch · ❌ act. Readings cover `apps/web/src` (<!--ch:files-->56<!--/ch:files--> source files · <!--ch:loc-->10.2k<!--/ch:loc--> LOC · 43 test files).
 
 ### 🛡️ Lower risk from change
-*Regressions are caught before production, and a clean dependency graph keeps each change local — small blast radius, fewer incidents.*
+*Regressions caught before production; a clean dependency graph keeps each change local — small blast radius, fewer incidents.*
 
 | Metric | Reading | Target | |
 |---|---|---|:--:|
 | Tests / lint / type errors | **915 / 0 / 0** | pass / 0 / 0 | ✅ |
 | Test coverage (statements) | **82.6%** (br 78.1% · fn 85.9%) | > 70% | ✅ |
-| Circular imports | **0** (`madge`, 103 files) | 0 | ✅ |
-| Dependency vulns (SCA) | **0 critical · 0 high · 0 moderate · 0 low** | 0 high | ✅ |
-| Secrets (gitleaks, pre-commit) | **0** | 0 | ✅ |
-| Cyclomatic-complexity gate | not yet instrumented | gate @ 15 | ⚠️ |
-
-**Improve & ROI**
-
-1. **Instrument cyclomatic + cognitive complexity** as CI gates — the one risk signal not yet measured. ~½ day. *ROI: medium* — turns a blind spot into an enforced gate.
+| Circular imports | **0** (`madge`) | 0 | ✅ |
+| Dependency vulns (SCA) | **0** all severities | 0 high | ✅ |
+| Functions over cyclomatic 15 | <!--ch:fn_over15-->4<!--/ch:fn_over15--> / <!--ch:fn_count-->200<!--/ch:fn_count--> | 0 | ⚠️ |
+| Hotspots (churn × complexity) | <!--ch:hotspots-->14<!--/ch:hotspots--> · worst `<!--ch:top_hotspot-->MapContainer.tsx<!--/ch:top_hotspot-->` | shrink | ⚠️ |
 
 ### 🚀 Higher throughput
 *Less time understanding before changing, less rework — features ship faster.*
 
 | Metric | Reading | Target | |
 |---|---|---|:--:|
-| Code duplication | <!--ch:dup-->1.15<!--/ch:dup-->% (5 clones, 121 lines) | < 2% | ✅ |
+| Maintainability Index | mean <!--ch:mi_mean-->38<!--/ch:mi_mean--> · **<!--ch:green-->53<!--/ch:green-->🟢 / <!--ch:yellow-->3<!--/ch:yellow-->🟡 / <!--ch:red-->0<!--/ch:red-->🔴** | ≥ 20 green | ✅ |
+| Cyclomatic complexity — mean / max | <!--ch:cc_mean-->4.4<!--/ch:cc_mean--> / <!--ch:cc_max-->18<!--/ch:cc_max--> | mean < 5 · max < 15 | ⚠️ |
+| Code duplication | <!--ch:dup-->1.15<!--/ch:dup-->% | < 2% | ✅ |
+| Coupling — max fan-out | <!--ch:fanout-->13<!--/ch:fanout--> (`App.tsx`, the composition root) | well-layered | ✅ |
+| Change coupling | <!--ch:pairs-->14<!--/ch:pairs--> pairs · <!--ch:cross_layer-->0<!--/ch:cross_layer--> cross-layer | low cross-layer | ✅ |
 | Files > 500 LOC | **2 / 56** | 0 | ⚠️ |
-| `any` types | <!--ch:any-->21<!--/ch:any--> | < 20 | ⚠️ |
-| Maintainability Index | not yet instrumented | ≥ 20 green | ⚠️ |
-
-**Improve & ROI**
-
-1. **Split the 2 files over 500 LOC** — [`MapContainer.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/components/MapContainer.tsx) (553) and [`weatherFilteringUtils.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/weatherFilteringUtils.ts) (536). Both crossed 500 partly from the new TSDoc; extract sub-modules. ~1 day. *ROI: medium* — `MapContainer` is also the top churn hotspot.
-2. **Retire the 21 `any` annotations** incrementally toward typed contracts. *ROI: low* — spread across edges; do it as files are touched.
+| `any` types | **8** | < 20 | ✅ |
 
 ### 🧑‍💻 Lower onboarding & key-person risk
 *A new hire — or an AI agent — is productive in days, self-serving from docs that can't rot.*
 
 | Metric | Reading | Target | |
 |---|---|---|:--:|
-| Doc coverage (exported decls) | **~100%** across components/hooks/services/utils/types/config | 100% | ✅ |
-| Published API reference | [Reference-Components](Reference-Components) · [Hooks](Reference-Hooks) · [Lib](Reference-Lib) · [Types](Reference-Types) | present | ✅ |
-| Architecture docs | [Architecture Overview](Architecture-Overview) · [Frontend Architecture](Frontend-Architecture) | present | ✅ |
+| Doc coverage (exported decls) | **96.5%** | 100% | ⚠️ |
+| Published API reference | [Components](Reference-Components) · [Hooks](Reference-Hooks) · [Lib](Reference-Lib) · [Types](Reference-Types) | present | ✅ |
 | Local setup | `npm start` (one command) | < 5 | ✅ |
-
-**Improve & ROI**
-
-1. **CI-gate doc coverage** so it can't rot — currently a one-time reading, not enforced. ~1 hr. *ROI: medium* — locks in the gain from this cycle's documentation pass.
 
 ---
 
 ## Detailed views
 
-### Largest files (size risk)
+### Maintainability Index — distribution
 
-| LOC | File | note |
+<!--ch:pie-->
+```mermaid
+%%{init: {"theme": "base", "themeVariables": {"pie1": "#2e7d32", "pie2": "#f9a825", "pie3": "#c62828"}}}%%
+pie showData title Maintainability Index bands (56 files)
+  "Green (>=20)" : 53
+  "Yellow (10-19)" : 3
+```
+<!--/ch:pie-->
+
+**53 of 56 files are MI-green** (≥ 20). The three yellow files (the refactor targets):
+
+| MI | File | note |
 |--:|---|---|
-| 553 | [`components/MapContainer.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/components/MapContainer.tsx) | Leaflet map + markers + popup nav — top hotspot |
-| 536 | [`utils/weatherFilteringUtils.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/weatherFilteringUtils.ts) | weather-preference filtering |
-| 470 | [`services/UserLocationEstimator.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/services/UserLocationEstimator.ts) | multi-source location estimation |
-| 450 | [`App.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/App.tsx) | top-level orchestrator (E2E-covered) |
+| 14.9 | [`utils/weatherFilteringUtils.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/weatherFilteringUtils.ts) | cc 43 — the lowest; weather-filter logic |
+| 15.1 | [`components/MapContainer.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/components/MapContainer.tsx) | cc 76 — also the top hotspot & largest file |
+| 18.4 | [`utils/poiNavigationUtils.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/poiNavigationUtils.ts) | cc 30 |
 
-### Hotspots — churn × size *(proxy)*
+### Hotspots — churn × complexity
 
-Files most frequently changed (365-day git churn) — most likely to harbor bugs, most expensive to touch. A full churn × *complexity* score awaits complexity instrumentation; churn × size is the proxy.
+Files **both** frequently changed and complex — most likely to harbor bugs, most expensive to touch. Score = revisions (365-day churn) × cyclomatic.
 
-| Revisions (365d) | LOC | File |
-|--:|--:|---|
-| 13 | 553 | [`MapContainer.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/components/MapContainer.tsx) |
-| 12 | 377 | [`hooks/usePOINavigation.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/hooks/usePOINavigation.ts) |
-| 10 | — | [`services/weatherApi.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/services/weatherApi.ts) |
-| 10 | — | [`components/FabFilterSystem.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/components/FabFilterSystem.tsx) |
+<!--ch:hotspot_table-->
+| Score | Revisions | Cyclomatic | File |
+|--:|--:|--:|---|
+| 988 | 13 | 76 | [`apps/web/src/components/MapContainer.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/components/MapContainer.tsx) |
+| 840 | 60 | 14 | [`apps/web/src/App.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/App.tsx) |
+| 300 | 12 | 25 | [`apps/web/src/hooks/usePOINavigation.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/hooks/usePOINavigation.ts) |
+| 272 | 8 | 34 | [`apps/web/src/components/ads/AdManager.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/components/ads/AdManager.tsx) |
+| 210 | 5 | 42 | [`apps/web/src/services/UserLocationEstimator.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/services/UserLocationEstimator.ts) |
+<!--/ch:hotspot_table-->
 
-**Improve & ROI**: `MapContainer.tsx` is the top hotspot *and* the largest file — splitting it is the single highest-leverage maintainability action. *ROI: medium.*
+### Coupling & change coupling
+
+- **Max fan-out <!--ch:fanout-->13<!--/ch:fanout-->** is `App.tsx`, the composition root (expected). Mean instability 30%; no module imports >10 of ours except the root.
+- **<!--ch:pairs-->14<!--/ch:pairs--> change-coupled pairs, <!--ch:cross_layer-->0<!--/ch:cross_layer--> cross-layer** — files that move together are within-feature cohesion, not a cross-boundary smell.
+- **0 circular imports** (`madge`, CI-gateable).
 
 ### Security & dependencies
 
 | Check | Tool | Result |
 |---|---|---|
-| Dependency vulns (SCA) | `npm audit` | ✅ **0** across all severities |
+| Dependency vulns (SCA) | `npm audit` | ✅ **0** all severities |
 | Secrets | `gitleaks` (pre-commit) | ✅ **0** |
-| Code vulns (SAST) | `/security-audit` (semgrep + LLM verify) | ✅ no actionable findings (log-spoofing pattern suppressed) |
-| Differential PR review | `/security-audit` | ✅ ran on this cycle's PRs |
-
-The 3 dev-only advisories that existed at the start of the cycle were eliminated by removing the unused `vite-plugin-vercel-api` dependency — `npm audit` is now **0**.
-
----
-
-## Improve & ROI — the instrumentation gap
-
-This dashboard is a strong **one-time** reading; the highest-value next step is making it a **trend**:
-
-1. **Add complexity gates** (cyclomatic + cognitive ≤ 15) and a **Maintainability Index** report — the two dimensions currently "not yet instrumented." *ROI: high* — they're the missing risk signals.
-2. **CI-gate doc coverage** so the ~100% from this cycle can't silently rot. *ROI: medium.*
-3. **Schedule the steward weekly** so these numbers become a committed trend (like a fully-tooled repo), not a snapshot. *ROI: high* — turns a point reading into early warning.
+| Code vulns (SAST) | `/security-audit` | ✅ no actionable findings |
 
 ---
 
 ## Glossary & methodology
 
 ### CodeHealth score
-A 0–100 roll-up over the dimensions this repo currently measures, each normalized against documented anchors (good → 100, poor → 0), then weighted. **Adapted** to available signals — a fully-tooled version (e.g. the WSL Code Health Dashboard) weights a per-file Maintainability Index and a worst-file "resilience" KPI, which this repo doesn't yet compute; those are replaced here by directly-measured **test safety** and **structure (cycles)** until MI is instrumented.
+A 0–100 roll-up over six dimensions, each normalized against documented anchors (good → 100, poor → 0) then weighted. Produced by the `code-health` skill (`scripts/codehealth-report.mjs`), which runs **last** after the trend producers.
 
 | Dimension | Weight | Anchors |
 |---|--:|---|
 | Documentation | 20% | doc coverage % (100% → 100, 50% → 0) |
-| Test safety | 25% | statement coverage (85% → 100, 35% → 0) |
-| Security (deps) | 15% | npm-audit advisories (100 − 25·critical − 10·high − 1·moderate − 0.25·low) |
-| Structure | 15% | circular imports (−25 each; 0 → 100) |
-| Type & size | 15% | `any` count + files > 500 LOC |
-| Duplication | 10% | % duplicated lines (< 2% → 100, 8% → 0) |
+| Maintainability | 25% | MI health proportion = (green + ½·yellow) / files (100% → 100, 70% → 0) |
+| Structure | 20% | `100 − 25·cycles − 5·cross-layer pairs` |
+| Resilience (worst file) | 10% | lowest single-file MI (25 → 100, 5 → 0) |
+| Type & size safety | 15% | `any` count + files > 500 LOC |
+| Security (deps) | 10% | `100 − 25·critical − 10·high − 1·moderate − 0.25·low` |
+
+**Why MI health-proportion, not the MI mean?** Complexity follows a power law (most files trivial), so the mean is always low and hides the few bad files. Maintainability = "share of code in good shape"; **Resilience** = "how bad is the worst file" — together they capture the body and the tail. (See `references/methodology.md` in the skill.)
 
 ### Metric definitions
-- **Test coverage** — statement/branch/function % from `vitest` v8 (`vitest run --coverage`), measured on `main`.
-- **Circular imports** — `madge --circular` over the TS/TSX graph; **0** = no dependency cycles.
-- **Duplication** — `jscpd` exact clones ≥ 8 lines.
-- **`any` types** — explicit `: any` / `as any` annotations (excludes tests).
-- **Doc coverage** — share of exported symbols with a preceding TSDoc block; measured by the `/code-readability` skill across components, hooks, services, utils, types, config.
-- **Dependency vulns** — `npm audit` advisories by severity (production + dev).
-- **Hotspots** — git revision count over 365 days (proxy for churn); a full churn × complexity score awaits complexity instrumentation.
-- **Maintainability Index / Cognitive Complexity** — *not yet instrumented* in this repo (roadmap item).
-
-### Producers
-Fed by three sibling skills: **`/code-readability`** (doc coverage + this dashboard), **`/code-quality`** (coverage + the Improve & ROI lists), **`/security-audit`** (SAST · secrets · SCA, differential per-PR). One surface, three producers.
+- **Maintainability Index** — `MAX(0, (171 − 5.2·ln(HalsteadVolume) − 0.23·Cyclomatic − 16.2·ln(SLOC)) · 100/171)` from the TS compiler API. Bands: ≥20 green · 10–19 yellow · <10 red.
+- **Cyclomatic complexity** — independent paths per function (decision points + 1), from the AST.
+- **Hotspots** — `revisions(365d) × cyclomatic`; the count is the churn-AND-complexity quadrant.
+- **Coupling / instability** — `dependency-cruiser`: `I = Ce/(Ce+Ca)` (0 stable → 1 volatile).
+- **Change coupling** — files edited in the same commits; degree = co-changes / min(revisions).
+- **Duplication** — `jscpd` clones ≥ 8 lines. **Circular imports** — `madge --circular`.
 
 ### Reproduce these readings
 ```bash
-# coverage
-cd apps/web && npx vitest run --coverage
-# duplication
-npx jscpd apps/web/src --min-lines 8 --ignore "**/__tests__/**,**/*.test.*"
-# circular imports
-npx madge --circular --extensions ts,tsx apps/web/src
-# dependency vulns
-npm audit
-# any count
-grep -rnoE ":\s*any\b|as any\b" apps/web/src --include="*.ts" --include="*.tsx" | grep -v __tests__ | wc -l
-# files > 500 LOC
-find apps/web/src -name "*.ts*" ! -path "*__tests__*" ! -name "*.test.*" -exec wc -l {} + | awk '$1>500'
-# lint / type-check / tests
-npm run lint:web && npm run type-check && (cd apps/web && npx vitest run)
+npm run codehealth:report     # all producers + the roll-up + stamp facts
+npm run mi:report             # Maintainability Index distribution
+npm run hotspot:report        # churn × complexity
+npm run coupling:report       # fan-out / instability
+npm run complexity:report     # cyclomatic per function
+npm run duplication:report    # jscpd
+# config: code-health.config.json · skill: ~/.claude/skills/code-health
 ```
 
-### Sources
-[Microsoft — Maintainability Index](https://learn.microsoft.com/en-us/visualstudio/code-quality/code-metrics-maintainability-index-range-and-meaning) · [SonarSource — Cognitive Complexity](https://www.sonarsource.com/resources/cognitive-complexity/) · [CodeScene — behavioral code analysis](https://codescene.com/product/behavioral-code-analysis) · [jscpd](https://github.com/kucherenko/jscpd) · [madge](https://github.com/pahen/madge)
+### Producers
+One surface, four producers: **`code-health`** (this dashboard + structural metrics + roll-up), **`code-readability`** (docs/wiki), **`code-quality`** (coverage/lint/sprint), **`security-audit`** (SAST·secrets·SCA). The `quality-steward` agent orchestrates them.
 
 See also: [Project Status Dashboard](Project-Status-Dashboard) · [For Hiring Managers](For-Hiring-Managers) · [Reference-Lib](Reference-Lib)
