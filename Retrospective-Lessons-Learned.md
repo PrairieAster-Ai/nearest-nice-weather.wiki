@@ -5,7 +5,7 @@
 **Last Updated**: June 29, 2026
 **Scope**: ~1 year, ~556 commits, solo (with AI pairing), from first commit to a paused, production-deployed product.
 
-> This is written for myself first and a hiring manager second. The most useful thing I can do here is be honest about the mistakes, because the mistakes are where the product-management lessons actually live.
+> Written for myself first, a hiring manager second. A retrospective is only worth anything if it's honest — so this is candid about what I'd change. The point isn't the missteps; it's the judgment I took from them.
 
 ---
 
@@ -20,7 +20,7 @@
 
 - **I built before I validated demand.** This is the big one. I spent a year on supply (product, data, infrastructure) and ~zero on proving anyone wants it. The product is excellent at answering a question I never confirmed users are asking. That's the cardinal product mistake, and I made it.
 - **I optimized what I was good at, not what was decisive.** Engineering, documentation, and process are my comfort zone, so I did a lot of them. The uncomfortable, decisive work — talking to strangers, running a landing-page test, spending $300 on ads to see if anyone clicks — I kept deferring. Effort flowed to the safe work, not the important work.
-- **Process theater.** I wrote a full Scrum charter — daily standups, sprint reviews with stakeholders, velocity targets — for a team of one. It was good practice for articulating process, but presenting solo work in team-process language risks looking like cargo-culting rather than judgment.
+- **More process than the moment needed.** I wrote a full Scrum charter — standups, stakeholder reviews, velocity targets — for a team of one. Articulating the process was useful practice, but a solo build didn't need the full ceremony; the honest version is the lightweight adaptation I actually ran.
 - **Polish outran proof.** A detailed investor deck and competitive analysis for a product with zero users inverted the right order: I should have earned the polish with evidence, not produced it in advance of any.
 
 ## What I learned

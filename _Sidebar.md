@@ -33,5 +33,6 @@
 **Project & Business**
 - [[Project-Management-Hub]]
 - [[Project-Status-Dashboard]]
+- [[Code-Health-Dashboard]]
 - [[CI-CD-Performance-Dashboard]]
 - [[Business-Documentation-Hub]]
