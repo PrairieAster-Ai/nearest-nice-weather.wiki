@@ -5,21 +5,21 @@ How easy this codebase is to **read, understand, and modify** — for humans and
 
 > **Now fully instrumented.** Every number is computed by the `code-health` skill's scripts (Maintainability Index, cyclomatic complexity, churn×complexity hotspots, coupling/instability, change-coupling, duplication, circular imports) and stamped into this page from `code-health/codehealth-stamp.json`. Run `npm run codehealth:report` to refresh. The `<!--ch:*-->` markers below are filled by `stamp-codehealth.mjs`, so the prose can't drift from the numbers.
 
-## 🩺 CodeHealth — <!--ch:badge-->A · 92.7 / 100<!--/ch:badge-->
+## 🩺 CodeHealth — <!--ch:badge-->A · 94 / 100<!--/ch:badge-->
 
 A weighted roll-up over six dimensions, each normalized 0–100 against documented anchors ([method](#codehealth-score)).
 
 <!--ch:chart-->
 ```text
                             weight  score (0–100)
-Documentation         20%   ███████████████████░  93.2
+Documentation         20%   ████████████████████   100
 Maintainability       25%   ███████████████████░  97.4   63🟢 / 1🟡
 Structure             20%   ████████████████████   100
 Resilience (worst)    10%   █████████████░░░░░░░    67   worst file MI 18.4
 Type & size           15%   █████████████████░░░  86.7
 Security (deps)       10%   ████████████████████   100   no advisories
                             ────────────────────
-CodeHealth                  ███████████████████░  92.7   grade A
+CodeHealth                  ███████████████████░    94   grade A
 ```
 <!--/ch:chart-->
 
@@ -30,7 +30,7 @@ CodeHealth                  █████████████████�
 **Improve & ROI** — the dimensions still below 100:
 
 1. **Resilience (67)** → the lone remaining yellow file is [`utils/poiNavigationUtils.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/poiNavigationUtils.ts) (MI 18.4, cc 30) — a smaller, lower-risk split when it's next open for work. *ROI: low* — already grade A; this is polish.
-2. **Type & size (86.7)** → <!--ch:fn_over15-->4<!--/ch:fn_over15--> functions over cyclomatic 15, 0 files > 500 LOC, 8 `any`. *ROI: low.*
+2. **Type & size (86.7)** → <!--ch:fn_over15-->3<!--/ch:fn_over15--> functions over cyclomatic 15, 0 files > 500 LOC, 8 `any`. *ROI: low.*
 3. **Documentation (93)** → a few exported symbols still lack adjacent TSDoc (96.5%). *ROI: low* — CI-gate it (`check-doc-coverage --gate`) so it can't slip.
 
 Structure (100) and Security (100) are maxed; Maintainability (97.4) is excellent.
@@ -70,7 +70,7 @@ This dashboard is itself the latest steward output: the `code-health` skill that
 | Test coverage (statements) | **82.6%** (br 78.1% · fn 85.9%) | > 70% | ✅ |
 | Circular imports | **0** (`madge`) | 0 | ✅ |
 | Dependency vulns (SCA) | **0** all severities | 0 high | ✅ |
-| Functions over cyclomatic 15 | <!--ch:fn_over15-->4<!--/ch:fn_over15--> / <!--ch:fn_count-->200<!--/ch:fn_count--> | 0 | ⚠️ |
+| Functions over cyclomatic 15 | <!--ch:fn_over15-->3<!--/ch:fn_over15--> / <!--ch:fn_count-->201<!--/ch:fn_count--> | 0 | ⚠️ |
 | Hotspots (churn × complexity) | <!--ch:hotspots-->13<!--/ch:hotspots--> · worst `<!--ch:top_hotspot-->App.tsx<!--/ch:top_hotspot-->` | shrink | ⚠️ |
 
 ### 🚀 Higher throughput
