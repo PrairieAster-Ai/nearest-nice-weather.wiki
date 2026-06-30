@@ -1,10 +1,12 @@
 # Project Management Charter - Nearest Nice Weather
 
-*Team agreement for optimized productivity through structured Scrum Agile methodology*
+*The agile framework used to run this project — and an honest note on how it was adapted for a team of one.*
 
-**Purpose**: Define the collaborative framework that optimizes team productivity and maintains coordinated cadence  
-**Methodology**: Scrum Agile with enhanced work breakdown structure  
-**Last Updated**: January 2025
+**Purpose**: Define the working framework and cadence
+**Methodology**: Scrum-inspired, with an enhanced work breakdown structure
+**Last Updated**: June 29, 2026
+
+> 🟡 **Honest framing — solo + AI, not a team.** This charter describes a *full* Scrum process (standups, sprint reviews with stakeholders, peer PR review, team velocity). In reality this was a **solo project with AI pairing** — there was no team to hold standups with. I built it this way to *practice running a real product process* and to keep myself disciplined, and it genuinely shaped how I worked: a real Capability→Epic→Story backlog with estimates, sprint-sized increments, written acceptance criteria, retrospective notes, and a "definition of done" enforced by CI. But I want to be clear about what's aspirational team-process vocabulary versus what one person actually did. **What was real and solo:** the WBS hierarchy, story-point estimation, sprint cadence, the backlog on the [project board](https://github.com/orgs/PrairieAster-Ai/projects/2), and CI-enforced quality gates. **What's illustrative of how I'd run it with a team:** the ceremonies involving other people (standups, stakeholder reviews, peer review turnaround targets). I'd rather show I know how a team process *should* work and am honest that I ran a solo adaptation of it.
 
 ---
 

@@ -6,7 +6,9 @@
 **Last Updated**: June 29, 2026
 **Live App**: https://www.nearestniceweather.com
 
-> 🟡 **Project paused.** This is a fully built, production-deployed B2C platform currently maintained as an **engineering work sample / portfolio piece** rather than an actively developed product. The app is live and healthy; there is no active sprint. See the [Project Status Dashboard](Project-Status-Dashboard) for verified live metrics and engineering health. Business/investment material below reflects the original business plan, retained for reference.
+> 🟡 **Project paused.** This is a fully built, production-deployed B2C platform currently maintained as an **engineering & product-management work sample** rather than an actively developed product. The app is live and healthy; there is no active sprint. See the [Project Status Dashboard](Project-Status-Dashboard) for verified live metrics and engineering health. Business/investment material below reflects the original business plan, retained for reference.
+
+> 👔 **Evaluating me for a Product role?** → **[For Hiring Managers — PM Case Study](For-Hiring-Managers)** is the 10-minute guided read (product decisions, validation thinking, and an honest retrospective).
 
 ---
 

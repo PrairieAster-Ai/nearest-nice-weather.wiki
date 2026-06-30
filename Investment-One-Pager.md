@@ -1,18 +1,22 @@
-# Investment Opportunity - Nearest Nice Weather
+# Investment Case (Illustrative) - Nearest Nice Weather
 
-**Last Updated**: October 23, 2025
-**Status**: Seeking Seed Funding
+**Last Updated**: June 29, 2026
+**Status**: 🟡 Project paused — **this is an illustrative business case, not an active raise**
 **Business Model**: B2C Ad-Supported Platform (Pure Consumer Focus)
+
+> 🟡 **Context for readers.** Nearest Nice Weather is a **paused solo project maintained as a product/engineering work sample**. This page documents the *business case as originally scoped* — it is a demonstration of business-model and market reasoning, **not a live fundraise**. The product has **no users and $0 revenue**; figures below are **projections and assumptions**, clearly labeled as such. For what is actually built and verified, see the [Project Status Dashboard](Project-Status-Dashboard); for which assumptions are validated vs not, see [Assumptions & Validation](Assumptions-and-Validation).
 
 ---
 
-## 🎯 The Investment Opportunity
+## 🎯 The Business Case (as originally scoped)
 
-**Seeking**: $150,000 seed funding
-**Use of Funds**: User acquisition and market validation
-**Equity Offered**: 15-20% (negotiable based on investor value-add)
-**Timeline**: 12-month runway to 5,000+ monthly active users
-**Exit Strategy**: Strategic acquisition by weather/outdoor platforms (3-5 year horizon)
+**Hypothetical raise**: $150,000 seed
+**Use of funds**: user acquisition and market validation
+**Illustrative equity**: 15-20%
+**Target**: 12-month runway to 5,000+ monthly active users
+**Exit thesis**: strategic acquisition by weather/outdoor platforms (3-5 year horizon)
+
+*These are illustrative figures that demonstrate the reasoning; no capital was raised and no terms are offered.*
 
 ---
 
@@ -28,21 +32,20 @@
 
 ---
 
-## 📊 Current Traction (As of October 2025)
+## 📊 What's Actually Built *(verified June 29, 2026)*
 
 ### Technical Foundation
-- ✅ **Production deployed**: Vercel serverless architecture operational
-- ✅ **Minnesota POI database**: Real Minnesota parks, trails, forests, nature centers
-- ✅ **Weather integration**: Real-time OpenWeather API with intelligent caching
-- ✅ **Revenue ready**: Google AdSense configured and operational
-- ✅ **Development value**: $120,000 estimated technical foundation
+- ✅ **Production deployed**: Vercel serverless architecture, live and healthy (~220ms API)
+- ✅ **Minnesota POI database**: **2,664** real parks, trails, nature reserves, and recreation areas
+- ✅ **Weather integration**: real-time OpenWeather API with caching
+- 🔜 **Revenue**: Google AdSense ad components **built but not yet activated**
+- 🧪 **Quality**: 82.6% test coverage, 0 dependency vulnerabilities, ~100% documented
 
-### Early-Stage Metrics
-- **Current Users**: Early adopter phase (pre-marketing launch)
-- **POI Database**: production POI database (expanding to 1,000+ via Issue #197)
-- **API Performance**: ~300ms average response time (target <500ms)
-- **Revenue**: $0 (AdSense configured, awaiting user scale)
-- **Geography**: Minnesota focus with expansion-ready architecture
+### Status vs the Business Case
+- **Current users**: **none** — never marketed or launched to users
+- **Revenue**: **$0** (AdSense not live)
+- **Geography**: Minnesota; architecture is expansion-ready but unexpanded
+- **The gap**: everything below this point is **projection**, not traction. The point of this document is to show the *reasoning*, not to claim results.
 
 ### Market Validation
 - **Production proof**: Live application validates technical execution
@@ -166,11 +169,10 @@ LTV/CAC Ratio:          3.8:1 (target >3:1 for consumer apps)
 
 **Technical Achievements**:
 - Production-deployed PWA with serverless architecture
-- $120K estimated development value delivered
-- Comprehensive technical documentation and testing
-- GitHub project management and development operations
+- Comprehensive technical documentation and automated testing (82.6% coverage)
+- Full GitHub project management (Capability→Epic→Story backlog, sprints)
 
-**Current Status**: Self-funded technical development, seeking capital for user acquisition
+**Current Status**: Self-funded build, now **paused** and maintained as a work sample.
 
 ### Advisors (Pending)
 - **Marketing Advisor**: Digital marketing for consumer apps (TBD)
@@ -289,14 +291,11 @@ Investor Return:   $450K-$600K (3x-4x return in 3-5 years)
 
 ---
 
-**The Bottom Line**: We've built it. It works. It's live. Now we need capital to prove people want it. $150K gets us to 5,000 users and Series A readiness in 12 months.
+**The Bottom Line (honest version)**: The product is built, deployed, and works. The *demand side is entirely unproven* — no users, no marketing, no revenue. This document demonstrates how the opportunity was reasoned about; it is **not** a claim of traction.
 
-**Investment Highlights**:
-- ✅ Production-deployed (not vapor ware)
-- ✅ $120K technical foundation complete
-- ✅ Pure B2C model (no complex sales)
-- ✅ Large addressable market (500K+ users)
-- ✅ Conservative projections (3.8:1 LTV/CAC)
-- ✅ Clear 3-5 year exit strategy
-
-**Ready to invest in Minnesota's outdoor recreation intelligence platform?**
+**What this artifact demonstrates** (the PM-relevant point):
+- ✅ Coherent B2C business model with unit economics (3.8:1 LTV/CAC — *assumption*, see [Assumptions & Validation](Assumptions-and-Validation))
+- ✅ TAM/SAM/SOM market sizing from cited sources
+- ✅ Competitive positioning and defensibility reasoning
+- ✅ Risk identification with mitigations
+- ✅ Honest separation of *what's built* (verified) from *what's projected* (unvalidated)

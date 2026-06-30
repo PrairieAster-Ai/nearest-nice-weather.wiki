@@ -3,6 +3,15 @@
 
 **[Home](Home)**
 
+**⭐ Product Management Case Study**
+- [[For-Hiring-Managers]] — start here
+- [[Product-Decisions-and-Trade-offs]]
+- [[Assumptions-and-Validation]]
+- [[Prioritization-and-Roadmap]]
+- [[Product-Metrics-and-Experiments]]
+- [[Retrospective-Lessons-Learned]]
+- [[Sample-PRD]]
+
 **API Reference** _(generated)_
 - [[Reference-Components]]
 - [[Reference-Hooks]]
