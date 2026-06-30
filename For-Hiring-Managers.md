@@ -49,6 +49,18 @@ What makes this a *product* sample rather than an engineering one is the surroun
 
 ---
 
+## A quality bar that measures — and audits — itself
+
+The engineering here is held to an **automated, self-auditing** bar, the kind I'd want a team to run:
+
+- **Every PR is gated in CI** — lint, type-check, 900+ tests, build, secret scanning, dependency audit, and CodeQL — so quality isn't a hope, it's a merge condition.
+- A **[Code Health Dashboard](Code-Health-Dashboard)** rolls maintainability, complexity, coupling, and duplication into one grade — currently **A (92.7 / 100)** — and a weekly **quality-steward** agent re-measures it, auto-fixes the safe mechanical things via PR, and surfaces the rest.
+- A **[Quality-Coverage checklist](Quality-Coverage)** tracks *which* quality capabilities are actually switched on — and **publicly lists the few that aren't yet** (some complexity and doc-coverage CI gates).
+
+That last point is the tell. A credible quality bar measures itself *and names what's still open* instead of claiming "done" — the same intellectual honesty I apply to the product claims on this page. For a PM, the signal isn't that I can write the code; it's that I know what "good" looks like, automate it, and stay honest about the gaps.
+
+---
+
 ## Verifiable facts (so you can trust the rest)
 
 | Claim | How to verify |
@@ -56,6 +68,7 @@ What makes this a *product* sample rather than an engineering one is the surroun
 | Live in production | [www.nearestniceweather.com](https://www.nearestniceweather.com) |
 | 2,664 POIs, ~220ms API | [Project Status Dashboard](Project-Status-Dashboard) (checked against live systems) |
 | 82.6% test coverage, 0 vulnerabilities | CI on [the repo](https://github.com/PrairieAster-Ai/nearest-nice-weather) |
+| CodeHealth grade **A (92.7)**, gaps published | [Code Health Dashboard](Code-Health-Dashboard) · [Quality-Coverage](Quality-Coverage) |
 | Structured backlog | [GitHub Project board](https://github.com/orgs/PrairieAster-Ai/projects/2) |
 | 0 users / $0 revenue | Stated plainly — there's no traction to verify, and I don't claim any |
 
