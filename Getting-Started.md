@@ -5,6 +5,24 @@
 > The command lists and the env-var table below are stamped from the repo, so they
 > stay correct as scripts change. The prose is hand-authored — edit it freely.
 
+## ⚡ Fastest path
+
+Two commands handle the whole flow, driven by the [`dev-onboarding`](https://github.com/PrairieAster-Ai/claude-code-skills/tree/main/skills/dev-onboarding) skill:
+
+```bash
+npm run bootstrap     # idempotent: checks tools → installs → creates .env → next steps
+npm run doctor        # read-only: what (if anything) is missing, and the exact fix for each
+```
+
+Pick your path with `--profile`:
+
+| You are… | Run | What you'll need |
+|---|---|---|
+| **On the team** (internal access) | `npm run bootstrap` | the internal Neon dev-branch URL + OpenWeather key |
+| **A contributor** (fork/OSS, no access) | `npm run bootstrap -- --profile contributor` | your own **free** [Neon](https://console.neon.tech) + [OpenWeather](https://openweathermap.org/api) accounts; then `node scripts/seed-minnesota-parks.js` |
+
+`doctor` exits non-zero on any blocker, so it doubles as a CI/onboarding gate. The rest of this page is the manual walk-through of what those commands do.
+
 ## Prerequisites
 
 <!--cr:prereqs-->
