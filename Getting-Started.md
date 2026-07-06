@@ -28,7 +28,7 @@ Pick your path with `--profile`:
 <!--cr:prereqs-->
 | Tool | Version | Notes |
 | --- | --- | --- |
-| Node.js | `20.x` | pinned for the project |
+| Node.js | `24.x` | pinned for the project |
 | Package manager | npm | comes with Node |
 | Git | — | clone + the pre-push security hook |
 <!--/cr:prereqs-->
@@ -109,11 +109,12 @@ Every `npm run` target in the repo root:
 <!--cr:scripts-->
 | Script | Runs |
 | --- | --- |
-| `npm run start` | `bash ./dev-startup-optimized.sh` |
-| `npm run start:quick` | `bash ./dev-startup-optimized.sh --quick` |
-| `npm run start:clean` | `bash ./dev-startup-optimized.sh --clean` |
-| `npm run start:verbose` | `bash ./dev-startup-optimized.sh --verbose` |
-| `npm run start:no-monitor` | `bash ./dev-startup-optimized.sh --no-monitor` |
+| `npm run start` | `node scripts/dev-start.mjs` |
+| `npm run start:quick` | `node scripts/dev-start.mjs --quick` |
+| `npm run start:clean` | `node scripts/dev-start.mjs --clean` |
+| `npm run start:verbose` | `node scripts/dev-start.mjs --verbose` |
+| `npm run start:no-monitor` | `node scripts/dev-start.mjs --no-monitor` |
+| `npm run start:legacy-bash` | `bash ./dev-startup-optimized.sh` |
 | `npm run start:legacy` | `bash ./scripts/unified-dev-start.sh` |
 | `npm run start:pm2` | `pm2 start ecosystem.config.js` |
 | `npm run stop:pm2` | `pm2 stop ecosystem.config.js` |
@@ -208,6 +209,9 @@ Every `npm run` target in the repo root:
 | `npm run lint:api` | `echo 'API linting integrated with deployment'` |
 | `npm run type-check` | `npm run type-check --workspace=@nearest-nice-weather/web` |
 | `npm run codehealth:report` | `node .claude/skills/code-health/scripts/run-all.mjs` |
+| `npm run quality:checklist` | `node .claude/skills/code-health/scripts/quality-checklist.mjs` |
+| `npm run lint:circular` | `node .claude/skills/code-health/scripts/check-circular-deps.mjs` |
+| `npm run docs:gate` | `node .claude/skills/code-health/scripts/check-doc-coverage.mjs --gate` |
 | `npm run mi:report` | `node .claude/skills/code-health/scripts/maintainability-report.mjs` |
 | `npm run complexity:report` | `node .claude/skills/code-health/scripts/complexity-report.mjs` |
 | `npm run hotspot:report` | `node .claude/skills/code-health/scripts/hotspot-report.mjs` |
@@ -242,7 +246,9 @@ Every `npm run` target in the repo root:
 | `npm run mvp:create` | `node .github/scripts/create-accurate-mvp.js` |
 | `npm run mvp:cleanup` | `node .github/scripts/cleanup-issues.js` |
 | `npm run validate:env` | `./scripts/validate-env.sh` |
-| `npm run setup` | `./scripts/dev-setup.sh` |
+| `npm run doctor` | `node .claude/skills/dev-onboarding/scripts/doctor.mjs` |
+| `npm run bootstrap` | `node .claude/skills/dev-onboarding/scripts/bootstrap.mjs` |
+| `npm run setup` | `node .claude/skills/dev-onboarding/scripts/bootstrap.mjs` |
 | `npm run test:acceptance` | `vitest run --config vitest.acceptance.config.ts` |
 | `npm run test:acceptance:localhost` | `TEST_ENV=localhost vitest run --config vitest.acceptance.config.ts` |
 | `npm run test:acceptance:preview` | `TEST_ENV=preview vitest run --config vitest.acceptance.config.ts` |
