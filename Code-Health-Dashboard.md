@@ -23,6 +23,20 @@ CodeHealth                  █████████████████�
 ```
 <!--/ch:chart-->
 
+### 📈 Trend
+
+Score over the last readings — appended each sweep, stamped from `codehealth-stamp.json`.
+
+<!--ch:trend-->
+```mermaid
+xychart-beta
+    title "CodeHealth score — last 3 readings (Δ 0)"
+    x-axis ["06-30", "06-30", "07-14"]
+    y-axis "Score" 0 --> 100
+    line [94, 94, 94]
+```
+<!--/ch:trend-->
+
 *Plus three pass/fail CI **gates** that never regress: lint · type-check · tests. Grade bands: **A** ≥ 90 · **B** 80–89 · **C** 70–79 · **D** 60–69 · **F** < 60.*
 
 **Grade A.** Both worst files were refactored this cycle: `weatherFilteringUtils.ts` split into types + geo + filtering (MI 20.8), and `MapContainer.tsx`'s Leaflet effects lifted into four hooks (`useLeafletMap` / `usePoiMarkers` / `useUserLocationMarker` / `useMapPopupNavigation`) — both now green, and **0 files over 500 LOC**.
