@@ -23,6 +23,7 @@ engineer would actually raise.
 
 - **File:** `dev-api-server.js:93`
 - **CWE-295** (Improper Certificate Validation) · **OWASP A02:2021** (Cryptographic Failures)
+- **Tracked as** [issue #359](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/359)
 
 ```js
 const pool = new Pool({
