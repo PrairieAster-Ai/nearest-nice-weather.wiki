@@ -40,6 +40,7 @@
 - [[Project-Management-Hub]]
 - [[Project-Status-Dashboard]]
 - [[Code-Health-Dashboard]]
+- [[Security-Audit]]
 - [[Quality-Coverage]]
 - [[CI-CD-Performance-Dashboard]]
 - [[Business-Documentation-Hub]]
