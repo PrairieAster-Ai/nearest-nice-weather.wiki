@@ -5,7 +5,7 @@ How easy this codebase is to **read, understand, and modify** — for humans and
 
 > **Now fully instrumented.** Every number is computed by the `code-health` skill's scripts (Maintainability Index, cyclomatic complexity, churn×complexity hotspots, coupling/instability, change-coupling, duplication, circular imports) and stamped into this page from `code-health/codehealth-stamp.json`. Run `npm run codehealth:report` to refresh. The `<!--ch:*-->` markers below are filled by `stamp-codehealth.mjs`, so the prose can't drift from the numbers.
 
-## 🩺 CodeHealth — <!--ch:badge-->A · 94 / 100<!--/ch:badge-->
+## 🩺 CodeHealth — <!--ch:badge-->A · 93 / 100<!--/ch:badge-->
 
 A weighted roll-up over six dimensions, each normalized 0–100 against documented anchors ([method](#codehealth-score)).
 
@@ -17,9 +17,9 @@ Maintainability       25%   █████████████████�
 Structure             20%   ████████████████████   100
 Resilience (worst)    10%   █████████████░░░░░░░    67   worst file MI 18.4
 Type & size           15%   █████████████████░░░  86.7
-Security (deps)       10%   ████████████████████   100   no advisories
+Security (deps)       10%   ██████████████████░░    90   1 high advisory
                             ────────────────────
-CodeHealth                  ███████████████████░    94   grade A
+CodeHealth                  ███████████████████░    93   grade A
 ```
 <!--/ch:chart-->
 
@@ -30,10 +30,10 @@ Score over the last readings — appended each sweep, stamped from `codehealth-s
 <!--ch:trend-->
 ```mermaid
 xychart-beta
-    title "CodeHealth score — last 3 readings (Δ 0)"
-    x-axis ["06-30", "06-30", "07-14"]
+    title "CodeHealth score — last 5 readings (Δ -1)"
+    x-axis ["06-30", "06-30", "07-14", "07-15", "07-20"]
     y-axis "Score" 0 --> 100
-    line [94, 94, 94]
+    line [94, 94, 94, 94, 93]
 ```
 <!--/ch:trend-->
 
@@ -44,7 +44,7 @@ xychart-beta
 **Improve & ROI** — the dimensions still below 100:
 
 1. **Resilience (67)** → the lone remaining yellow file is [`utils/poiNavigationUtils.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/poiNavigationUtils.ts) (MI 18.4, cc 30) — a smaller, lower-risk split when it's next open for work. *ROI: low* — already grade A; this is polish.
-2. **Type & size (86.7)** → <!--ch:fn_over15-->3<!--/ch:fn_over15--> functions over cyclomatic 15, 0 files > 500 LOC, 8 `any`. *ROI: low.*
+2. **Type & size (86.7)** → <!--ch:fn_over15-->2<!--/ch:fn_over15--> functions over cyclomatic 15, 0 files > 500 LOC, 8 `any`. *ROI: low.*
 
 Documentation, Structure, and Security are all **100** (Documentation reached 100% TSDoc on exported declarations and is now CI-gated via `docs:gate`, so it can't slip); Maintainability (97.4) is excellent.
 
@@ -83,8 +83,8 @@ This dashboard is itself the latest steward output: the `code-health` skill that
 | Test coverage (statements) | **82.6%** (br 78.1% · fn 85.9%) | > 70% | ✅ |
 | Circular imports | **0** (`madge`) | 0 | ✅ |
 | Dependency vulns (SCA) | **0** all severities | 0 high | ✅ |
-| Functions over cyclomatic 15 | <!--ch:fn_over15-->3<!--/ch:fn_over15--> / <!--ch:fn_count-->201<!--/ch:fn_count--> | 0 | ⚠️ |
-| Hotspots (churn × complexity) | <!--ch:hotspots-->13<!--/ch:hotspots--> · worst `<!--ch:top_hotspot-->App.tsx<!--/ch:top_hotspot-->` | shrink | ⚠️ |
+| Functions over cyclomatic 15 | <!--ch:fn_over15-->2<!--/ch:fn_over15--> / <!--ch:fn_count-->202<!--/ch:fn_count--> | 0 | ⚠️ |
+| Hotspots (churn × complexity) | <!--ch:hotspots-->15<!--/ch:hotspots--> · worst `<!--ch:top_hotspot-->App.tsx<!--/ch:top_hotspot-->` | shrink | ⚠️ |
 
 ### 🚀 Higher throughput
 *Less time understanding before changing, less rework — features ship faster.*
@@ -95,7 +95,7 @@ This dashboard is itself the latest steward output: the `code-health` skill that
 | Cyclomatic complexity — mean / max | <!--ch:cc_mean-->4.4<!--/ch:cc_mean--> / <!--ch:cc_max-->18<!--/ch:cc_max--> | mean < 5 · max < 15 | ⚠️ |
 | Code duplication | <!--ch:dup-->1.14<!--/ch:dup-->% | < 2% | ✅ |
 | Coupling — max fan-out | <!--ch:fanout-->13<!--/ch:fanout--> (`App.tsx`, the composition root) | well-layered | ✅ |
-| Change coupling | <!--ch:pairs-->14<!--/ch:pairs--> pairs · <!--ch:cross_layer-->0<!--/ch:cross_layer--> cross-layer | low cross-layer | ✅ |
+| Change coupling | <!--ch:pairs-->10<!--/ch:pairs--> pairs · <!--ch:cross_layer-->0<!--/ch:cross_layer--> cross-layer | low cross-layer | ✅ |
 | Files > 500 LOC | **0 / 64** | 0 | ✅ |
 | `any` types | **8** | < 20 | ✅ |
 
@@ -138,7 +138,7 @@ Files **both** frequently changed and complex — most likely to harbor bugs, mo
 <!--ch:hotspot_table-->
 | Score | Revisions | Cyclomatic | File |
 |--:|--:|--:|---|
-| 840 | 60 | 14 | [`apps/web/src/App.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/App.tsx) |
+| 350 | 25 | 14 | [`apps/web/src/App.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/App.tsx) |
 | 300 | 12 | 25 | [`apps/web/src/hooks/usePOINavigation.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/hooks/usePOINavigation.ts) |
 | 272 | 8 | 34 | [`apps/web/src/components/ads/AdManager.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/components/ads/AdManager.tsx) |
 | 210 | 5 | 42 | [`apps/web/src/services/UserLocationEstimator.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/services/UserLocationEstimator.ts) |
@@ -148,7 +148,7 @@ Files **both** frequently changed and complex — most likely to harbor bugs, mo
 ### Coupling & change coupling
 
 - **Max fan-out <!--ch:fanout-->13<!--/ch:fanout-->** is `App.tsx`, the composition root (expected). Mean instability 30%; no module imports >10 of ours except the root.
-- **<!--ch:pairs-->14<!--/ch:pairs--> change-coupled pairs, <!--ch:cross_layer-->0<!--/ch:cross_layer--> cross-layer** — files that move together are within-feature cohesion, not a cross-boundary smell.
+- **<!--ch:pairs-->10<!--/ch:pairs--> change-coupled pairs, <!--ch:cross_layer-->0<!--/ch:cross_layer--> cross-layer** — files that move together are within-feature cohesion, not a cross-boundary smell.
 - **0 circular imports** (`madge`, CI-gateable).
 
 ### Security & dependencies
