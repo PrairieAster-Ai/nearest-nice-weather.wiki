@@ -5,7 +5,7 @@ How easy this codebase is to **read, understand, and modify** — for humans and
 
 > **Now fully instrumented.** Every number is computed by the `code-health` skill's scripts (Maintainability Index, cyclomatic complexity, churn×complexity hotspots, coupling/instability, change-coupling, duplication, circular imports) and stamped into this page from `code-health/codehealth-stamp.json`. Run `npm run codehealth:report` to refresh. The `<!--ch:*-->` markers below are filled by `stamp-codehealth.mjs`, so the prose can't drift from the numbers.
 
-## 🩺 CodeHealth — <!--ch:badge-->A · 93 / 100<!--/ch:badge-->
+## 🩺 CodeHealth — <!--ch:badge-->B · 85.8 / 100<!--/ch:badge-->
 
 A weighted roll-up over six dimensions, each normalized 0–100 against documented anchors ([method](#codehealth-score)).
 
@@ -17,9 +17,9 @@ Maintainability       25%   █████████████████�
 Structure             20%   ████████████████████   100
 Resilience (worst)    10%   █████████████░░░░░░░    67   worst file MI 18.4
 Type & size           15%   █████████████████░░░  86.7
-Security (deps)       10%   ██████████████████░░    90   1 high advisory
+Security (deps)       10%   ████░░░░░░░░░░░░░░░░    18   8 high · 2 moderate advisories
                             ────────────────────
-CodeHealth                  ███████████████████░    93   grade A
+CodeHealth                  █████████████████░░░  85.8   grade B
 ```
 <!--/ch:chart-->
 
@@ -30,10 +30,10 @@ Score over the last readings — appended each sweep, stamped from `codehealth-s
 <!--ch:trend-->
 ```mermaid
 xychart-beta
-    title "CodeHealth score — last 5 readings (Δ -1)"
-    x-axis ["06-30", "06-30", "07-14", "07-15", "07-20"]
+    title "CodeHealth score — last 6 readings (Δ -8.2)"
+    x-axis ["06-30", "06-30", "07-14", "07-15", "07-20", "07-27"]
     y-axis "Score" 0 --> 100
-    line [94, 94, 94, 94, 93]
+    line [94, 94, 94, 94, 93, 85.8]
 ```
 <!--/ch:trend-->
 
@@ -60,7 +60,7 @@ What the `/quality-steward` + sibling skills changed in the June 2026 cycle:
 | **Unit tests** | 731 | **915** | +184 |
 | **Dependency vulnerabilities** | 3 npm advisories (17 Dependabot alerts) | **0** | cleared |
 | **Doc coverage** (exported surface) | components 32% · services 40% | **100%** (CI-gated) | + published [API Reference](Reference-Lib) |
-| **Duplication** | 2.95% | **<!--ch:dup-->1.14<!--/ch:dup-->%** | −1.8 pts |
+| **Duplication** | 2.95% | **<!--ch:dup-->1.13<!--/ch:dup-->%** | −1.8 pts |
 | **Dead code** | 3 unused modules | **removed** | −≈750 LOC + an unused dep tree |
 | **Dependency currency** | TS 5 · MUI 7 · jsdom 26 | **TS 6 · MUI 9 · jsdom 29** | majors migrated |
 | **Instrumentation** | none | **MI · complexity · hotspots · coupling · roll-up** | this dashboard |
@@ -84,7 +84,7 @@ This dashboard is itself the latest steward output: the `code-health` skill that
 | Circular imports | **0** (`madge`) | 0 | ✅ |
 | Dependency vulns (SCA) | **0** all severities | 0 high | ✅ |
 | Functions over cyclomatic 15 | <!--ch:fn_over15-->2<!--/ch:fn_over15--> / <!--ch:fn_count-->202<!--/ch:fn_count--> | 0 | ⚠️ |
-| Hotspots (churn × complexity) | <!--ch:hotspots-->15<!--/ch:hotspots--> · worst `<!--ch:top_hotspot-->App.tsx<!--/ch:top_hotspot-->` | shrink | ⚠️ |
+| Hotspots (churn × complexity) | <!--ch:hotspots-->14<!--/ch:hotspots--> · worst `<!--ch:top_hotspot-->App.tsx<!--/ch:top_hotspot-->` | shrink | ⚠️ |
 
 ### 🚀 Higher throughput
 *Less time understanding before changing, less rework — features ship faster.*
@@ -93,7 +93,7 @@ This dashboard is itself the latest steward output: the `code-health` skill that
 |---|---|---|:--:|
 | Maintainability Index | mean <!--ch:mi_mean-->38<!--/ch:mi_mean--> · **<!--ch:green-->63<!--/ch:green-->🟢 / <!--ch:yellow-->1<!--/ch:yellow-->🟡 / <!--ch:red-->0<!--/ch:red-->🔴** | ≥ 20 green | ✅ |
 | Cyclomatic complexity — mean / max | <!--ch:cc_mean-->4.4<!--/ch:cc_mean--> / <!--ch:cc_max-->18<!--/ch:cc_max--> | mean < 5 · max < 15 | ⚠️ |
-| Code duplication | <!--ch:dup-->1.14<!--/ch:dup-->% | < 2% | ✅ |
+| Code duplication | <!--ch:dup-->1.13<!--/ch:dup-->% | < 2% | ✅ |
 | Coupling — max fan-out | <!--ch:fanout-->13<!--/ch:fanout--> (`App.tsx`, the composition root) | well-layered | ✅ |
 | Change coupling | <!--ch:pairs-->10<!--/ch:pairs--> pairs · <!--ch:cross_layer-->0<!--/ch:cross_layer--> cross-layer | low cross-layer | ✅ |
 | Files > 500 LOC | **0 / 64** | 0 | ✅ |
@@ -138,7 +138,7 @@ Files **both** frequently changed and complex — most likely to harbor bugs, mo
 <!--ch:hotspot_table-->
 | Score | Revisions | Cyclomatic | File |
 |--:|--:|--:|---|
-| 350 | 25 | 14 | [`apps/web/src/App.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/App.tsx) |
+| 336 | 24 | 14 | [`apps/web/src/App.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/App.tsx) |
 | 300 | 12 | 25 | [`apps/web/src/hooks/usePOINavigation.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/hooks/usePOINavigation.ts) |
 | 272 | 8 | 34 | [`apps/web/src/components/ads/AdManager.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/components/ads/AdManager.tsx) |
 | 210 | 5 | 42 | [`apps/web/src/services/UserLocationEstimator.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/services/UserLocationEstimator.ts) |
