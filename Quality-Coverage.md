@@ -1,7 +1,7 @@
-<!-- curated by the quality-steward · stamped from code-health/quality-checklist.json · run `npm run quality:checklist` to refresh -->
+<!-- curated by the quality-butler · stamped from code-health/quality-checklist.json · run `npm run quality:checklist` to refresh -->
 # Quality Coverage Checklist
 
-What automated-quality capability the [quality-steward](Code-Health-Dashboard) and its skills *offer*, and whether each is actually **turned on in this repo**. The point is to stop audits from forgetting things — a capability that exists but was never enabled is a silent gap. Auto-detected by probing CI workflows, the ESLint config, `package.json`, pre-commit, the code-health history, installed skills, and the published wiki.
+What automated-quality capability the [quality-butler](Code-Health-Dashboard) and its skills *offer*, and whether each is actually **turned on in this repo**. The point is to stop audits from forgetting things — a capability that exists but was never enabled is a silent gap. Auto-detected by probing CI workflows, the ESLint config, `package.json`, pre-commit, the code-health history, installed skills, and the published wiki.
 
 > **Status:** <!--ql:summary-->**27 / 27** auto-detected capabilities enabled · **0 gaps** · 0 need a manual/wiki check<!--/ql:summary--> · last checked <!--ql:date-->2026-06-30<!--/ql:date-->
 
@@ -42,7 +42,7 @@ Legend: ✅ enabled · ⚠️ partial · ❌ available but not enabled (a gap) �
 | Page-Anatomy (screen flows) | ✅ | Mermaid sequence diagrams |
 | Team pages (onboarding) | ✅ | Getting-Started + Skill-Inventory |
 | DB schema page | ➖ | N/A — no Drizzle ORM |
-| **🤖 Steward automation** | | |
+| **🤖 Butler automation** | | |
 | Weekly sweep | ✅ | scheduled CodeHealth + review |
 | Per-PR review | ✅ | differential review on PRs |
 | Shared wiki-publish substrate | ✅ | stamp + push |
@@ -52,7 +52,7 @@ Legend: ✅ enabled · ⚠️ partial · ❌ available but not enabled (a gap) �
 
 Currently open: <!--ql:gaps-->none<!--/ql:gaps--> — **all four gaps the first audit missed are now closed.**
 
-The pattern was always the same: a signal the steward already **measured** but did not yet **enforce** as a merge-blocking gate. Each was closed as a **ratchet** — set at the current level so nothing broke, with new code above the line failing CI from now on:
+The pattern was always the same: a signal quality-butler already **measured** but did not yet **enforce** as a merge-blocking gate. Each was closed as a **ratchet** — set at the current level so nothing broke, with new code above the line failing CI from now on:
 
 | Gap (closed) | How it's now enforced |
 |---|---|
@@ -65,6 +65,6 @@ The pattern was always the same: a signal the steward already **measured** but d
 
 ## How this stays current
 
-`npm run quality:checklist` runs `quality-checklist.mjs`, which re-probes the repo, writes `code-health/quality-checklist.json`, and stamps the `<!--ql:*-->` markers on this page (via the shared `/wiki-publish` stamper). The **quality-steward** runs it in its weekly document step, so this page never drifts from reality. Capabilities are the menu offered by `/code-health`, `/code-readability`, `/security-audit`, `/code-quality`, `/wiki-publish`, and the steward agent.
+`npm run quality:checklist` runs `quality-checklist.mjs`, which re-probes the repo, writes `code-health/quality-checklist.json`, and stamps the `<!--ql:*-->` markers on this page (via the shared `/wiki-publish` stamper). The **quality-butler** runs it in its weekly document step, so this page never drifts from reality. Capabilities are the menu offered by `/code-health`, `/code-readability`, `/security-audit`, `/code-quality`, `/wiki-publish`, and the quality-butler agent.
 
 See also: [Code Health Dashboard](Code-Health-Dashboard) · [Getting-Started](Getting-Started) · [For-Hiring-Managers](For-Hiring-Managers)

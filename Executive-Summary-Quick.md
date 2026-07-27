@@ -23,7 +23,7 @@ Nearest Nice Weather is a **production-deployed Progressive Web App** that match
 - ✅ **Minnesota POI database**: **2,664** real parks, trails, nature reserves, recreation areas
 - ✅ **Weather integration**: real-time OpenWeather API with caching
 - 🔜 **Revenue**: Google AdSense components **built, not yet activated**
-- 🧪 **Quality**: 82.6% test coverage, 0 vulnerabilities, ~100% documented
+- 🧪 **Quality**: 82.6% test coverage, dependency-scanned in CI, ~100% documented
 
 ### Status (honest)
 - **Current users**: **none** — never marketed/launched

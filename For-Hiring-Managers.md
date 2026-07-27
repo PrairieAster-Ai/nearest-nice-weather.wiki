@@ -54,7 +54,7 @@ What makes this a *product* sample rather than an engineering one is the surroun
 The engineering here is held to an **automated, self-auditing** bar, the kind I'd want a team to run:
 
 - **Every PR is gated in CI** — lint, type-check, 900+ tests, build, secret scanning, dependency audit, and CodeQL — so quality isn't a hope, it's a merge condition.
-- A **[Code Health Dashboard](Code-Health-Dashboard)** rolls maintainability, complexity, coupling, and duplication into one grade — currently **A (92.7 / 100)** — and a weekly **quality-steward** agent re-measures it, auto-fixes the safe mechanical things via PR, and surfaces the rest.
+- A **[Code Health Dashboard](Code-Health-Dashboard)** rolls maintainability, complexity, coupling, and duplication into one **live grade** (tracked on the dashboard, with the executive summary and ROI generated so they can't drift from the numbers) — and a weekly **quality-butler** agent re-measures it, auto-fixes the safe mechanical things via PR, and surfaces the rest.
 - A **[Quality-Coverage checklist](Quality-Coverage)** tracks *which* quality capabilities are actually switched on (27/27). It exists because an earlier audit **missed four** — metrics that were measured but never made merge-blocking gates; the checklist surfaced them and they were closed as ratchets.
 
 That last point is the tell. A credible quality bar **audits itself, names what it missed, and fixes it** — the same intellectual honesty I apply to the product claims on this page. For a PM, the signal isn't that I can write the code; it's that I know what "good" looks like, build the system that checks it, and close the loop honestly.
@@ -67,8 +67,8 @@ That last point is the tell. A credible quality bar **audits itself, names what 
 |-------|---------------|
 | Live in production | [www.nearestniceweather.com](https://www.nearestniceweather.com) |
 | 2,664 POIs, ~220ms API | [Project Status Dashboard](Project-Status-Dashboard) (checked against live systems) |
-| 82.6% test coverage, 0 vulnerabilities | CI on [the repo](https://github.com/PrairieAster-Ai/nearest-nice-weather) |
-| CodeHealth grade **A (92.7)**, gaps published | [Code Health Dashboard](Code-Health-Dashboard) · [Quality-Coverage](Quality-Coverage) |
+| 82.6% test coverage; dependency & secret scanning in CI | CI on [the repo](https://github.com/PrairieAster-Ai/nearest-nice-weather) |
+| CodeHealth grade tracked live, gaps published | [Code Health Dashboard](Code-Health-Dashboard) · [Quality-Coverage](Quality-Coverage) |
 | Structured backlog | [GitHub Project board](https://github.com/orgs/PrairieAster-Ai/projects/2) |
 | 0 users / $0 revenue | Stated plainly — there's no traction to verify, and I don't claim any |
 
