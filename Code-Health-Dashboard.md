@@ -40,10 +40,10 @@ Score over the last readings — appended each sweep, stamped from `codehealth-s
 <!--ch:trend-->
 ```mermaid
 xychart-beta
-    title "CodeHealth score — last 9 readings (Δ -10)"
-    x-axis ["06-30", "06-30", "07-14", "07-15", "07-20", "07-27", "08-03", "08-10", "08-17"]
+    title "CodeHealth score — last 10 readings (Δ -10)"
+    x-axis ["06-30", "06-30", "07-14", "07-15", "07-20", "07-27", "08-03", "08-10", "08-17", "08-24"]
     y-axis "Score" 0 --> 100
-    line [94, 94, 94, 94, 93, 85.8, 85.8, 84, 84]
+    line [94, 94, 94, 94, 93, 85.8, 85.8, 84, 84, 84]
 ```
 <!--/ch:trend-->
 
