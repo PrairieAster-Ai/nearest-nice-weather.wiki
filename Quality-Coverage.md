@@ -3,7 +3,7 @@
 
 What automated-quality capability the [quality-butler](Code-Health-Dashboard) and its skills *offer*, and whether each is actually **turned on in this repo**. The point is to stop audits from forgetting things — a capability that exists but was never enabled is a silent gap. Auto-detected by probing CI workflows, the ESLint config, `package.json`, pre-commit, the code-health history, installed skills, and the published wiki.
 
-> **Status:** <!--ql:summary-->**27 / 27** auto-detected capabilities enabled · **0 gaps** · 0 need a manual/wiki check<!--/ql:summary--> · last checked <!--ql:date-->2026-08-24<!--/ql:date-->
+> **Status:** <!--ql:summary-->**27 / 27** auto-detected capabilities enabled · **0 gaps** · 0 need a manual/wiki check<!--/ql:summary--> · last checked <!--ql:date-->2026-09-07<!--/ql:date-->
 
 Legend: ✅ enabled · ⚠️ partial · ❌ available but not enabled (a gap) · ➖ not applicable · 🔍 needs a manual check
 

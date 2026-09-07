@@ -10,9 +10,9 @@ How easy this codebase is to **read, understand, and modify** — for humans and
 <!--ch:exec-->
 **🩺 CodeHealth: B · 84/100 — flat vs. last reading, down 10 points since 07-14.** The codebase itself is healthy and unchanged; the drop is entirely dependency-security debt accumulating on unchanged pins.
 
-- 🚦 **Overall:** grade B (84/100), flat vs. last reading (84 on 08-10) · -10 since 07-14 (94→84), driven entirely by newly-disclosed advisories against pins that haven't moved.
-- ❌ **Watch:** Dependency security (0/100). 14 dependency advisories (0 critical / 12 high / 2 moderate), all in dev/build/test tooling, none in the shipped production bundle — tracked in issues [#361](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/361), [#365](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/365), [#366](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/366), [#376](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/376).
-- ✅ **Strength:** Clean structure (100/100); maintainability, complexity, duplication, and documentation are all unchanged and healthy.
+- 🚦 **Overall:** grade B (84/100), flat vs. last reading (84 on 08-31) · -10 since 07-14 (94→84), driven entirely by newly-disclosed advisories against pins that haven't moved. No new commits landed this sweep (empty diff window), so this reading is pure advisory-database drift, not a code regression.
+- ❌ **Watch:** Dependency security (0/100, already floored). 18 dependency advisories (0 critical / 13 high / 5 moderate), all in dev/build/test tooling, none in the shipped production bundle — tracked in issues [#361](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/361), [#365](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/365), [#366](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/366), [#376](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/376), [#397](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/397).
+- ✅ **Strength:** Clean structure (100/100); maintainability, complexity, duplication, and documentation are all unchanged and healthy. No new circular imports; `npm run lint:circular` is clean.
 <!--/ch:exec-->
 
 ## 🩺 CodeHealth score — <!--ch:badge-->B · 84 / 100<!--/ch:badge-->
@@ -27,7 +27,7 @@ Maintainability       25%   █████████████████�
 Structure             20%   ████████████████████   100
 Resilience (worst)    10%   █████████████░░░░░░░    67   worst file MI 18.4
 Type & size           15%   █████████████████░░░  86.7
-Security (deps)       10%   ░░░░░░░░░░░░░░░░░░░░     0   12 high · 2 moderate advisories
+Security (deps)       10%   ░░░░░░░░░░░░░░░░░░░░     0   13 high · 5 moderate advisories
                             ────────────────────
 CodeHealth                  █████████████████░░░    84   grade B
 ```
@@ -40,10 +40,10 @@ Score over the last readings — appended each sweep, stamped from `codehealth-s
 <!--ch:trend-->
 ```mermaid
 xychart-beta
-    title "CodeHealth score — last 10 readings (Δ -10)"
-    x-axis ["06-30", "06-30", "07-14", "07-15", "07-20", "07-27", "08-03", "08-10", "08-17", "08-24"]
+    title "CodeHealth score — last 12 readings (Δ -10)"
+    x-axis ["06-30", "07-14", "07-15", "07-20", "07-27", "08-03", "08-10", "08-17", "08-24", "08-31", "09-07", "09-07"]
     y-axis "Score" 0 --> 100
-    line [94, 94, 94, 94, 93, 85.8, 85.8, 84, 84, 84]
+    line [94, 94, 94, 93, 85.8, 85.8, 84, 84, 84, 84, 84, 84]
 ```
 <!--/ch:trend-->
 
@@ -57,7 +57,7 @@ _How safely the code can change without breaking things._
 
 - ✅ **Clean structure** — Healthy ▬±0. Modules are cleanly separated, so a change in one place rarely breaks another. <sub>0 cycles · 0 cross-layer · _healthy target: 0 circular imports (Stable-Dependencies Principle)_</sub>
 - ⚠️ **Worst-file safety** — Watch ▬±0. The single hardest-to-change file scores 18.4 — a landmine when it must change under deadline. <sub>min MI 18.4 · _MI ≥20 is Microsoft's 'maintainable' threshold_</sub>
-- ❌ **Dependency security** — Act now ▼-18. 14 dependency advisories (0C/12H) — known vulnerabilities in your supply chain. <sub>0C/12H/2M advisories · _target: 0 critical/high advisories_</sub>
+- ❌ **Dependency security** — Act now ▼-18. 18 dependency advisories (0C/13H) — known vulnerabilities in your supply chain. <sub>0C/13H/5M advisories · _target: 0 critical/high advisories_</sub>
 
 ### 🚀 Higher throughput
 _How fast the team can ship changes._
@@ -80,7 +80,7 @@ _How little the team depends on one person's memory._
 <!--ch:roi-->
 **Where the next effort pays back most** (weakest dimensions first):
 
-1. ❌ **Dependency security** (0/100) → patch the 14 dependency advisories (see #361, #365, #366, #376). _Payoff: closes known attack surface._
+1. ❌ **Dependency security** (0/100) → patch the 18 dependency advisories (see #361, #365, #366, #376, #397). _Payoff: closes known attack surface._
 2. ⚠️ **Worst-file safety** (67/100) → split or add tests to the worst file (MI 18.4). _Payoff: the riskiest edit gets safer._
 
 <sub>Effort estimates are directional, not commitments.</sub>
@@ -128,17 +128,17 @@ Files **both** frequently changed and complex — most likely to harbor bugs, mo
 <!--ch:hotspot_table-->
 | Score | Revisions | Cyclomatic | File |
 |--:|--:|--:|---|
-| 238 | 7 | 34 | [`apps/web/src/components/ads/AdManager.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/components/ads/AdManager.tsx) |
-| 168 | 4 | 42 | [`apps/web/src/services/UserLocationEstimator.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/services/UserLocationEstimator.ts) |
-| 150 | 6 | 25 | [`apps/web/src/hooks/usePOINavigation.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/hooks/usePOINavigation.ts) |
-| 100 | 2 | 50 | [`apps/web/src/utils/locationEstimationUtils.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/locationEstimationUtils.ts) |
-| 98 | 7 | 14 | [`apps/web/src/App.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/App.tsx) |
+| 170 | 5 | 34 | [`apps/web/src/components/ads/AdManager.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/components/ads/AdManager.tsx) |
+| 126 | 3 | 42 | [`apps/web/src/services/UserLocationEstimator.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/services/UserLocationEstimator.ts) |
+| 100 | 4 | 25 | [`apps/web/src/hooks/usePOINavigation.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/hooks/usePOINavigation.ts) |
+| 76 | 4 | 19 | [`apps/web/src/utils/adUtils.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/adUtils.ts) |
+| 62 | 2 | 31 | [`apps/web/src/utils/mapPopup.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/mapPopup.ts) |
 <!--/ch:hotspot_table-->
 
 ### Coupling & change coupling
 
 - **Max fan-out <!--ch:fanout-->13<!--/ch:fanout-->** is `App.tsx`, the composition root (expected); no other module imports > 10 of ours.
-- **<!--ch:pairs-->4<!--/ch:pairs--> change-coupled pairs, <!--ch:cross_layer-->0<!--/ch:cross_layer--> cross-layer** — files that move together are within-feature cohesion, not a cross-boundary smell.
+- **<!--ch:pairs-->0<!--/ch:pairs--> change-coupled pairs, <!--ch:cross_layer-->0<!--/ch:cross_layer--> cross-layer** — files that move together are within-feature cohesion, not a cross-boundary smell.
 - **0 circular imports** (`madge`, CI-gateable).
 
 ### Security & dependencies
