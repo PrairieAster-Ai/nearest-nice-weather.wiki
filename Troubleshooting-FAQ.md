@@ -44,7 +44,7 @@ Before diving into specific issues, run through this checklist:
 
 ```bash
 # 1. Check Node.js version
-node --version  # Should be v20.18.0+
+node --version  # Should be v24.x (see Getting-Started)
 
 # 2. Check npm version
 npm --version   # Should be v10.8.0+
@@ -80,9 +80,9 @@ EACCES: permission denied, access '/usr/local/lib/node_modules'
 # Install nvm if not already installed
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.0/install.sh | bash
 
-# Install and use Node 20 LTS
-nvm install 20
-nvm use 20
+# Install and use Node 24
+nvm install 24
+nvm use 24
 
 # Retry installation
 npm install
@@ -127,13 +127,13 @@ cat .env
 # Check current version
 node --version
 
-# If not 20.x, install correct version
-nvm install 20
-nvm use 20
-nvm alias default 20
+# If not 24.x, install correct version
+nvm install 24
+nvm use 24
+nvm alias default 24
 
 # Verify
-node --version  # Should show v20.18.0 or higher
+node --version  # Should show v24.x
 
 # Reinstall dependencies
 rm -rf node_modules package-lock.json

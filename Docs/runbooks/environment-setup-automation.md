@@ -1,5 +1,7 @@
 # Environment Setup Automation Guide
 
+> 📜 **Historical.** This runbook records an earlier setup on Node 20. The project now runs on Node 24; for current setup use [Getting Started](../../Getting-Started).
+
 ## Overview
 Comprehensive guide for automated development environment setup, reducing onboarding time from hours to minutes and eliminating environment-related issues.
 

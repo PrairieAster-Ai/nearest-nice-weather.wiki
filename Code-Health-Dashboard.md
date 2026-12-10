@@ -8,28 +8,28 @@ How easy this codebase is to **read, understand, and modify** — for humans and
 *Generated verbatim by the roll-up — a headline a non-technical stakeholder can read in ten seconds and repeat in a leadership deck.*
 
 <!--ch:exec-->
-**🩺 CodeHealth: B · 84/100 — flat vs. last reading, down 10 points since 07-14.** The codebase itself is healthy and unchanged; the drop is entirely dependency-security debt accumulating on unchanged pins.
+**🩺 CodeHealth: B · 85.2/100, holding steady.** The app's own code is healthy and unchanged since July; the one area to act on is security in third-party packages, where new vulnerabilities keep being disclosed.
 
-- 🚦 **Overall:** grade B (84/100), flat vs. last reading (84 on 08-31) · -10 since 07-14 (94→84), driven entirely by newly-disclosed advisories against pins that haven't moved. No new commits landed this sweep (empty diff window), so this reading is pure advisory-database drift, not a code regression.
-- ❌ **Watch:** Dependency security (0/100, already floored). 18 dependency advisories (0 critical / 13 high / 5 moderate), all in dev/build/test tooling, none in the shipped production bundle — tracked in issues [#361](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/361), [#365](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/365), [#366](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/366), [#376](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/376), [#397](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/397).
-- ✅ **Strength:** Clean structure (100/100); maintainability, complexity, duplication, and documentation are all unchanged and healthy. No new circular imports; `npm run lint:circular` is clean.
+- 🚦 **Overall:** grade B (85.2/100). The +1.2 vs the last reading comes from a scoring-method update in quality-butler v0.11 (worst-file safety now uses the 5th percentile, not the single worst file), not from a code change.
+- ❌ **Watch:** Dependency security (0/100). 61 dependency advisories (3 critical / 20 high), up from 18 in September as new advisories were published. 56 are in development and test tooling. 5 are in production dependencies: 4 are used only by the local development server, and 1 (`zod`) ships in the browser app. Fixes are available for all 5. Tracked in issues [#361](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/361), [#365](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/365), [#366](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/366), [#376](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/376), [#397](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/397), [#406](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/406), [#425](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/425).
+- ✅ **Strength:** Clean structure (100/100); maintainability, documentation (100%) and duplication are healthy and unchanged.
 <!--/ch:exec-->
 
-## 🩺 CodeHealth score — <!--ch:badge-->B · 84 / 100<!--/ch:badge-->
+## 🩺 CodeHealth score — <!--ch:badge-->B · 85.2 / 100<!--/ch:badge-->
 
 A weighted roll-up over six dimensions, each normalized 0–100 against documented anchors ([method](#codehealth-score)). Grade bands: **A** ≥ 90 · **B** 80–89 · **C** 70–79 · **D** 60–69 · **F** < 60. Plus three pass/fail CI **gates** that never regress: lint · type-check · tests.
 
 <!--ch:chart-->
 ```text
-                            weight  score (0–100)
+                            weight  score (0-100)
 Documentation         20%   ████████████████████   100
 Maintainability       25%   ███████████████████░  97.4   63🟢 / 1🟡
 Structure             20%   ████████████████████   100
-Resilience (worst)    10%   █████████████░░░░░░░    67   worst file MI 18.4
+Resilience (worst)    10%   ████████████████░░░░    79   MI p5 20.8, worst file 18.4
 Type & size           15%   █████████████████░░░  86.7
-Security (deps)       10%   ░░░░░░░░░░░░░░░░░░░░     0   13 high · 5 moderate advisories
+Security (deps)       10%   ░░░░░░░░░░░░░░░░░░░░     0   3 critical · 20 high · 37 moderate · 1 low advisories
                             ────────────────────
-CodeHealth                  █████████████████░░░    84   grade B
+CodeHealth                  █████████████████░░░  85.2   grade B
 ```
 <!--/ch:chart-->
 
@@ -40,11 +40,13 @@ Score over the last readings — appended each sweep, stamped from `codehealth-s
 <!--ch:trend-->
 ```mermaid
 xychart-beta
-    title "CodeHealth score — last 12 readings (Δ -10)"
-    x-axis ["06-30", "07-14", "07-15", "07-20", "07-27", "08-03", "08-10", "08-17", "08-24", "08-31", "09-07", "09-07"]
-    y-axis "Score" 0 --> 100
-    line [94, 94, 94, 93, 85.8, 85.8, 84, 84, 84, 84, 84, 84]
+    title "Code health, 28 Sep to 9 Dec 2026 (B 84 to B 85.2)"
+    x-axis ["28 Sep", "5 Oct", "12 Oct", "19 Oct", "26 Oct", "2 Nov", "9 Nov", "16 Nov", "23 Nov", "30 Nov", "7 Dec", "9 Dec"]
+    y-axis "Score, higher is better" 0 --> 100
+    line [84, 84, 84, 84, 84, 84, 84, 84, 84, 84, 84, 85.2]
 ```
+
+_12 readings, one point per day. Change over the period shown: **+1.2**. Grade bands: A 90+ · B 80-89 · C 70-79 · D 60-69 · F under 60._
 <!--/ch:trend-->
 
 ## Metrics by business outcome
@@ -55,20 +57,20 @@ xychart-beta
 ### 🛡️ Lower risk from change
 _How safely the code can change without breaking things._
 
-- ✅ **Clean structure** — Healthy ▬±0. Modules are cleanly separated, so a change in one place rarely breaks another. <sub>0 cycles · 0 cross-layer · _healthy target: 0 circular imports (Stable-Dependencies Principle)_</sub>
-- ⚠️ **Worst-file safety** — Watch ▬±0. The single hardest-to-change file scores 18.4 — a landmine when it must change under deadline. <sub>min MI 18.4 · _MI ≥20 is Microsoft's 'maintainable' threshold_</sub>
-- ❌ **Dependency security** — Act now ▼-18. 18 dependency advisories (0C/13H) — known vulnerabilities in your supply chain. <sub>0C/13H/5M advisories · _target: 0 critical/high advisories_</sub>
+- ✅ **Clean structure**: Healthy ▬±0. Modules are cleanly separated, so a change in one place rarely breaks another. <sub>0 cycles · 0/0 cross-layer · _healthy target: 0 circular imports (Stable-Dependencies Principle)_</sub>
+- ⚠️ **Worst-file safety**: Watch. The hardest-to-change 5% of files sit at MI 20.8 or below, and the very worst scores 18.4: a landmine when it must change under deadline. <sub>MI p5 20.8 · worst 18.4 · _MI ≥20 is Microsoft's 'maintainable' threshold_</sub>
+- ❌ **Dependency security**: Act now ▬±0. 61 dependency advisories (3C/20H): known vulnerabilities in your supply chain. <sub>3C/20H/37M advisories · _target: 0 critical/high advisories_</sub>
 
 ### 🚀 Higher throughput
 _How fast the team can ship changes._
 
-- ✅ **Ease of change** — Healthy ▬±0. 99.2% of the code is in easy-to-change shape, so routine work stays fast and cheap. <sub>99.2% MI-healthy (63🟢/1🟡) · _Microsoft Maintainability Index: ≥20 = maintainable_</sub>
-- ✅ **Type & size safety** — Healthy ▬±0. 8 untyped value(s) and 0 oversized file(s) — each is a place bugs hide and changes slow down. <sub>8 any · 0 files >500 · _rule of thumb: files < 500 LOC, minimal `any`_</sub>
+- ✅ **Ease of change**: Healthy ▬±0. 99.2% of the code is in easy-to-change shape, so routine work stays fast and cheap. <sub>99.2% MI-healthy (63🟢/1🟡) · _Microsoft Maintainability Index: ≥20 = maintainable_</sub>
+- ✅ **Type & size safety**: Healthy ▬±0. 8 untyped value(s) and 0 oversized file(s), each is a place bugs hide and changes slow down. <sub>8 any · 0 files >500 · _rule of thumb: files < 500 LOC, minimal `any`_</sub>
 
 ### 🧑‍💻 Lower key-person risk
 _How little the team depends on one person's memory._
 
-- ✅ **Documentation** — Healthy ▬±0. New teammates find how things work without interrupting the author — smaller bus factor. <sub>100% TSDoc · _target: 100% TSDoc on the public API_</sub>
+- ✅ **Documentation**: Healthy ▬±0. New teammates find how things work without interrupting the author; a smaller bus factor. <sub>100% TSDoc · _target: 100% TSDoc on the public API_</sub>
 <!--/ch:outcomes-->
 
 **Complementary CI gates** (pass/fail on every PR, not part of the score): tests · lint · type-check · statement coverage (> 70%) · a 100% TSDoc gate on the exported surface, published as [Components](Reference-Components) · [Hooks](Reference-Hooks) · [Lib](Reference-Lib) · [Types](Reference-Types). Local setup is one command (`npm start`).
@@ -80,8 +82,8 @@ _How little the team depends on one person's memory._
 <!--ch:roi-->
 **Where the next effort pays back most** (weakest dimensions first):
 
-1. ❌ **Dependency security** (0/100) → patch the 18 dependency advisories (see #361, #365, #366, #376, #397). _Payoff: closes known attack surface._
-2. ⚠️ **Worst-file safety** (67/100) → split or add tests to the worst file (MI 18.4). _Payoff: the riskiest edit gets safer._
+1. ❌ **Dependency security** (0/100) → patch the 61 dependency advisories, production dependencies first (see #361, #365, #366, #376, #397, #406, #425). _Payoff: closes known attack surface._
+2. ⚠️ **Worst-file safety** (79/100) → split or add tests to the worst file (MI 18.4). _Payoff: the riskiest edit gets safer._
 
 <sub>Effort estimates are directional, not commitments.</sub>
 <!--/ch:roi-->
@@ -96,7 +98,7 @@ The `code-health` skill that produces this page was built and then used to instr
 |---|---|---|
 | Test coverage (statements) | 36.4% | **82.6%** (+46 pts · 731 → 915 tests) |
 | Doc coverage (exported surface) | 32–40% | **100%**, CI-gated + a published API reference |
-| Duplication | 2.95% | **<!--ch:dup-->1.13<!--/ch:dup-->%** |
+| Duplication | 2.95% | **<!--ch:dup-->1.17<!--/ch:dup-->%** |
 | Dead code | 3 unused modules | removed (−≈750 LOC + an unused dep tree) |
 | Dependency currency | TS 5 · MUI 7 · jsdom 26 | TS 6 · MUI 9 · jsdom 29 (majors migrated) |
 | Worst-file refactors | `weatherFilteringUtils` 14.9 · `MapContainer` 16.7 (yellow) | both **green** (split + effects → hooks), 0 files > 500 LOC |
@@ -126,13 +128,15 @@ pie showData title Maintainability Index bands (64 files)
 Files **both** frequently changed and complex — most likely to harbor bugs, most expensive to touch. Score = revisions (365-day churn) × cyclomatic.
 
 <!--ch:hotspot_table-->
-| Score | Revisions | Cyclomatic | File |
-|--:|--:|--:|---|
-| 170 | 5 | 34 | [`apps/web/src/components/ads/AdManager.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/components/ads/AdManager.tsx) |
-| 126 | 3 | 42 | [`apps/web/src/services/UserLocationEstimator.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/services/UserLocationEstimator.ts) |
-| 100 | 4 | 25 | [`apps/web/src/hooks/usePOINavigation.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/hooks/usePOINavigation.ts) |
-| 76 | 4 | 19 | [`apps/web/src/utils/adUtils.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/adUtils.ts) |
-| 62 | 2 | 31 | [`apps/web/src/utils/mapPopup.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/mapPopup.ts) |
+Files that are **changed often _and_ complex**: you pay the complexity tax on every edit, so a bug here is both likelier and costlier. Refactor or add tests to the 🔴 High-touch-cost rows first.
+
+| Touch cost | Score | Revisions | Cyclomatic | File |
+|:--|--:|--:|--:|---|
+| 🔴 High | 100 | 4 | 25 | [`apps/web/src/hooks/usePOINavigation.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/hooks/usePOINavigation.ts) |
+| 🔴 High | 84 | 2 | 42 | [`apps/web/src/services/UserLocationEstimator.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/services/UserLocationEstimator.ts) |
+| 🔴 High | 68 | 2 | 34 | [`apps/web/src/components/ads/AdManager.tsx`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/components/ads/AdManager.tsx) |
+| 🔴 High | 62 | 2 | 31 | [`apps/web/src/utils/mapPopup.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/mapPopup.ts) |
+| 🔴 High | 54 | 2 | 27 | [`apps/web/src/utils/weatherFilteringUtils.ts`](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/apps/web/src/utils/weatherFilteringUtils.ts) |
 <!--/ch:hotspot_table-->
 
 ### Coupling & change coupling

@@ -25,14 +25,14 @@ Ultra-simple Progressive Web App solving a daily problem: "Where is the nearest 
 
 ### **Business Documentation**
 - **[📊 Master Business Plan](./business-plan/master-plan.md)** - Comprehensive business strategy and implementation
-- **[⚡ Executive Summary](./business-plan/executive-summary.md)** - Investor-focused overview
+- **[⚡ Executive Summary](./business-plan/executive-summary-updated)** - Investor-focused overview
 - **[🚀 Implementation Roadmap](./business-plan/implementation-roadmap.md)** - Sprint-level execution plan
 - **[🏗️ Innovation Infrastructure Advantage](./business-plan/innovation-velocity-principles.md)** - Core competitive strategy through rapid experimentation
 
 ### **Market Research & Analysis**
 - **[📈 Market Research Sources](./appendices/market-research.md)** - Verified data sources and methodology
 - **[👥 User Personas](./appendices/user-personas.md)** - Detailed customer profiles
-- **[🏥 Medical Tourism Segment](./appendices/medical-tourism-segment.md)** - Mayo Clinic market analysis and opportunity
+- **🏥 Medical Tourism Segment (not published)** - Mayo Clinic market analysis and opportunity
 - **[💰 Financial Assumptions](./appendices/financial-assumptions.md)** - Conservative projection methodology
 
 ### **Technical Foundation**
@@ -43,18 +43,18 @@ See the main Wiki for current technical documentation:
 - **[⚙️ Getting Started](../Getting-Started)** - Development environment setup
 
 ### **Operational Documentation**
-- **[📝 Runbooks](./runbooks/)** - Operational procedures and troubleshooting
-- **[📊 Reports](./reports/)** - Analysis and completion reports
-- **[🎯 Strategies](./strategies/)** - Implementation strategies and plans
-- **[📋 Summaries](./summaries/)** - Quick references and status updates
-- **[🔧 Guides](./guides/)** - Development workflow and standards
+- **📝 Runbooks** - Operational procedures and troubleshooting
+- **📊 Reports** - Analysis and completion reports
+- **🎯 Strategies** - Implementation strategies and plans
+- **📋 Summaries** - Quick references and status updates
+- **🔧 Guides** - Development workflow and standards
 
 ---
 
 ## 🚀 Quick Start
 
 ### **For Investors**
-1. Start with **[Executive Summary](./business-plan/executive-summary.md)** (5-minute read)
+1. Start with **[Executive Summary](./business-plan/executive-summary-updated)** (5-minute read)
 2. **Source Verification**: [Complete Validation Status](./appendices/source-verification-status.md#verification-status-legend) with assumption tracking
 3. **Financial Methodology**: [Conservative Projection Analysis](./appendices/financial-assumptions.md#conservative-projection-methodology)
 4. **Risk Assessment**: [Comprehensive Risk Analysis](./appendices/risk-analysis.md) with mitigation strategies

@@ -1,21 +1,37 @@
-# For Hiring Managers — Product Management Case Study
+# For Hiring Managers: AI Tools & Technical Product Management
 
-*A 10-minute guided read of this project as a product-management work sample.*
+*A 10-minute guided read: the AI tools this demo project shows working, and the product thinking behind it.*
 
-**Last Updated**: June 29, 2026
+**Last Updated**: December 9, 2026
 
 ---
 
 ## What this is (and isn't)
 
-**Nearest Nice Weather** is a production-deployed B2C web app that helps Minnesota outdoor enthusiasts find nearby parks, trails, and nature areas with nice weather *right now*. I conceived it, scoped it, built it, deployed it, and documented it — solo, with AI pairing — over about a year.
+**Nearest Nice Weather** is a production-deployed B2C web app that helps Minnesota outdoor enthusiasts find nearby parks, trails, and nature areas with nice weather *right now*. I conceived it, scoped it, built it, deployed it, and documented it, solo, with AI-assisted development. It is a **demo project**: I built it to show my AI tools working on a real, live product, and how I work as a technical product manager.
 
 **Honest context, up front:**
-- It is **paused** and maintained as a **work sample**, not an active business.
+- It is a **demo project**, maintained to demonstrate AI tools and product management, not an active business.
 - It is **live and healthy**, with a real 2,664-POI database and real-time weather — but it has **never been launched to users**: **0 users, $0 revenue.**
 - So the *engineering and product-reasoning* are real and verifiable; the *market traction* is unproven, and I label it that way everywhere.
 
 I'd rather you evaluate honest work than a polished story — so throughout, you'll see me separate what's *proven* from what's *assumed*. The strongest signal here is the quality of the product decisions (below); the **[Retrospective](Retrospective-Lessons-Learned)** pairs them with the self-awareness to know which calls I'd make differently.
+
+---
+
+## The AI tools on display
+
+Each of these runs on this project today, and each result is public:
+
+| What the tool does | Why a manager cares | See it |
+|---|---|---|
+| **Grades code health every week** and writes a plain-language summary, with every measure grouped by business outcome (lower risk from change, faster delivery, less key-person risk) | One page tells you whether the product is getting healthier or riskier, without reading code | [Code Health Dashboard](Code-Health-Dashboard) |
+| **Checks third-party packages for known vulnerabilities** and files a tracked issue for each new finding, with the recommended fix | Security risk is caught on a schedule, not when someone remembers | [Open security issues](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues?q=is%3Aissue%20state%3Aopen%20%22security(deps)%22%20in%3Atitle) |
+| **Generates the new-developer guide from the product itself**: two commands set up a working copy and report exactly what is missing | Onboarding takes less of a senior person's time, and the guide can't drift out of date | [Getting Started](Getting-Started) |
+| **Generates reference documentation from the code**, and blocks any change that would leave something undocumented | Less dependence on any one person's memory | [API Reference](Reference-Home) |
+| **Fixes only safe, routine problems** automatically, and routes anything needing judgment to a person with the evidence | Automation with a human checkpoint where it matters | [quality-butler](https://github.com/PrairieAster-Ai/quality-butler) |
+
+All of it comes from **[quality-butler](https://github.com/PrairieAster-Ai/quality-butler)**, an open-source AI agent I scoped and built: requirements, target users (developer, manager, budget owner), success measures, and AI-assisted delivery. On this product it took automated test coverage from 36% to 83% and documentation coverage from about a third to 100%, and removed about 750 lines of unused code.
 
 ---
 
@@ -32,7 +48,7 @@ I'd rather you evaluate honest work than a polished story — so throughout, you
 - **Problem framing**: the user's job is a *decision* ("where do I go outside?"), not a *lookup* ("what's the forecast?"). The whole product is built around that distinction. → [Decisions](Product-Decisions-and-Trade-offs)
 - **Strategy & positioning**: weather-first, outdoor-recreation vertical, free/ad-supported, Minnesota-first; deliberately *not* a general weather app and *not* B2B. → [Competitive Positioning](Competitive-Positioning)
 - **Prioritization**: RICE-scored backlog where *validation out-scores features*, an explicit MVP cut line, and a Now/Next/Later roadmap gated on proving demand. → [Prioritization & Roadmap](Prioritization-and-Roadmap)
-- **Measurement**: defined activation/retention/funnel metrics and a first-three-experiments plan (the product is paused *at* this gate). → [Product Metrics & Experiments](Product-Metrics-and-Experiments)
+- **Measurement**: defined activation/retention/funnel metrics and a first-three-experiments plan (the demo stops *at* this gate). → [Product Metrics & Experiments](Product-Metrics-and-Experiments)
 - **Execution**: a Capability→Epic→Story backlog (30 board items, story points, sprints) and a shipped, tested product. → [GitHub Project](https://github.com/orgs/PrairieAster-Ai/projects/2)
 - **Communication**: an [example PRD](Sample-PRD) showing how I'd frame a feature for engineering + stakeholders.
 
@@ -70,6 +86,7 @@ That last point is the tell. A credible quality bar **audits itself, names what 
 | 82.6% test coverage; dependency & secret scanning in CI | CI on [the repo](https://github.com/PrairieAster-Ai/nearest-nice-weather) |
 | CodeHealth grade tracked live, gaps published | [Code Health Dashboard](Code-Health-Dashboard) · [Quality-Coverage](Quality-Coverage) |
 | Structured backlog | [GitHub Project board](https://github.com/orgs/PrairieAster-Ai/projects/2) |
+| Security findings tracked automatically | [Code Health Dashboard](Code-Health-Dashboard) executive summary · [security issues](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues?q=is%3Aissue%20%22security(deps)%22%20in%3Atitle) |
 | 0 users / $0 revenue | Stated plainly — there's no traction to verify, and I don't claim any |
 
 ---

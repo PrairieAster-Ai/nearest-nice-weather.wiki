@@ -1,5 +1,7 @@
 # Node.js Migration Checklist
 
+> 📜 **Historical.** This runbook records an earlier setup on Node 20. The project now runs on Node 24; for current setup use [Getting Started](../../Getting-Started).
+
 ## Overview
 This checklist ensures safe migration between Node.js versions, based on real-world experience migrating from v22.16.0 to v20.18.0 LTS.
 

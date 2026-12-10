@@ -2,13 +2,13 @@
 
 *Production-deployed Progressive Web App for Minnesota outdoor recreation*
 
-**Current Status**: 🟡 **Paused** — maintained as an engineering work sample (live & operational)
-**Last Updated**: June 29, 2026
+**Current Status**: 🟢 **Demo project**: built to demonstrate AI tools and technical product management (live & operational)
+**Last Updated**: December 9, 2026
 **Live App**: https://www.nearestniceweather.com
 
-> 🟡 **Project paused.** This is a fully built, production-deployed B2C platform currently maintained as an **engineering & product-management work sample** rather than an actively developed product. The app is live and healthy; there is no active sprint. See the [Project Status Dashboard](Project-Status-Dashboard) for verified live metrics and engineering health. Business/investment material below reflects the original business plan, retained for reference.
+> 🧭 **A demo project.** Nearest Nice Weather is a live, production-deployed app that I built to demonstrate my AI tools and how I work as a technical product manager. The app is real and running; it has no active users or revenue. Quality is tracked by an AI agent, [quality-butler](https://github.com/PrairieAster-Ai/quality-butler), which publishes the [Code Health Dashboard](Code-Health-Dashboard), generates the [Getting Started](Getting-Started) guide and the [API reference](Reference-Home), and files security issues automatically. The business and investment pages below are the original business case, kept as a product-management work sample.
 
-> 👔 **Evaluating me for a Product role?** → **[For Hiring Managers — PM Case Study](For-Hiring-Managers)** is the 10-minute guided read (product decisions, validation thinking, and an honest retrospective).
+> 👔 **Hiring manager?** Start with **[For Hiring Managers](For-Hiring-Managers)**: a 10-minute guided read of the AI tools on display, the product decisions, and an honest retrospective.
 
 ---
 
@@ -45,7 +45,7 @@
 
 ---
 
-## 📊 Project Status Summary *(verified June 29, 2026)*
+## 📊 Project Status Summary *(verified June 29, 2026; security updated December 9, 2026)*
 
 | Metric | Status | Details |
 |--------|--------|---------|
@@ -54,7 +54,7 @@
 | **API Performance** | ✅ Optimized | Vercel serverless functions + Neon PostgreSQL |
 | **Caching System** | ✅ Operational | Redis (Upstash) + weather API caching |
 | **Test Coverage** | ✅ Strong | 82.6% statements, 915 unit tests (Vitest) + Playwright E2E |
-| **Security** | ✅ Clean | 0 `npm audit` vulnerabilities |
+| **Security** | ⚠️ Tracked | 61 `npm audit` advisories as of Dec 9, 2026 (56 in dev/test tooling; 5 in production dependencies, fixes available). Live readings: [Code Health Dashboard](Code-Health-Dashboard) |
 | **Documentation** | ✅ Wiki Live | ~100% TSDoc + auto-generated API reference |
 | **Revenue (AdSense)** | 🔜 Planned | Not yet live |
 
@@ -135,7 +135,7 @@
 
 ---
 
-*This documentation reflects the verified status of Nearest Nice Weather as of June 29, 2026. The project is paused and maintained as an engineering work sample; the app remains production-deployed and operational.*
+*This documentation reflects the verified status of Nearest Nice Weather as of June 29, 2026. It is a demo project, maintained to demonstrate AI tools and technical product management; the app remains production-deployed and operational.*
 
 **Quick Links**:
 - [Live App](https://www.nearestniceweather.com)

@@ -173,9 +173,9 @@ Your Location + Weather Preferences → Nearest Matching Weather → Social Shar
 
 ### Segment 3: Medical Tourism Families (B2C Secondary Market)
 
-**Target Market**: Mayo Clinic patient families (see [Medical Tourism Analysis](../appendices/medical-tourism-segment.md) for detailed analysis)
+**Target Market**: Mayo Clinic patient families (see Medical Tourism Analysis (not published) for detailed analysis)
 
-**Summary**: Secondary market opportunity serving 1.3M annual Mayo patients + families during treatment periods. Detailed market analysis, personas, and implementation strategy available in [Medical Tourism Segment Analysis](../appendices/medical-tourism-segment.md).
+**Summary**: Secondary market opportunity serving 1.3M annual Mayo patients + families during treatment periods. Detailed market analysis, personas, and implementation strategy available in Medical Tourism Segment Analysis (not published).
 
 ---
 
@@ -831,13 +831,13 @@ Founder & CEO, PrairieAster.Ai
 ## Related Documents
 
 ### **Executive Summary & Planning**
-- [Executive Summary](./executive-summary.md) - Investor-focused 5-minute overview
+- [Executive Summary](./executive-summary-updated) - Investor-focused 5-minute overview
 - [Implementation Roadmap](./implementation-roadmap.md) - Detailed 26-week sprint planning
 
 ### **Market Research & Validation**
 - [Market Research Sources](../appendices/market-research.md) - Primary data validation methodology
 - [User Personas](../appendices/user-personas.md) - Detailed customer profiles with interview data
-- [Medical Tourism Segment](../appendices/medical-tourism-segment.md) - Mayo Clinic market analysis
+- Medical Tourism Segment (not published) - Mayo Clinic market analysis
 - [Minnesota Outdoor Activities Analysis](../appendices/minnesota-outdoor-activities-analysis.md) - Cross-seasonal research
 - [Source Verification Status](../appendices/source-verification-status.md) - Assumption tracking and validation
 
@@ -848,7 +848,7 @@ Founder & CEO, PrairieAster.Ai
 
 ### **Technical Foundation**
 - [Technical Architecture](../technical/architecture-overview.md) - $140K implementation and system design
-- [Database Schema](../technical/database-schema.sql) - PostgreSQL + PostGIS complete schema
+- [Database Schema](../../Database-Schema) - PostgreSQL + PostGIS complete schema
 
 ---
 

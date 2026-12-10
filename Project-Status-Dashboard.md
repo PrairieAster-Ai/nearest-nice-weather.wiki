@@ -6,9 +6,9 @@
 
 ---
 
-## 🟡 Project Status: Paused (Engineering Work Sample)
+## 🟢 Project Status: Demo Project
 
-**Nearest Nice Weather is currently paused** as an active product effort. It is maintained as an **engineering work sample / portfolio piece** — a fully operational, production-deployed B2C platform that demonstrates full-stack architecture, data engineering, testing discipline, and documentation quality.
+**Nearest Nice Weather is a demo project.** It is a fully operational, production-deployed app built to demonstrate AI tools and technical product management: full-stack architecture, data engineering, testing discipline, and documentation that is generated and kept current by the [quality-butler](https://github.com/PrairieAster-Ai/quality-butler) agent.
 
 The platform remains **live and healthy** (see metrics below); there is no active sprint or roadmap execution at this time. The future-capability notes in this page describe *documented* plans, not in-progress work.
 
@@ -51,7 +51,7 @@ The quality bar maintained on this codebase — useful context when reviewing it
 | Dimension | Value |
 |-----------|-------|
 | **Test coverage** | **82.6%** statements (915 unit tests, Vitest + Testing Library) |
-| **Security** | **0** `npm audit` vulnerabilities |
+| **Security** | 61 `npm audit` advisories as of Dec 9, 2026 (56 in dev/test tooling; 5 in production dependencies, fixes available). Live readings: [Code Health Dashboard](Code-Health-Dashboard) |
 | **Documentation** | ~100% TSDoc on the exported surface; auto-generated API reference published to this wiki |
 | **CI/CD** | GitHub Actions gates: lint, type-check, unit tests, CodeQL, security analysis, Vercel preview |
 
@@ -100,4 +100,4 @@ Recorded for completeness; **not in progress** while the project is paused:
 ---
 
 **Last Verified**: June 29, 2026 — production health, response time, and POI count checked against live systems; engineering metrics measured on `main`.
-**Status**: Paused; maintained as an engineering work sample. Figures above reflect verified live/database values, not projections.
+**Status**: Demo project; maintained to demonstrate AI tools and technical product management. Figures above reflect verified live/database values, not projections.

@@ -8,7 +8,7 @@ These user personas represent the target market segments for the Weather Intelli
 
 **Related Documentation**:
 - [Master Business Plan - Market Segments](../business-plan/master-plan.md#market-segments--user-personas)
-- [Medical Tourism Segment Analysis](medical-tourism-segment.md) - Detailed Mayo Clinic market analysis
+- Medical Tourism Segment Analysis (not published) - Detailed Mayo Clinic market analysis
 - [Minnesota Outdoor Activities Analysis](minnesota-outdoor-activities-analysis.md) - Cross-seasonal activity research
 - [Market Research Sources](market-research.md) - Validation methodology and data sources
 
