@@ -92,7 +92,7 @@ Recorded for completeness; **not in progress** while the project is paused:
 
 ## 🔧 Developer Resources
 
-- **Quick Start**: [Developer Quick Start](Developer-Quick-Start)
+- **Quick Start**: [Getting Started](Getting-Started)
 - **Architecture**: [Architecture Overview](Architecture-Overview)
 - **API Reference**: [Reference-Lib](Reference-Lib) · [Reference-Components](Reference-Components) · [Reference-Hooks](Reference-Hooks)
 - **Database Schema**: [POI Data Model](Database-Schema)

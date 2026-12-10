@@ -529,7 +529,7 @@ Before submitting a PR, verify:
 ---
 
 **Quick Links**:
-- [Developer Quick Start](Developer-Quick-Start) - Setup guide
+- [Getting Started](Getting-Started) - Setup guide
 - [First Contribution Guide](First-Contribution-Guide) - Make your first PR
 - [Troubleshooting FAQ](Troubleshooting-FAQ) - Common issues
 - [Architecture Overview](Architecture-Overview) - System design

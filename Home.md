@@ -25,7 +25,7 @@
 ## 🚀 Quick Start
 
 ### For Developers
-1. **[Developer Quick Start](Developer-Quick-Start)** - 15-minute onboarding guide with local setup ⭐ Start Here
+1. **[Getting Started](Getting-Started)** - Two commands from a fresh clone to a running app, generated from the code ⭐ Start Here
 2. **[Architecture Overview](Architecture-Overview)** - Production infrastructure and tech stack
 3. **[Troubleshooting FAQ](Troubleshooting-FAQ)** - Quick solutions to common issues
 4. **[Code Style Guide](Code-Style-Guide)** - Coding standards and best practices
@@ -90,7 +90,7 @@
 - **[Implementation Roadmap](Docs/business-plan/implementation-roadmap)** - Sprint-level execution plan
 
 ### 🏗️ Technical Documentation
-- **[Developer Quick Start](Developer-Quick-Start)** - Complete onboarding guide for new developers
+- **[Getting Started](Getting-Started)** - Complete onboarding guide for new developers
 - **[CI/CD Performance Dashboard](CI-CD-Performance-Dashboard)** - Live workflow monitoring and performance analytics
 - **[Frontend Architecture](Frontend-Architecture)** - React components, hooks, and development patterns
 - **[Architecture Overview](Architecture-Overview)** - Production infrastructure and deployment architecture

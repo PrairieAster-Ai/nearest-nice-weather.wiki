@@ -339,6 +339,6 @@ This charter creates the foundation for productive, coordinated development that
 
 **Related Documents**: 
 - [PROJECT_CHARTER.md](https://github.com/PrairieAster-Ai/nearest-nice-weather/blob/main/PROJECT_CHARTER.md) - Technical development strategy
-- [Developer Quick Start](Developer-Quick-Start) - Onboarding guide
+- [Getting Started](Getting-Started) - Onboarding guide
 - [Architecture Overview](Architecture-Overview) - System design
 - [GitHub Project Board](https://github.com/orgs/PrairieAster-Ai/projects/2) - Active work tracking

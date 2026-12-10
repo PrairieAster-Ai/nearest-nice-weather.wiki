@@ -447,7 +447,7 @@ npm run dev 2>&1 | tee error.log
 ---
 
 **Quick Links**:
-- [Developer Quick Start](Developer-Quick-Start) - Complete setup guide
+- [Getting Started](Getting-Started) - Complete setup guide
 - [Architecture Overview](Architecture-Overview) - System design
 - [Runbooks](Docs/runbooks/) - Detailed operational procedures
 - [GitHub Issues](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues) - Report problems

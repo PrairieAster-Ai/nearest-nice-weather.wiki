@@ -60,7 +60,7 @@ This guide walks you through making your first contribution to Nearest Nice Weat
 ## 📋 Prerequisites
 
 Before starting, make sure you have:
-- [ ] Completed [Developer Quick Start](Developer-Quick-Start)
+- [ ] Completed [Getting Started](Getting-Started)
 - [ ] Local development environment working (`npm start`)
 - [ ] Read [Code Style Guide](Code-Style-Guide)
 - [ ] Reviewed [PR Management workflow](PR-Management-Quick-Reference)
@@ -397,7 +397,7 @@ git push origin your-branch-name --force
 
 - [Code Style Guide](Code-Style-Guide) - Coding standards
 - [PR Management Guide](PR-Management-Quick-Reference) - Detailed PR workflow
-- [Developer Quick Start](Developer-Quick-Start) - Setup guide
+- [Getting Started](Getting-Started) - Setup guide
 - [Troubleshooting FAQ](Troubleshooting-FAQ) - Common issues
 - [GitHub Issues](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues) - Find work
 

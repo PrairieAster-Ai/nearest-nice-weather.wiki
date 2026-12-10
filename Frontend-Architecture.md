@@ -522,4 +522,4 @@ npm run build
 
 ---
 
-**Quick Links**: [Developer Quick Start](Developer-Quick-Start) | [API Reference](API-Reference) | [Database Schema](Database-Schema) | [Architecture Overview](Architecture-Overview)
+**Quick Links**: [Getting Started](Getting-Started) | [API Reference](API-Reference) | [Database Schema](Database-Schema) | [Architecture Overview](Architecture-Overview)

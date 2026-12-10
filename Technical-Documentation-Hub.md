@@ -10,7 +10,7 @@
 
 ### **For New Developers (15-30 minutes)**
 Get productive quickly:
-1. **[Developer Quick Start (15 min)](Developer-Quick-Start)** - Setup and onboarding guide
+1. **[Getting Started](Getting-Started)** - Setup and onboarding guide
 2. **[Architecture Overview (10 min)](Architecture-Overview)** - System design and tech stack
 3. **[API Reference (5 min)](API-Reference)** - Key endpoints and examples
 
@@ -65,7 +65,7 @@ Deep technical understanding:
 ## 👨‍💻 Development Guides
 
 ### **Getting Started**
-- **[Developer Quick Start](Developer-Quick-Start)** - 15-minute onboarding
+- **[Getting Started](Getting-Started)** - 15-minute onboarding
   - Environment setup (automated script available)
   - Localhost development workflow
   - First API call walkthrough

@@ -372,7 +372,7 @@ const nearbyPOIs = await fetchPOIsWithWeather({
 - **[API Reference](API-Reference)** - Complete endpoint documentation
 - **[Database Schema](Database-Schema)** - Detailed POI data model
 - **[Frontend Architecture](Frontend-Architecture)** - React component structure
-- **[Developer Quick Start](Developer-Quick-Start)** - Setup and onboarding guide
+- **[Getting Started](Getting-Started)** - Setup and onboarding guide
 
 ---
 

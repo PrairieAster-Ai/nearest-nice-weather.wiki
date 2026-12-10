@@ -40,7 +40,7 @@ See the main Wiki for current technical documentation:
 - **[🏗️ Architecture Overview](../Architecture-Overview)** - Current production architecture (Vercel + React + Neon PostgreSQL)
 - **[🗄️ Database Schema](../Database-Schema)** - POI data model and queries
 - **[📚 API Reference](../API-Reference)** - Complete API documentation
-- **[⚙️ Developer Quick Start](../Developer-Quick-Start)** - Development environment setup
+- **[⚙️ Getting Started](../Getting-Started)** - Development environment setup
 
 ### **Operational Documentation**
 - **[📝 Runbooks](./runbooks/)** - Operational procedures and troubleshooting

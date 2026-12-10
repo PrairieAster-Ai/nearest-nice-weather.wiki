@@ -28,11 +28,10 @@
 - [[Technical-Documentation-Hub]]
 
 **Team & Onboarding**
-- [[Getting-Started]]
 - [[Skill-Inventory]]
 
 **Getting Started**
-- [[Developer-Quick-Start]]
+- [[Getting-Started]]
 - [[First-Contribution-Guide]]
 - [[Troubleshooting-FAQ]]
 
