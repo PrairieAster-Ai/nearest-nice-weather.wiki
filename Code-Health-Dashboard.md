@@ -11,7 +11,7 @@ How easy this codebase is to **read, understand, and modify** — for humans and
 **🩺 CodeHealth: B · 85.2/100, holding steady.** The app's own code is healthy and unchanged since July; the one area to act on is security in third-party packages, where new vulnerabilities keep being disclosed.
 
 - 🚦 **Overall:** grade B (85.2/100). The +1.2 vs the last reading comes from a scoring-method update in quality-butler v0.11 (worst-file safety now uses the 5th percentile, not the single worst file), not from a code change.
-- ❌ **Watch:** Dependency security (0/100). 61 dependency advisories (3 critical / 20 high), up from 18 in September as new advisories were published. 56 are in development and test tooling. 5 are in production dependencies: 4 are used only by the local development server, and 1 (`zod`) ships in the browser app. Fixes are available for all 5. Tracked in issues [#361](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/361), [#365](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/365), [#366](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/366), [#376](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/376), [#397](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/397), [#406](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/406), [#425](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/425).
+- ❌ **Watch:** Dependency security (0/100). 61 dependency advisories (3 critical / 20 high), up from 18 in September as new advisories were published. 56 are in development and test tooling. 5 are in production dependencies: 4 are used only by the local development server, and 1 (`zod`) ships in the browser app. Fixes are available for all 5 ([#426](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/426), first priority). Tracked in issues [#361](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/361), [#365](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/365), [#366](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/366), [#376](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/376), [#397](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/397), [#406](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/406), [#425](https://github.com/PrairieAster-Ai/nearest-nice-weather/issues/425).
 - ✅ **Strength:** Clean structure (100/100); maintainability, documentation (100%) and duplication are healthy and unchanged.
 <!--/ch:exec-->
 
@@ -82,7 +82,7 @@ _How little the team depends on one person's memory._
 <!--ch:roi-->
 **Where the next effort pays back most** (weakest dimensions first):
 
-1. ❌ **Dependency security** (0/100) → patch the 61 dependency advisories, production dependencies first (see #361, #365, #366, #376, #397, #406, #425). _Payoff: closes known attack surface._
+1. ❌ **Dependency security** (0/100) → patch the 61 dependency advisories, production dependencies first, #426 (see #361, #365, #366, #376, #397, #406, #425). _Payoff: closes known attack surface._
 2. ⚠️ **Worst-file safety** (79/100) → split or add tests to the worst file (MI 18.4). _Payoff: the riskiest edit gets safer._
 
 <sub>Effort estimates are directional, not commitments.</sub>
