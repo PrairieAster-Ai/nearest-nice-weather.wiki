@@ -170,7 +170,7 @@ Deep technical understanding:
 
 ## 🗺️ Navigation
 
-**[← Home](Home)** | **[← Business Hub](Business-Documentation-Hub)** | **[Project Hub →](Project-Management-Hub)**
+**[Home](Home)** | **[Business Hub](Business-Documentation-Hub)** | **[Project Hub](Project-Management-Hub)**
 
 ---
 

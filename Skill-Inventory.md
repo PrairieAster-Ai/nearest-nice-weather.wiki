@@ -50,7 +50,7 @@
 | POI-centric model (destinations, not city weather) | Fluent | [Architecture Overview](Architecture-Overview) · [Product Decisions](Product-Decisions-and-Trade-offs) |
 | Custom-hook extraction / separation of concerns | Working | `hooks/useLeafletMap.ts`, `usePoiMarkers.ts` · [[Page-Anatomy]] |
 | Dual API (Express localhost / Vercel serverless) | Aware | `CLAUDE.md` · `dev-api-server.js` |
-| Data integrity — **no mock-data fallbacks** | Working | `CLAUDE.md` (Data Integrity) |
+| Data integrity: **no mock-data fallbacks** | Working | `CLAUDE.md` (Data Integrity) |
 
 ### Database
 | Skill | Target | Learn from |
@@ -69,7 +69,7 @@
 ### Agile & delivery (GitHub Projects)
 | Skill | Target | Learn from |
 |---|---|---|
-| Capability→Epic→Story backlog hygiene | Working | [Project board](https://github.com/orgs/PrairieAster-Ai/projects/2) · [Project Status Dashboard](Project-Status-Dashboard) |
+| Capability to Epic to Story backlog hygiene | Working | [Project board](https://github.com/orgs/PrairieAster-Ai/projects/2) · [Project Status Dashboard](Project-Status-Dashboard) |
 | PR workflow + CI quality gates | Working | [[Autonomous-PR-Management-Process]] |
 | Code-health discipline (MI, coverage, security) | Aware | [[Code-Health-Dashboard]] |
 

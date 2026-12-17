@@ -125,7 +125,7 @@ Comprehensive business analysis:
 
 ## 🗺️ Navigation
 
-**[← Home](Home)** | **[Technical Hub →](Technical-Documentation-Hub)** | **[Project Hub →](Project-Management-Hub)**
+**[Home](Home)** | **[Technical Hub](Technical-Documentation-Hub)** | **[Project Hub](Project-Management-Hub)**
 
 ---
 

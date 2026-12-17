@@ -4,7 +4,7 @@
 **[Home](Home)**
 
 **⭐ Product Management Case Study**
-- [[For-Hiring-Managers]] — start here
+- [[For-Hiring-Managers]]: start here
 - [[Product-Decisions-and-Trade-offs]]
 - [[Assumptions-and-Validation]]
 - [[Prioritization-and-Roadmap]]
@@ -13,7 +13,7 @@
 - [[Sample-PRD]]
 
 **API Reference** _(generated)_
-- [[Reference-Home]] — index
+- [[Reference-Home]]: index
 - [[Reference-Components]]
 - [[Reference-Hooks]]
 - [[Reference-Lib]]
@@ -21,7 +21,7 @@
 
 **Architecture & Tech**
 - [[Architecture-Overview]]
-- [[Page-Anatomy]] — how the map screen works
+- [[Page-Anatomy]]: how the map screen works
 - [[Frontend-Architecture]]
 - [[Database-Schema]]
 - [[API-Reference]]

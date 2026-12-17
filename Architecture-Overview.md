@@ -112,7 +112,7 @@
    │         ├──> Hide markers that don't match criteria
    │         └──> Update visible count badge
    │
-6. USER CLICKS POI MARKER → Opens popup with details
+6. USER CLICKS POI MARKER -> Opens popup with details
    │
 7. BACKGROUND OPERATIONS
    │
@@ -125,17 +125,17 @@
 
 ```
 LOCALHOST:
-User → localhost:3001 (Vite dev)
-     → localhost:4000 (Express API)
-     → Neon Dev Branch
-     → OpenWeather API
+User -> localhost:3001 (Vite dev)
+     -> localhost:4000 (Express API)
+     -> Neon Dev Branch
+     -> OpenWeather API
 
 PRODUCTION:
-User → nearestniceweather.com (Vercel CDN)
-     → /api/* (Vercel Edge Functions)
-     → Neon Production Branch
-     → OpenWeather + Redis cache
-     → Google AdSense
+User -> nearestniceweather.com (Vercel CDN)
+     -> /api/* (Vercel Edge Functions)
+     -> Neon Production Branch
+     -> OpenWeather + Redis cache
+     -> Google AdSense
 ```
 
 ### **Frontend (PWA)**

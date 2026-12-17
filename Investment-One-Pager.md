@@ -1,10 +1,10 @@
 # Investment Case (Illustrative) - Nearest Nice Weather
 
 **Last Updated**: June 29, 2026
-**Status**: 🟡 Project paused — **this is an illustrative business case, not an active raise**
+**Status**: 🟡 Project paused; **this is an illustrative business case, not an active raise**
 **Business Model**: B2C Ad-Supported Platform (Pure Consumer Focus)
 
-> 🟡 **Context for readers.** Nearest Nice Weather is a **paused solo project maintained as a product/engineering work sample**. This page documents the *business case as originally scoped* — it is a demonstration of business-model and market reasoning, **not a live fundraise**. The product has **no users and $0 revenue**; figures below are **projections and assumptions**, clearly labeled as such. For what is actually built and verified, see the [Project Status Dashboard](Project-Status-Dashboard); for which assumptions are validated vs not, see [Assumptions & Validation](Assumptions-and-Validation).
+> 🟡 **Context for readers.** Nearest Nice Weather is a **paused solo project maintained as a product/engineering work sample**. This page documents the *business case as originally scoped*: it is a demonstration of business-model and market reasoning, **not a live fundraise**. The product has **no users and $0 revenue**; figures below are **projections and assumptions**, clearly labeled as such. For what is actually built and verified, see the [Project Status Dashboard](Project-Status-Dashboard); for which assumptions are validated vs not, see [Assumptions & Validation](Assumptions-and-Validation).
 
 ---
 
@@ -42,7 +42,7 @@
 - 🧪 **Quality**: 82.6% test coverage, 0 dependency vulnerabilities, ~100% documented
 
 ### Status vs the Business Case
-- **Current users**: **none** — never marketed or launched to users
+- **Current users**: **none**, never marketed or launched to users
 - **Revenue**: **$0** (AdSense not live)
 - **Geography**: Minnesota; architecture is expansion-ready but unexpanded
 - **The gap**: everything below this point is **projection**, not traction. The point of this document is to show the *reasoning*, not to claim results.
@@ -73,8 +73,8 @@ LTV/CAC Ratio:          3.8:1 (target >3:1 for consumer apps)
 ```
 
 ### 12-Month Targets
-- **Month 6**: 1,500 monthly active users → $3,000/month revenue
-- **Month 12**: 5,000 monthly active users → $10,000/month revenue
+- **Month 6**: 1,500 monthly active users, $3,000/month revenue
+- **Month 12**: 5,000 monthly active users, $10,000/month revenue
 - **Break-even**: Month 18 at ~8,000 monthly active users
 
 **Why B2C Only**:
@@ -170,7 +170,7 @@ LTV/CAC Ratio:          3.8:1 (target >3:1 for consumer apps)
 **Technical Achievements**:
 - Production-deployed PWA with serverless architecture
 - Comprehensive technical documentation and automated testing (82.6% coverage)
-- Full GitHub project management (Capability→Epic→Story backlog, sprints)
+- Full GitHub project management (Capability to Epic to Story backlog, sprints)
 
 **Current Status**: Self-funded build, now **paused** and maintained as a work sample.
 
@@ -291,10 +291,10 @@ Investor Return:   $450K-$600K (3x-4x return in 3-5 years)
 
 ---
 
-**The Bottom Line (honest version)**: The product is built, deployed, and works. The *demand side is entirely unproven* — no users, no marketing, no revenue. This document demonstrates how the opportunity was reasoned about; it is **not** a claim of traction.
+**The Bottom Line (honest version)**: The product is built, deployed, and works. The *demand side is entirely unproven*: no users, no marketing, no revenue. This document demonstrates how the opportunity was reasoned about; it is **not** a claim of traction.
 
 **What this artifact demonstrates** (the PM-relevant point):
-- ✅ Coherent B2C business model with unit economics (3.8:1 LTV/CAC — *assumption*, see [Assumptions & Validation](Assumptions-and-Validation))
+- ✅ Coherent B2C business model with unit economics (3.8:1 LTV/CAC; *assumption*, see [Assumptions & Validation](Assumptions-and-Validation))
 - ✅ TAM/SAM/SOM market sizing from cited sources
 - ✅ Competitive positioning and defensibility reasoning
 - ✅ Risk identification with mitigations

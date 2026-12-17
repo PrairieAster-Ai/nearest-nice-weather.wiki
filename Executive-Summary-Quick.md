@@ -2,7 +2,7 @@
 
 **Category**: Business Documentation
 **Last Updated**: June 29, 2026
-**Status**: 🟡 Paused — illustrative business case (work sample), not an active raise
+**Status**: 🟡 Paused; illustrative business case (work sample), not an active raise
 **Business Model**: 100% B2C Ad-Supported (Pure Consumer Focus)
 
 > 🟡 This summarizes the **originally scoped** business case. The product is built and live but has **no users and $0 revenue**; figures are projections. See [Project Status Dashboard](Project-Status-Dashboard) for verified facts and [Assumptions & Validation](Assumptions-and-Validation) for what is/isn't proven.
@@ -26,7 +26,7 @@ Nearest Nice Weather is a **production-deployed Progressive Web App** that match
 - 🧪 **Quality**: 82.6% test coverage, dependency-scanned in CI, ~100% documented
 
 ### Status (honest)
-- **Current users**: **none** — never marketed/launched
+- **Current users**: **none**, never marketed/launched
 - **Current revenue**: **$0** (AdSense not live)
 - **Geography**: Minnesota; expansion-ready but unexpanded
 
@@ -43,7 +43,7 @@ Nearest Nice Weather is a **production-deployed Progressive Web App** that match
 
 **Revenue Model**:
 - **Primary**: Google AdSense ($2.00/user/month industry standard)
-- **Target**: 5,000 monthly active users by Month 12 → $10,000/month
+- **Target**: 5,000 monthly active users by Month 12, for $10,000/month
 - **Market**: Casual outdoor enthusiasts seeking free/budget activities
 - **Geography**: Minneapolis metro (3.7M population) expanding regionally
 

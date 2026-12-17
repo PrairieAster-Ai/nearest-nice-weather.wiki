@@ -199,7 +199,7 @@ psql "$DATABASE_URL" -c "SELECT 1;"
 # - Network issues (check VPN/firewall)
 
 # 4. Get fresh connection string from Neon dashboard:
-# https://console.neon.tech/ → Your Project → Connection Details
+# https://console.neon.tech/ -> Your Project -> Connection Details
 ```
 
 ---

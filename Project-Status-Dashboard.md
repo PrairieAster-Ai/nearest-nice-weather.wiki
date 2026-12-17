@@ -40,13 +40,13 @@ The platform remains **live and healthy** (see metrics below); there is no activ
 - **Preview Environment**: [p.nearestniceweather.com](https://p.nearestniceweather.com)
 - **Database**: Neon PostgreSQL with PostGIS ✅ **Healthy**
 - **Caching**: Redis (Upstash) ✅ **Active**
-- **Revenue (AdSense)**: 🔜 **Planned — not yet live**
+- **Revenue (AdSense)**: 🔜 **Planned, not yet live**
 
 ---
 
 ## 🧪 Engineering Health *(verified June 29, 2026)*
 
-The quality bar maintained on this codebase — useful context when reviewing it as a work sample:
+The quality bar maintained on this codebase: useful context when reviewing it as a work sample:
 
 | Dimension | Value |
 |-----------|-------|
@@ -67,11 +67,11 @@ The quality bar maintained on this codebase — useful context when reviewing it
 - **Project Board**: [NearestNiceWeather.com App Development](https://github.com/orgs/PrairieAster-Ai/projects/2)
 - **Releases**: [Version History & Deployments](https://github.com/PrairieAster-Ai/nearest-nice-weather/releases)
 
-**Active sprint**: none — the project is paused. The repository remains the single source of truth for code, and CI/CD continues to run on every change.
+**Active sprint**: none; the project is paused. The repository remains the single source of truth for code, and CI/CD continues to run on every change.
 
 ---
 
-## 📈 Business Context *(documented targets — business plan, not current actuals)*
+## 📈 Business Context *(documented targets: business plan, not current actuals)*
 
 The product was built against this B2C thesis (retained for reference; not actively pursued while paused):
 
@@ -86,7 +86,7 @@ The product was built against this B2C thesis (retained for reference; not activ
 
 Recorded for completeness; **not in progress** while the project is paused:
 
-- **POI expansion via Overpass API / OpenStreetMap** — the source-of-truth database already holds 2,664 locations (predominantly nature reserves imported from OSM). Further expansion and automated refresh were scoped but are not scheduled.
+- **POI expansion via Overpass API / OpenStreetMap**: the source-of-truth database already holds 2,664 locations (predominantly nature reserves imported from OSM). Further expansion and automated refresh were scoped but are not scheduled.
 
 ---
 
@@ -99,5 +99,5 @@ Recorded for completeness; **not in progress** while the project is paused:
 
 ---
 
-**Last Verified**: June 29, 2026 — production health, response time, and POI count checked against live systems; engineering metrics measured on `main`.
+**Last Verified**: June 29, 2026; production health, response time, and POI count checked against live systems; engineering metrics measured on `main`.
 **Status**: Demo project; maintained to demonstrate AI tools and technical product management. Figures above reflect verified live/database values, not projections.

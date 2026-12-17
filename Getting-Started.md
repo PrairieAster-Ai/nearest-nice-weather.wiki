@@ -3,14 +3,14 @@
 
 > **Audience:** a new engineer going from a fresh `git clone` to a running localhost.
 > The command lists and the env-var table below are stamped from the repo, so they
-> stay correct as scripts change. The prose is hand-authored — edit it freely.
+> stay correct as scripts change. The prose is hand-authored, so edit it freely.
 
 ## ⚡ Fastest path
 
 Two commands handle the whole flow, driven by the [`dev-onboarding`](https://github.com/PrairieAster-Ai/claude-code-skills/tree/main/skills/dev-onboarding) skill:
 
 ```bash
-npm run bootstrap     # idempotent: checks tools → installs → creates .env → next steps
+npm run bootstrap     # idempotent: checks tools -> installs -> creates .env -> next steps
 npm run doctor        # read-only: what (if anything) is missing, and the exact fix for each
 ```
 
@@ -37,11 +37,11 @@ Pick your path with `--profile`:
 
 | Service | Why | How to get it |
 |---|---|---|
-| **[Neon](https://console.neon.tech/)** (Postgres) | the POI database (`poi_locations`) — the source of truth | Ask the maintainer for access to the project's `development` branch; copy its connection string into `DATABASE_URL`. |
-| **[OpenWeather](https://openweathermap.org/api)** | real-time weather for each POI | Free API key → `OPENWEATHER_API_KEY`. |
+| **[Neon](https://console.neon.tech/)** (Postgres) | the POI database (`poi_locations`): the source of truth | Ask the maintainer for access to the project's `development` branch; copy its connection string into `DATABASE_URL`. |
+| **[OpenWeather](https://openweathermap.org/api)** | real-time weather for each POI | Free API key, set as `OPENWEATHER_API_KEY`. |
 | **[Vercel](https://vercel.com/)** (deploy only) | preview/production hosting | Not needed to run locally; only for deploys. |
 
-There is **no local Postgres** — the database is always Neon cloud (this avoids a whole class of "which DB am I on" bugs). See [Architecture Overview](Architecture-Overview).
+There is **no local Postgres**: the database is always Neon cloud (this avoids a whole class of "which DB am I on" bugs). See [Architecture Overview](Architecture-Overview).
 
 ## 1. Clone & install
 
@@ -92,7 +92,7 @@ cp .env.example .env
 | `RATE_LIMIT_MAX_REQUESTS` | `"1000"` | Rate Limiting |
 <!--/cr:env-->
 
-**Only two values are required for a useful local run:** `DATABASE_URL` (Neon development branch) and `OPENWEATHER_API_KEY`. The rest are optional — `REDIS_URL` (caching falls back gracefully if absent), the auth/SMTP/analytics/maps blocks are unused in normal local development. By default the dev server can also proxy API calls to production (`VITE_API_PROXY_URL`), so the map renders even before you have a DB key.
+**Only two values are required for a useful local run:** `DATABASE_URL` (Neon development branch) and `OPENWEATHER_API_KEY`. The rest are optional: `REDIS_URL` (caching falls back gracefully if absent), the auth/SMTP/analytics/maps blocks are unused in normal local development. By default the dev server can also proxy API calls to production (`VITE_API_PROXY_URL`), so the map renders even before you have a DB key.
 
 ## 3. Run the app
 
@@ -100,7 +100,7 @@ cp .env.example .env
 npm start          # one command: frees ports, starts API (4000) + frontend (3001), runs health checks
 ```
 
-It's ready in ~30s with color-coded output. Open **http://localhost:3001**. Variants: `npm run start:quick` (skip optional checks), `npm run start:clean` (clear caches), `npm run start:verbose` (debug). The API proxy lives in `vite.config.ts` (`/api` → `localhost:4000`).
+It's ready in ~30s with color-coded output. Open **http://localhost:3001**. Variants: `npm run start:quick` (skip optional checks), `npm run start:clean` (clear caches), `npm run start:verbose` (debug). The API proxy lives in `vite.config.ts` (`/api` to `localhost:4000`).
 
 ## Script reference
 
@@ -261,7 +261,7 @@ Every `npm run` target in the repo root:
 |---|---|---|
 | Port 3001/4000 already in use | a previous dev server didn't shut down | `npm start` frees conflicting ports automatically; if it persists, `npm run start:clean`. |
 | Blank screen / no markers | missing/invalid `DATABASE_URL`, or the API isn't up | check `curl http://localhost:4000/api/health`; verify the Neon dev-branch URL in `.env`. |
-| Map loads but weather is empty | missing/invalid `OPENWEATHER_API_KEY` or rate limit | confirm the key in `.env`; there is **no mock-data fallback** by design — empty is honest. |
+| Map loads but weather is empty | missing/invalid `OPENWEATHER_API_KEY` or rate limit | confirm the key in `.env`; there is **no mock-data fallback** by design: empty is honest. |
 | "Cities showing instead of parks/trails" | querying a legacy table | the API must read `poi_locations` only; see [Architecture Overview](Architecture-Overview). |
 | DB connection errors | not on the Neon **development** branch | each environment uses its own Neon branch; localhost = development. |
 

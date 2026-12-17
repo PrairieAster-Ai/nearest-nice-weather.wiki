@@ -41,7 +41,7 @@ This document outlines the proven systematic approach for managing large batches
 **🤖 CLAUDE CODE APPROACH** (Recommended):
 ```
 Conversation: "Analyze all open PRs and create merge strategy"
-→ Claude automatically:
+-> Claude automatically:
   - Retrieves PR list via GitHub Project Manager MCP
   - Analyzes conflict potential and dependencies
   - Creates prioritized merge plan
@@ -128,7 +128,7 @@ npm run build
 **🤖 CLAUDE CODE APPROACH** (Recommended):
 ```
 Conversation: "Analyze PR #242 and prepare for GitHub UI merge"
-→ Claude automatically:
+-> Claude automatically:
   - Checks PR status and identifies conflicts
   - Performs conflict resolution if needed
   - Validates build success

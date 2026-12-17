@@ -169,9 +169,9 @@ Pessimistic LTV (50% retention, $20/year value): $50
   - Rationale: Conservative retention and slower growth trajectory
 
 **Market Penetration Milestones**:
-- Year 1: 5,000 users (1.4% penetration) → $138,000 annual revenue
-- Year 2: 15,000 users (4.3% penetration) → $414,000 annual revenue
-- Year 3-5: 10,500 users (3% penetration) → $290,000 annual revenue (conservative plateau)
+- Year 1: 5,000 users (1.4% penetration), or $138,000 annual revenue
+- Year 2: 15,000 users (4.3% penetration), or $414,000 annual revenue
+- Year 3-5: 10,500 users (3% penetration), or $290,000 annual revenue (conservative plateau)
 
 ---
 

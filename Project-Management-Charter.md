@@ -1,12 +1,12 @@
 # Project Management Charter - Nearest Nice Weather
 
-*The agile framework used to run this project — and an honest note on how it was adapted for a team of one.*
+*The agile framework used to run this project, and an honest note on how it was adapted for a team of one.*
 
 **Purpose**: Define the working framework and cadence
 **Methodology**: Scrum-inspired, with an enhanced work breakdown structure
 **Last Updated**: June 29, 2026
 
-> 🟡 **Honest framing — solo + AI, not a team.** This charter describes a *full* Scrum process (standups, sprint reviews with stakeholders, peer PR review, team velocity). In reality this was a **solo project with AI pairing** — there was no team to hold standups with. I built it this way to *practice running a real product process* and to keep myself disciplined, and it genuinely shaped how I worked: a real Capability→Epic→Story backlog with estimates, sprint-sized increments, written acceptance criteria, retrospective notes, and a "definition of done" enforced by CI. But I want to be clear about what's aspirational team-process vocabulary versus what one person actually did. **What was real and solo:** the WBS hierarchy, story-point estimation, sprint cadence, the backlog on the [project board](https://github.com/orgs/PrairieAster-Ai/projects/2), and CI-enforced quality gates. **What's illustrative of how I'd run it with a team:** the ceremonies involving other people (standups, stakeholder reviews, peer review turnaround targets). I'd rather show I know how a team process *should* work and am honest that I ran a solo adaptation of it.
+> 🟡 **Honest framing: solo + AI, not a team.** This charter describes a *full* Scrum process (standups, sprint reviews with stakeholders, peer PR review, team velocity). In reality this was a **solo project with AI pairing**: there was no team to hold standups with. I built it this way to *practice running a real product process* and to keep myself disciplined, and it genuinely shaped how I worked: a real Capability to Epic to Story backlog with estimates, sprint-sized increments, written acceptance criteria, retrospective notes, and a "definition of done" enforced by CI. But I want to be clear about what's aspirational team-process vocabulary versus what one person actually did. **What was real and solo:** the WBS hierarchy, story-point estimation, sprint cadence, the backlog on the [project board](https://github.com/orgs/PrairieAster-Ai/projects/2), and CI-enforced quality gates. **What's illustrative of how I'd run it with a team:** the ceremonies involving other people (standups, stakeholder reviews, peer review turnaround targets). I'd rather show I know how a team process *should* work and am honest that I ran a solo adaptation of it.
 
 ---
 
@@ -22,7 +22,7 @@ This charter establishes the working agreement between all team members (includi
 
 ### Enhanced Agile Hierarchy
 
-Our Scrum implementation extends the traditional Epic → Story → Task structure with Capabilities and Features for better strategic alignment:
+Our Scrum implementation extends the traditional Epic to Story to Task structure with Capabilities and Features for better strategic alignment:
 
 ```
 Capability (Strategic Business Objective)
@@ -186,17 +186,17 @@ Size Labels (T-shirt sizing):
 7. **🚀 Deployed** - Released to production
 
 **View Configurations**:
-- **Planning View**: Group by Work Item Type → Sort by Priority
-- **Sprint View**: Filter by Sprint → Group by Status
-- **Capability View**: Filter by Work Item Type = Capability → Show Features/Epics
-- **Team View**: Group by Team → Filter by Sprint
+- **Planning View**: Group by Work Item Type, then sort by Priority
+- **Sprint View**: Filter by Sprint, then group by Status
+- **Capability View**: Filter by Work Item Type = Capability, then show Features/Epics
+- **Team View**: Group by Team, then filter by Sprint
 
 **Automation Rules**:
-- Work Item Type = Capability → Auto-add to roadmap view
-- Work Item Type = Story + Sprint set → Auto-move to Sprint Active
-- PRs linked to issues → Auto-move to In Review
-- Merged PRs → Auto-move issues to Done
-- Deployed tags → Auto-move to Deployed
+- Work Item Type = Capability: auto-add to roadmap view
+- Work Item Type = Story + Sprint set: auto-move to Sprint Active
+- PRs linked to issues: auto-move to In Review
+- Merged PRs: auto-move issues to Done
+- Deployed tags: auto-move to Deployed
 
 ### Issue Creation Process
 

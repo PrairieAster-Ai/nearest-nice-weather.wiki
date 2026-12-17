@@ -20,16 +20,16 @@ claude-code  # Launch with project context
 💬 Conversation Examples:
 
 "Show me all open dependency PRs and suggest merge order"
-→ Analyzes PRs, identifies conflicts, creates strategy
+-> Analyzes PRs, identifies conflicts, creates strategy
 
 "Analyze PR #242 and prepare for GitHub UI merge"
-→ Validates build, generates commit message, provides GitHub link
+-> Validates build, generates commit message, provides GitHub link
 
 "Check environment health after PR merges"
-→ Runs health checks, reports status, suggests fixes
+-> Runs health checks, reports status, suggests fixes
 
 "Update GitHub Project with completed dependency updates"
-→ Updates sprint tracking, velocity metrics, issue status
+-> Updates sprint tracking, velocity metrics, issue status
 ```
 
 ### **🛠️ MANUAL CLI APPROACH** (Fallback - traditional commands)
@@ -62,7 +62,7 @@ git push origin [PR_BRANCH]
 
 #### **4. Merge Execution (30 seconds per PR)**
 ```bash
-gh pr merge [PR_NUMBER] --squash --subject "[PACKAGE] update: [old] → [new]"
+gh pr merge [PR_NUMBER] --squash --subject "[PACKAGE] update: [old] -> [new]"
 ```
 
 ---
@@ -74,19 +74,19 @@ gh pr merge [PR_NUMBER] --squash --subject "[PACKAGE] update: [old] → [new]"
 Start: "I need to merge multiple dependency PRs"
 │
 ├─ Claude Code Session
-│  ├─ "Analyze all open PRs" → AUTO: Priority assessment + conflict prediction
-│  ├─ "Create merge strategy" → AUTO: Optimal order + risk evaluation  
-│  └─ "Prepare GitHub UI merge" → AUTO: Generate commit msg + provide GitHub links
+│  ├─ "Analyze all open PRs" -> AUTO: Priority assessment + conflict prediction
+│  ├─ "Create merge strategy" -> AUTO: Optimal order + risk evaluation  
+│  └─ "Prepare GitHub UI merge" -> AUTO: Generate commit msg + provide GitHub links
 │
 ├─ GitHub UI Execution (Human)
-│  ├─ "Navigate to GitHub PR" → MANUAL: Click Claude's provided link
-│  ├─ "Review & Squash Merge" → MANUAL: Use GitHub's merge button
-│  └─ "Paste commit message" → MANUAL: Use Claude's generated message
+│  ├─ "Navigate to GitHub PR" -> MANUAL: Click Claude's provided link
+│  ├─ "Review & Squash Merge" -> MANUAL: Use GitHub's merge button
+│  └─ "Paste commit message" -> MANUAL: Use Claude's generated message
 │
 ├─ Post-Merge Automation
-│  ├─ "Update sprint status" → AUTO: Issue tracking + velocity updates
-│  ├─ "Document lessons" → AUTO: Process improvements + wiki updates
-│  └─ "Monitor deployment" → AUTO: Health checks + rollback if needed
+│  ├─ "Update sprint status" -> AUTO: Issue tracking + velocity updates
+│  ├─ "Document lessons" -> AUTO: Process improvements + wiki updates
+│  └─ "Monitor deployment" -> AUTO: Health checks + rollback if needed
 │
 └─ Result: 100% success rate + better UX + no CLI token issues
 ```
@@ -96,29 +96,29 @@ Start: "I need to merge multiple dependency PRs"
 Start: Multiple PRs to merge
 │
 ├─ STEP 1: Prioritize
-│  ├─ Security/Runtime → CRITICAL (merge first)
-│  ├─ Build/Testing → HIGH (merge second)  
-│  └─ Linting/Dev → MEDIUM (merge last)
+│  ├─ Security/Runtime -> CRITICAL (merge first)
+│  ├─ Build/Testing -> HIGH (merge second)  
+│  └─ Linting/Dev -> MEDIUM (merge last)
 │
 ├─ STEP 2: Check Status
-│  ├─ MERGEABLE → Proceed to merge
-│  ├─ CONFLICTING → Go to conflict resolution
-│  └─ UNKNOWN → Check CI/CD status
+│  ├─ MERGEABLE -> Proceed to merge
+│  ├─ CONFLICTING -> Go to conflict resolution
+│  └─ UNKNOWN -> Check CI/CD status
 │
 ├─ STEP 3: Conflict Resolution
-│  ├─ package-lock.json → Delete & regenerate
-│  ├─ package.json → Manual resolution + regenerate
-│  └─ Other files → Manual resolution
+│  ├─ package-lock.json -> Delete & regenerate
+│  ├─ package.json -> Manual resolution + regenerate
+│  └─ Other files -> Manual resolution
 │
 ├─ STEP 4: Validate
-│  ├─ Build test → cd apps/web && npm run build
-│  ├─ Status check → gh pr view [PR] --json mergeable
-│  └─ CI/CD → gh run list --limit 3
+│  ├─ Build test -> cd apps/web && npm run build
+│  ├─ Status check -> gh pr view [PR] --json mergeable
+│  └─ CI/CD -> gh run list --limit 3
 │
 └─ STEP 5: Execute Merge
-   ├─ Success → Continue to next PR
-   ├─ Permission Error → Manual execution required
-   └─ Failure → Investigate and retry
+   ├─ Success -> Continue to next PR
+   ├─ Permission Error -> Manual execution required
+   └─ Failure -> Investigate and retry
 ```
 
 ---
@@ -179,7 +179,7 @@ git branch -D [PR_BRANCH]
 - [ ] Identify any obviously CRITICAL PRs
 
 #### **Per PR (1 minute assessment)**
-- [ ] `gh pr view [PR] --json mergeable` → status?
+- [ ] `gh pr view [PR] --json mergeable`: status?
 - [ ] Priority level? (CRITICAL/HIGH/MEDIUM)
 - [ ] Conflicts expected? (check files modified)
 - [ ] Ready to merge or needs resolution?
